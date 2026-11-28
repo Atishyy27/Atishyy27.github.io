@@ -217,7 +217,7 @@
     "state_reason": null,
     "created_at": "2026-07-31T11:10:08Z",
     "closed_at": null,
-    "comments": 2
+    "comments": 3
   },
   {
     "title": "Discrete DER reports 0.0 on long recordings because frame counts saturate float16",
