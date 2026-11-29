@@ -55,7 +55,7 @@ export const listings: Listing[] = [
     store: "Chrome Web Store",
     cta: "Add to Chrome",
     href: "https://chromewebstore.google.com/detail/sync-lis/hcpjipoofgpnenpfjddkkodbobehonlb",
-    users: "13 users",
+    users: "14 users",
     countedOn: "2026-11-29",
     icon: "/ext/sync-lis.webp",
   },
@@ -67,7 +67,7 @@ export const listings: Listing[] = [
     store: "Chrome Web Store",
     cta: "Add to Chrome",
     href: "https://chromewebstore.google.com/detail/prd-verification-tool/lhebknliliiigghklkdkljobkkmbhaoj",
-    users: "129 users",
+    users: "126 users",
     countedOn: "2026-11-29",
   },
   {
