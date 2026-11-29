@@ -1210,7 +1210,7 @@
           "created": "2026-11-21",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 5109,
+          "additions": 5206,
           "deletions": 255
         },
         {
@@ -1402,7 +1402,7 @@
       "name": "opentelemetry-python-contrib",
       "slug": "open-telemetry-opentelemetry-python-contrib",
       "org": "open-telemetry",
-      "stars": 1133,
+      "stars": 1132,
       "reach": "B",
       "level": "L2",
       "merged": 4,
@@ -1538,7 +1538,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12367,
+      "stars": 12368,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -3072,7 +3072,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 18265,
+      "stars": 18266,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3833,5 +3833,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-11-29T12:49:40.060Z"
+  "fetchedAt": "2026-11-29T13:14:15.310Z"
 }
