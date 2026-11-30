@@ -68,7 +68,7 @@ export const listings: Listing[] = [
     cta: "Add to Chrome",
     href: "https://chromewebstore.google.com/detail/prd-verification-tool/lhebknliliiigghklkdkljobkkmbhaoj",
     users: "126 users",
-    countedOn: "2026-11-29",
+    countedOn: "2026-11-30",
   },
   {
     slug: "yes-wellness-platform",
