@@ -3,9 +3,9 @@
   "user": "Atishyy27",
   "definition": "A contribution is a merged pull request, a commit of mine that a maintainer carried through their own pull request, or a bug report of mine that was fixed upstream. Open pull requests are counted beside it, not inside it. Public repositories I do not own, counted from GitHub itself.",
   "totals": {
-    "contributions": 66,
-    "merged": 58,
-    "open": 63,
+    "contributions": 67,
+    "merged": 59,
+    "open": 62,
     "carried": 1,
     "reportsFixed": 7,
     "closed": 47,
@@ -166,6 +166,22 @@
       ]
     },
     {
+      "org": "conda-forge",
+      "slug": "conda-forge",
+      "avatar": "https://github.com/conda-forge.png",
+      "kind": "Organization",
+      "merged": 2,
+      "open": 0,
+      "closed": 2,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 2,
+      "level": "L2",
+      "repos": [
+        "conda-forge/conda-smithy"
+      ]
+    },
+    {
       "org": "kellyjonbrazil",
       "slug": "kellyjonbrazil",
       "avatar": "https://github.com/kellyjonbrazil.png",
@@ -276,22 +292,6 @@
       "level": "L1",
       "repos": [
         "openeverest/openeverest"
-      ]
-    },
-    {
-      "org": "conda-forge",
-      "slug": "conda-forge",
-      "avatar": "https://github.com/conda-forge.png",
-      "kind": "Organization",
-      "merged": 1,
-      "open": 1,
-      "closed": 2,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 1,
-      "level": "L1",
-      "repos": [
-        "conda-forge/conda-smithy"
       ]
     },
     {
@@ -1325,7 +1325,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33430,
+      "stars": 33433,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1538,7 +1538,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12379,
+      "stars": 12381,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -1626,6 +1626,73 @@
           "additions": 108,
           "deletions": 4,
           "mergedBy": "ritzorama"
+        }
+      ]
+    },
+    {
+      "full": "conda-forge/conda-smithy",
+      "owner": "conda-forge",
+      "name": "conda-smithy",
+      "slug": "conda-forge-conda-smithy",
+      "org": "conda-forge",
+      "stars": 181,
+      "reach": "C",
+      "level": "L2",
+      "merged": 2,
+      "open": 0,
+      "closed": 2,
+      "prs": [
+        {
+          "number": 2708,
+          "title": "do not raise on a malformed v1 recipe",
+          "url": "https://github.com/conda-forge/conda-smithy/pull/2708",
+          "state": "merged",
+          "created": "2026-09-28",
+          "closedAt": "2026-11-30",
+          "mergedAt": "2026-11-30T17:31:57Z",
+          "additions": 254,
+          "deletions": 13,
+          "mergedBy": "beckermr"
+        },
+        {
+          "number": 2709,
+          "title": "do not raise on an empty or mistyped v0 field",
+          "url": "https://github.com/conda-forge/conda-smithy/pull/2709",
+          "state": "closed",
+          "created": "2026-09-28",
+          "closedAt": "2026-11-01",
+          "mergedAt": null,
+          "additions": 139,
+          "deletions": 24,
+          "closeReason": "mine",
+          "closeEvidence": "closed by me",
+          "closedBy": "Atishyy27"
+        },
+        {
+          "number": 2706,
+          "title": "allow conda_build_config.yaml keys in v1 noarch conditionals",
+          "url": "https://github.com/conda-forge/conda-smithy/pull/2706",
+          "state": "merged",
+          "created": "2026-09-27",
+          "closedAt": "2026-11-16",
+          "mergedAt": "2026-11-16T15:25:24Z",
+          "additions": 85,
+          "deletions": 20,
+          "mergedBy": "beckermr"
+        },
+        {
+          "number": 2707,
+          "title": "retry recipe parsing with selectors resolved",
+          "url": "https://github.com/conda-forge/conda-smithy/pull/2707",
+          "state": "closed",
+          "created": "2026-09-27",
+          "closedAt": "2026-09-27",
+          "mergedAt": null,
+          "additions": 135,
+          "deletions": 23,
+          "closeReason": "mine",
+          "closeEvidence": "closed by me",
+          "closedBy": "Atishyy27"
         }
       ]
     },
@@ -1972,72 +2039,6 @@
       ]
     },
     {
-      "full": "conda-forge/conda-smithy",
-      "owner": "conda-forge",
-      "name": "conda-smithy",
-      "slug": "conda-forge-conda-smithy",
-      "org": "conda-forge",
-      "stars": 181,
-      "reach": "C",
-      "level": "L1",
-      "merged": 1,
-      "open": 1,
-      "closed": 2,
-      "prs": [
-        {
-          "number": 2708,
-          "title": "do not raise on a malformed v1 recipe",
-          "url": "https://github.com/conda-forge/conda-smithy/pull/2708",
-          "state": "open",
-          "created": "2026-09-28",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 254,
-          "deletions": 13
-        },
-        {
-          "number": 2709,
-          "title": "do not raise on an empty or mistyped v0 field",
-          "url": "https://github.com/conda-forge/conda-smithy/pull/2709",
-          "state": "closed",
-          "created": "2026-09-28",
-          "closedAt": "2026-11-01",
-          "mergedAt": null,
-          "additions": 139,
-          "deletions": 24,
-          "closeReason": "mine",
-          "closeEvidence": "closed by me",
-          "closedBy": "Atishyy27"
-        },
-        {
-          "number": 2706,
-          "title": "allow conda_build_config.yaml keys in v1 noarch conditionals",
-          "url": "https://github.com/conda-forge/conda-smithy/pull/2706",
-          "state": "merged",
-          "created": "2026-09-27",
-          "closedAt": "2026-11-16",
-          "mergedAt": "2026-11-16T15:25:24Z",
-          "additions": 85,
-          "deletions": 20,
-          "mergedBy": "beckermr"
-        },
-        {
-          "number": 2707,
-          "title": "retry recipe parsing with selectors resolved",
-          "url": "https://github.com/conda-forge/conda-smithy/pull/2707",
-          "state": "closed",
-          "created": "2026-09-27",
-          "closedAt": "2026-09-27",
-          "mergedAt": null,
-          "additions": 135,
-          "deletions": 23,
-          "closeReason": "mine",
-          "closeEvidence": "closed by me",
-          "closedBy": "Atishyy27"
-        }
-      ]
-    },
-    {
       "full": "openeverest/openeverest",
       "owner": "openeverest",
       "name": "openeverest",
@@ -2352,7 +2353,7 @@
       "name": "open_spiel",
       "slug": "google-deepmind-open-spiel",
       "org": "google-deepmind",
-      "stars": 5628,
+      "stars": 5629,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2460,7 +2461,7 @@
       "name": "opentelemetry-collector-contrib",
       "slug": "open-telemetry-opentelemetry-collector-contrib",
       "org": "open-telemetry",
-      "stars": 5073,
+      "stars": 5074,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2595,7 +2596,7 @@
       "name": "shap",
       "slug": "shap-shap",
       "org": "shap",
-      "stars": 25901,
+      "stars": 25903,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3072,7 +3073,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 18289,
+      "stars": 18291,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3235,7 +3236,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29034,
+      "stars": 29036,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3278,7 +3279,7 @@
       "name": "youki",
       "slug": "youki-dev-youki",
       "org": "youki-dev",
-      "stars": 7726,
+      "stars": 7727,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3376,7 +3377,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15075,
+      "stars": 15076,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3460,7 +3461,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 18614,
+      "stars": 18616,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3833,5 +3834,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-11-30T16:55:51.024Z"
+  "fetchedAt": "2026-11-30T18:57:28.233Z"
 }

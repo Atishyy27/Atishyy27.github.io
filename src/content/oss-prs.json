@@ -1,7 +1,18 @@
 {
- "generated": "2026-11-30T16:55:51.024Z",
+ "generated": "2026-11-30T18:57:28.233Z",
  "level_note": "per repo from merged counts and author association; kind from the PR title and labels unless set by hand",
  "prs": [
+  {
+   "repo": "conda-forge/conda-smithy",
+   "number": 2708,
+   "title": "do not raise on a malformed v1 recipe",
+   "url": "https://github.com/conda-forge/conda-smithy/pull/2708",
+   "merged_at": "2026-11-30T17:31:57Z",
+   "size": 267,
+   "kind": "Fix",
+   "level": "L2",
+   "reach": "C"
+  },
   {
    "repo": "openMF/mifosx-platform",
    "number": 41,
@@ -76,7 +87,7 @@
    "merged_at": "2026-11-16T15:25:24Z",
    "size": 105,
    "kind": "Fix",
-   "level": "L1",
+   "level": "L2",
    "reach": "C"
   },
   {
