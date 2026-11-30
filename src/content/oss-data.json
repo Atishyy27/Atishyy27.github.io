@@ -1538,7 +1538,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12381,
+      "stars": 12383,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2326,7 +2326,7 @@
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23530,
+      "stars": 23531,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2461,7 +2461,7 @@
       "name": "opentelemetry-collector-contrib",
       "slug": "open-telemetry-opentelemetry-collector-contrib",
       "org": "open-telemetry",
-      "stars": 5074,
+      "stars": 5075,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -3236,7 +3236,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29036,
+      "stars": 29037,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3377,7 +3377,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15076,
+      "stars": 15078,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3834,5 +3834,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-11-30T18:57:28.233Z"
+  "fetchedAt": "2026-11-30T20:57:14.422Z"
 }
