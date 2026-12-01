@@ -2929,7 +2929,7 @@
       "name": "pytorch-forecasting",
       "slug": "sktime-pytorch-forecasting",
       "org": "sktime",
-      "stars": 5013,
+      "stars": 5012,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -2977,7 +2977,7 @@
       "name": "sktime",
       "slug": "sktime-sktime",
       "org": "sktime",
-      "stars": 10110,
+      "stars": 10109,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3236,7 +3236,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29048,
+      "stars": 29049,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3377,7 +3377,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15095,
+      "stars": 15096,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3461,7 +3461,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 18647,
+      "stars": 18648,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3844,5 +3844,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-01T22:30:42.271Z"
+  "fetchedAt": "2026-12-01T23:55:27.573Z"
 }
