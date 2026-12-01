@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:43:48.506Z",
+ "generated": "2026-12-01T10:55:07.507Z",
  "level_note": "per repo from merged counts and author association; kind from the PR title and labels unless set by hand",
  "prs": [
   {

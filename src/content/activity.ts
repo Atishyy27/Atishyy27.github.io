@@ -3,9 +3,9 @@
 // of the three community proxies this used to call from the browser are dead
 // or rate limited. See the script for the full reason.
 //
-// Generated 2026-12-01T06:43:53.020Z
+// Generated 2026-12-01T10:55:11.297Z
 export const ACTIVITY = {
- "generated": "2026-12-01T06:43:53.020Z",
+ "generated": "2026-12-01T10:55:11.297Z",
  "handles": {
   "github": "Atishyy27",
   "codeforces": "sethatishayjain",
@@ -15,20 +15,20 @@ export const ACTIVITY = {
   "github": {
    "ok": true,
    "days": 185,
-   "total": 2500,
-   "at": "2026-12-01T06:43:52.391Z"
+   "total": 2502,
+   "at": "2026-12-01T10:55:10.368Z"
   },
   "codeforces": {
    "ok": true,
    "days": 50,
    "total": 225,
-   "at": "2026-12-01T06:43:52.642Z"
+   "at": "2026-12-01T10:55:10.651Z"
   },
   "leetcode": {
    "ok": true,
    "days": 638,
    "total": 1671,
-   "at": "2026-12-01T06:43:53.020Z"
+   "at": "2026-12-01T10:55:11.297Z"
   }
  },
  "data": {
@@ -85,7 +85,7 @@ export const ACTIVITY = {
    "2026-11-09": 46,
    "2026-11-16": 18,
    "2026-11-23": 36,
-   "2026-11-30": 135,
+   "2026-11-30": 134,
    "2025-12-16": 8,
    "2026-03-03": 10,
    "2026-03-10": 4,
@@ -110,7 +110,7 @@ export const ACTIVITY = {
    "2026-11-10": 9,
    "2026-11-17": 14,
    "2026-11-24": 45,
-   "2026-12-01": 1,
+   "2026-12-01": 4,
    "2025-12-24": 1,
    "2026-01-14": 2,
    "2026-01-21": 1,
