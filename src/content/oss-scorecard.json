@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026-11-30T22:56:49.821Z",
+  "snapshot": "2026-12-01T06:43:48.506Z",
   "merged": 59,
-  "contributions": 67,
+  "contributions": 68,
   "maintainersWhoMerged": 34,
   "orgsWithMerge": 28,
   "medianDaysToMerge": 7.9,
@@ -29,10 +29,6 @@
     }
   ],
   "byMonth": [
-    {
-      "month": "2026-03",
-      "merged": 1
-    },
     {
       "month": "2026-04",
       "merged": 0
@@ -64,6 +60,10 @@
     {
       "month": "2026-11",
       "merged": 12
+    },
+    {
+      "month": "2026-12",
+      "merged": 0
     }
   ],
   "definition": "Medians over merged PRs (days to merge) and over all PRs that got a human reply (hours to first review or comment). Sizes are lines added plus deleted.",

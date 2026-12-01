@@ -323,10 +323,10 @@
     "number": 1075,
     "repo": "meshery/meshkit",
     "url": "https://github.com/meshery/meshkit/issues/1075",
-    "state": "open",
-    "state_reason": null,
+    "state": "closed",
+    "state_reason": "completed",
     "created_at": "2026-07-28T08:53:52Z",
-    "closed_at": null,
+    "closed_at": "2026-12-01T06:27:43Z",
     "comments": 0
   },
   {

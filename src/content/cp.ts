@@ -3,9 +3,9 @@
 // own API (CodeChef has none, so its public profile page is parsed). Hardcoded
 // versions of these four lines had all drifted; see the script for the diff.
 //
-// Generated 2026-11-30T18:57:30.934Z
+// Generated 2026-12-01T06:43:51.387Z
 export const CP = {
- "generated": "2026-11-30T18:57:30.934Z",
+ "generated": "2026-12-01T06:43:51.387Z",
  "handles": {
   "leetcode": "atishayjain78001",
   "codeforces": "sethatishayjain",
@@ -15,19 +15,19 @@ export const CP = {
  "meta": {
   "leetcode": {
    "ok": true,
-   "at": "2026-11-30T18:57:29.950Z"
+   "at": "2026-12-01T06:43:50.147Z"
   },
   "codeforces": {
    "ok": true,
-   "at": "2026-11-30T18:57:30.237Z"
+   "at": "2026-12-01T06:43:50.393Z"
   },
   "codechef": {
    "ok": true,
-   "at": "2026-11-30T18:57:30.693Z"
+   "at": "2026-12-01T06:43:51.023Z"
   },
   "atcoder": {
    "ok": true,
-   "at": "2026-11-30T18:57:30.934Z"
+   "at": "2026-12-01T06:43:51.387Z"
   }
  },
  "profiles": [
@@ -64,13 +64,13 @@ export const CP = {
   {
    "site": "CodeChef",
    "handle": "fever_tub_71",
-   "rank": "4 star",
-   "detail": "max 1838, now 1809",
+   "rank": "1 star",
+   "detail": "max 1838, now 240",
    "href": "https://www.codechef.com/users/fever_tub_71",
    "raw": {
-    "rating": 1809,
+    "rating": 240,
     "maxRating": 1838,
-    "stars": 4
+    "stars": 1
    }
   },
   {
