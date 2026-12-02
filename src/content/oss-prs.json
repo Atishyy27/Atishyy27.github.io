@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T13:55:46.122Z",
+ "generated": "2026-12-02T15:56:48.799Z",
  "level_note": "per repo from merged counts and author association; kind from the PR title and labels unless set by hand",
  "prs": [
   {
@@ -300,6 +300,17 @@
    "reach": "B"
   },
   {
+   "repo": "kubernetes/website",
+   "number": 56380,
+   "title": "[hi] Add Hindi localization for kube-state-metrics page.",
+   "url": "https://github.com/kubernetes/website/pull/56380",
+   "merged_at": "2026-09-16T23:41:21Z",
+   "size": 46,
+   "kind": "Docs",
+   "level": "L3",
+   "reach": "B"
+  },
+  {
    "repo": "fedimint/fedimint",
    "number": 9143,
    "title": "fix(gateway): select mintv2 module by asset unit, not first instance",
@@ -575,17 +586,6 @@
    "reach": "A"
   },
   {
-   "repo": "cilium/cilium",
-   "number": 47516,
-   "title": "envoy/xds: use netip.ParseAddr to validate the node IP",
-   "url": "https://github.com/cilium/cilium/pull/47516",
-   "merged_at": "2026-07-27T12:13:12Z",
-   "size": 4,
-   "kind": "Fix",
-   "level": "L1",
-   "reach": "A"
-  },
-  {
    "repo": "meshery/meshery",
    "number": 20733,
    "title": "[Server] Fix nil pointer crash in MeshSync auto-registration",
@@ -648,7 +648,18 @@
    "merged_at": "2026-03-19T14:26:49Z",
    "size": 9,
    "kind": "Infra",
-   "level": "L1",
+   "level": "L2",
+   "reach": "B"
+  },
+  {
+   "repo": "lightningdevkit/rust-lightning",
+   "number": 4478,
+   "title": "This PR addresses the out-of-memory (OOM) errors during the artifact upload stage in the CI pipeline.",
+   "url": "https://github.com/lightningdevkit/rust-lightning/pull/4478",
+   "merged_at": "2026-03-19T14:26:49Z",
+   "size": 9,
+   "kind": "Infra",
+   "level": "L2",
    "reach": "B"
   }
  ]
