@@ -3,17 +3,17 @@
   "user": "Atishyy27",
   "definition": "A contribution is a merged pull request, a commit of mine that a maintainer carried through their own pull request, or a bug report of mine that was fixed upstream. Open pull requests are counted beside it, not inside it. Public repositories I do not own, counted from GitHub itself.",
   "totals": {
-    "contributions": 69,
-    "merged": 60,
-    "open": 58,
+    "contributions": 68,
+    "merged": 59,
+    "open": 62,
     "carried": 1,
     "reportsFixed": 8,
-    "closed": 50,
+    "closed": 47,
     "prs": 168,
     "orgs": 49,
-    "orgsLanded": 28,
-    "repos": 57,
-    "reposLanded": 29
+    "orgsLanded": 29,
+    "repos": 58,
+    "reposLanded": 30
   },
   "orgs": [
     {
@@ -23,7 +23,7 @@
       "kind": "Organization",
       "merged": 8,
       "open": 2,
-      "closed": 5,
+      "closed": 4,
       "carried": 1,
       "reportsFixed": 0,
       "contributions": 9,
@@ -88,7 +88,7 @@
       "avatar": "https://github.com/meshery.png",
       "kind": "Organization",
       "merged": 2,
-      "open": 9,
+      "open": 10,
       "closed": 1,
       "carried": 0,
       "reportsFixed": 2,
@@ -96,7 +96,8 @@
       "level": "L2",
       "repos": [
         "meshery/meshery",
-        "meshery/meshkit"
+        "meshery/meshkit",
+        "meshery/schemas"
       ]
     },
     {
@@ -149,22 +150,6 @@
       ]
     },
     {
-      "org": "kubernetes",
-      "slug": "kubernetes",
-      "avatar": "https://github.com/kubernetes.png",
-      "kind": "Organization",
-      "merged": 2,
-      "open": 8,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 2,
-      "level": "L3",
-      "repos": [
-        "kubernetes/website"
-      ]
-    },
-    {
       "org": "kmesh-net",
       "slug": "kmesh-net",
       "avatar": "https://github.com/kmesh-net.png",
@@ -210,22 +195,6 @@
       "level": "L1",
       "repos": [
         "kellyjonbrazil/jc"
-      ]
-    },
-    {
-      "org": "lightningdevkit",
-      "slug": "lightningdevkit",
-      "avatar": "https://github.com/lightningdevkit.png",
-      "kind": "Organization",
-      "merged": 2,
-      "open": 0,
-      "closed": 4,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 2,
-      "level": "L2",
-      "repos": [
-        "lightningdevkit/rust-lightning"
       ]
     },
     {
@@ -278,6 +247,22 @@
       ]
     },
     {
+      "org": "kubernetes",
+      "slug": "kubernetes",
+      "avatar": "https://github.com/kubernetes.png",
+      "kind": "Organization",
+      "merged": 1,
+      "open": 5,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 1,
+      "level": "L3",
+      "repos": [
+        "kubernetes/website"
+      ]
+    },
+    {
       "org": "zowe",
       "slug": "zowe",
       "avatar": "https://github.com/zowe.png",
@@ -323,6 +308,22 @@
       "level": "L1",
       "repos": [
         "AI-Hypercomputer/maxtext"
+      ]
+    },
+    {
+      "org": "cilium",
+      "slug": "cilium",
+      "avatar": "https://github.com/cilium.png",
+      "kind": "Organization",
+      "merged": 1,
+      "open": 0,
+      "closed": 2,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 1,
+      "level": "L1",
+      "repos": [
+        "cilium/cilium"
       ]
     },
     {
@@ -405,6 +406,22 @@
       ]
     },
     {
+      "org": "lightningdevkit",
+      "slug": "lightningdevkit",
+      "avatar": "https://github.com/lightningdevkit.png",
+      "kind": "Organization",
+      "merged": 1,
+      "open": 0,
+      "closed": 2,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 1,
+      "level": "L1",
+      "repos": [
+        "lightningdevkit/rust-lightning"
+      ]
+    },
+    {
       "org": "openatx",
       "slug": "openatx",
       "avatar": "https://github.com/openatx.png",
@@ -469,6 +486,22 @@
       ]
     },
     {
+      "org": "flwrlabs",
+      "slug": "flwrlabs",
+      "avatar": "https://github.com/flwrlabs.png",
+      "kind": "Organization",
+      "merged": 0,
+      "open": 8,
+      "closed": 1,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 0,
+      "level": "",
+      "repos": [
+        "flwrlabs/flower"
+      ]
+    },
+    {
       "org": "sktime",
       "slug": "sktime",
       "avatar": "https://github.com/sktime.png",
@@ -503,9 +536,9 @@
       ]
     },
     {
-      "org": "flwrlabs",
-      "slug": "flwrlabs",
-      "avatar": "https://github.com/flwrlabs.png",
+      "org": "spdx",
+      "slug": "spdx",
+      "avatar": "https://github.com/spdx.png",
       "kind": "Organization",
       "merged": 0,
       "open": 3,
@@ -515,7 +548,7 @@
       "contributions": 0,
       "level": "",
       "repos": [
-        "flwrlabs/flower"
+        "spdx/tools-python"
       ]
     },
     {
@@ -525,7 +558,7 @@
       "kind": "Organization",
       "merged": 0,
       "open": 2,
-      "closed": 1,
+      "closed": 2,
       "carried": 0,
       "reportsFixed": 0,
       "contributions": 0,
@@ -533,22 +566,6 @@
       "repos": [
         "kubeflow/pipelines",
         "kubeflow/sdk"
-      ]
-    },
-    {
-      "org": "spdx",
-      "slug": "spdx",
-      "avatar": "https://github.com/spdx.png",
-      "kind": "Organization",
-      "merged": 0,
-      "open": 2,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 0,
-      "level": "",
-      "repos": [
-        "spdx/tools-python"
       ]
     },
     {
@@ -686,29 +703,13 @@
       "kind": "Organization",
       "merged": 0,
       "open": 0,
-      "closed": 2,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 0,
-      "level": "",
-      "repos": [
-        "cbomkit/sonar-cryptography"
-      ]
-    },
-    {
-      "org": "cilium",
-      "slug": "cilium",
-      "avatar": "https://github.com/cilium.png",
-      "kind": "Organization",
-      "merged": 0,
-      "open": 0,
       "closed": 1,
       "carried": 0,
       "reportsFixed": 0,
       "contributions": 0,
       "level": "",
       "repos": [
-        "cilium/cilium"
+        "cbomkit/sonar-cryptography"
       ]
     },
     {
@@ -766,7 +767,7 @@
       "kind": "Organization",
       "merged": 0,
       "open": 0,
-      "closed": 6,
+      "closed": 4,
       "carried": 0,
       "reportsFixed": 0,
       "contributions": 0,
@@ -1324,7 +1325,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33446,
+      "stars": 33447,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1532,131 +1533,6 @@
       ]
     },
     {
-      "full": "kubernetes/website",
-      "owner": "kubernetes",
-      "name": "website",
-      "slug": "kubernetes-website",
-      "org": "kubernetes",
-      "stars": 5449,
-      "reach": "B",
-      "level": "L3",
-      "merged": 2,
-      "open": 8,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 56378,
-          "title": "Add Hindi localization for Cluster Components page",
-          "url": "https://github.com/kubernetes/website/pull/56378",
-          "state": "open",
-          "created": "2026-07-04",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 90,
-          "deletions": 0
-        },
-        {
-          "number": 56379,
-          "title": "Add Hindi localization for Self-Healing page",
-          "url": "https://github.com/kubernetes/website/pull/56379",
-          "state": "open",
-          "created": "2026-07-04",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 52,
-          "deletions": 0
-        },
-        {
-          "number": 56380,
-          "title": "[hi] Add Hindi localization for kube-state-metrics page.",
-          "url": "https://github.com/kubernetes/website/pull/56380",
-          "state": "merged",
-          "created": "2026-07-04",
-          "closedAt": "2026-09-16",
-          "mergedAt": "2026-09-16T23:41:21Z",
-          "additions": 46,
-          "deletions": 0
-        },
-        {
-          "number": 56381,
-          "title": "Add Hindi localization for Gang Scheduling page",
-          "url": "https://github.com/kubernetes/website/pull/56381",
-          "state": "open",
-          "created": "2026-07-04",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 49,
-          "deletions": 0
-        },
-        {
-          "number": 56378,
-          "title": "Add Hindi localization for Cluster Components page",
-          "url": "https://github.com/kubernetes/website/pull/56378",
-          "state": "open",
-          "created": "2026-07-04",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 90,
-          "deletions": 0
-        },
-        {
-          "number": 56379,
-          "title": "Add Hindi localization for Self-Healing page",
-          "url": "https://github.com/kubernetes/website/pull/56379",
-          "state": "open",
-          "created": "2026-07-04",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 52,
-          "deletions": 0
-        },
-        {
-          "number": 56380,
-          "title": "[hi] Add Hindi localization for kube-state-metrics page.",
-          "url": "https://github.com/kubernetes/website/pull/56380",
-          "state": "merged",
-          "created": "2026-07-04",
-          "closedAt": "2026-09-16",
-          "mergedAt": "2026-09-16T23:41:21Z",
-          "additions": 46,
-          "deletions": 0
-        },
-        {
-          "number": 56381,
-          "title": "Add Hindi localization for Gang Scheduling page",
-          "url": "https://github.com/kubernetes/website/pull/56381",
-          "state": "open",
-          "created": "2026-07-04",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 49,
-          "deletions": 0
-        },
-        {
-          "number": 56382,
-          "title": "Add Hindi localization for Node Declared Features",
-          "url": "https://github.com/kubernetes/website/pull/56382",
-          "state": "open",
-          "created": "2026-07-04",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 32,
-          "deletions": 0
-        },
-        {
-          "number": 56383,
-          "title": "Add Hindi localization for API Aggregation Layer",
-          "url": "https://github.com/kubernetes/website/pull/56383",
-          "state": "open",
-          "created": "2026-07-04",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 52,
-          "deletions": 0
-        }
-      ]
-    },
-    {
       "full": "meshery/meshery",
       "owner": "meshery",
       "name": "meshery",
@@ -1750,101 +1626,6 @@
           "additions": 108,
           "deletions": 4,
           "mergedBy": "ritzorama"
-        }
-      ]
-    },
-    {
-      "full": "lightningdevkit/rust-lightning",
-      "owner": "lightningdevkit",
-      "name": "rust-lightning",
-      "slug": "lightningdevkit-rust-lightning",
-      "org": "lightningdevkit",
-      "stars": 1374,
-      "reach": "B",
-      "level": "L2",
-      "merged": 2,
-      "open": 0,
-      "closed": 4,
-      "prs": [
-        {
-          "number": 4622,
-          "title": "fuzz: Add cross-version ChannelMonitor roundtrip coverage",
-          "url": "https://github.com/lightningdevkit/rust-lightning/pull/4622",
-          "state": "closed",
-          "created": "2026-05-19",
-          "closedAt": "2026-07-03",
-          "mergedAt": null,
-          "additions": 47,
-          "deletions": 3,
-          "closeReason": "auto",
-          "closeEvidence": "closed by ldk-reviews-bot",
-          "closedBy": "ldk-reviews-bot"
-        },
-        {
-          "number": 4622,
-          "title": "fuzz: Add cross-version ChannelMonitor roundtrip coverage",
-          "url": "https://github.com/lightningdevkit/rust-lightning/pull/4622",
-          "state": "closed",
-          "created": "2026-05-19",
-          "closedAt": "2026-07-03",
-          "mergedAt": null,
-          "additions": 47,
-          "deletions": 3,
-          "closeReason": "auto",
-          "closeEvidence": "closed by ldk-reviews-bot",
-          "closedBy": "ldk-reviews-bot"
-        },
-        {
-          "number": 4499,
-          "title": "fuzz: Add upgrade/downgrade simulation to chanmon_consistency and fix chacha20 build",
-          "url": "https://github.com/lightningdevkit/rust-lightning/pull/4499",
-          "state": "closed",
-          "created": "2026-03-19",
-          "closedAt": "2026-05-21",
-          "mergedAt": null,
-          "additions": 194,
-          "deletions": 39,
-          "closeReason": "declined",
-          "closeEvidence": "closed by @TheBlueMatt",
-          "closedBy": "TheBlueMatt"
-        },
-        {
-          "number": 4499,
-          "title": "fuzz: Add upgrade/downgrade simulation to chanmon_consistency and fix chacha20 build",
-          "url": "https://github.com/lightningdevkit/rust-lightning/pull/4499",
-          "state": "closed",
-          "created": "2026-03-19",
-          "closedAt": "2026-05-21",
-          "mergedAt": null,
-          "additions": 194,
-          "deletions": 39,
-          "closeReason": "declined",
-          "closeEvidence": "closed by @TheBlueMatt",
-          "closedBy": "TheBlueMatt"
-        },
-        {
-          "number": 4478,
-          "title": "This PR addresses the out-of-memory (OOM) errors during the artifact upload stage in the CI pipeline.",
-          "url": "https://github.com/lightningdevkit/rust-lightning/pull/4478",
-          "state": "merged",
-          "created": "2026-03-11",
-          "closedAt": "2026-03-19",
-          "mergedAt": "2026-03-19T14:26:49Z",
-          "additions": 6,
-          "deletions": 3,
-          "mergedBy": "TheBlueMatt"
-        },
-        {
-          "number": 4478,
-          "title": "This PR addresses the out-of-memory (OOM) errors during the artifact upload stage in the CI pipeline.",
-          "url": "https://github.com/lightningdevkit/rust-lightning/pull/4478",
-          "state": "merged",
-          "created": "2026-03-11",
-          "closedAt": "2026-03-19",
-          "mergedAt": "2026-03-19T14:26:49Z",
-          "additions": 6,
-          "deletions": 3,
-          "mergedBy": "TheBlueMatt"
         }
       ]
     },
@@ -2069,7 +1850,7 @@
       "name": "opa",
       "slug": "open-policy-agent-opa",
       "org": "open-policy-agent",
-      "stars": 12556,
+      "stars": 12557,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2099,6 +1880,87 @@
           "additions": 23,
           "deletions": 1,
           "mergedBy": "srenatus"
+        }
+      ]
+    },
+    {
+      "full": "kubernetes/website",
+      "owner": "kubernetes",
+      "name": "website",
+      "slug": "kubernetes-website",
+      "org": "kubernetes",
+      "stars": 5450,
+      "reach": "B",
+      "level": "L3",
+      "merged": 1,
+      "open": 5,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 56378,
+          "title": "Add Hindi localization for Cluster Components page",
+          "url": "https://github.com/kubernetes/website/pull/56378",
+          "state": "open",
+          "created": "2026-07-04",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 90,
+          "deletions": 0
+        },
+        {
+          "number": 56379,
+          "title": "Add Hindi localization for Self-Healing page",
+          "url": "https://github.com/kubernetes/website/pull/56379",
+          "state": "open",
+          "created": "2026-07-04",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 52,
+          "deletions": 0
+        },
+        {
+          "number": 56380,
+          "title": "[hi] Add Hindi localization for kube-state-metrics page.",
+          "url": "https://github.com/kubernetes/website/pull/56380",
+          "state": "merged",
+          "created": "2026-07-04",
+          "closedAt": "2026-09-16",
+          "mergedAt": "2026-09-16T23:41:21Z",
+          "additions": 46,
+          "deletions": 0
+        },
+        {
+          "number": 56381,
+          "title": "Add Hindi localization for Gang Scheduling page",
+          "url": "https://github.com/kubernetes/website/pull/56381",
+          "state": "open",
+          "created": "2026-07-04",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 49,
+          "deletions": 0
+        },
+        {
+          "number": 56382,
+          "title": "Add Hindi localization for Node Declared Features",
+          "url": "https://github.com/kubernetes/website/pull/56382",
+          "state": "open",
+          "created": "2026-07-04",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 32,
+          "deletions": 0
+        },
+        {
+          "number": 56383,
+          "title": "Add Hindi localization for API Aggregation Layer",
+          "url": "https://github.com/kubernetes/website/pull/56383",
+          "state": "open",
+          "created": "2026-07-04",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 52,
+          "deletions": 0
         }
       ]
     },
@@ -2309,6 +2171,116 @@
       ]
     },
     {
+      "full": "cilium/cilium",
+      "owner": "cilium",
+      "name": "cilium",
+      "slug": "cilium-cilium",
+      "org": "cilium",
+      "stars": 25955,
+      "reach": "A",
+      "level": "L1",
+      "merged": 1,
+      "open": 0,
+      "closed": 2,
+      "prs": [
+        {
+          "number": 47561,
+          "title": "cilium-cli/utils/features: use netip.ParseAddr in GetIPFamily",
+          "url": "https://github.com/cilium/cilium/pull/47561",
+          "state": "closed",
+          "created": "2026-07-28",
+          "closedAt": "2026-09-08",
+          "mergedAt": null,
+          "additions": 6,
+          "deletions": 8,
+          "closeReason": "auto",
+          "closeEvidence": "label: stale",
+          "closedBy": "tklauser"
+        },
+        {
+          "number": 47546,
+          "title": "cilium-cli/connectivity: use netip.ParseAddr for the dstIP check",
+          "url": "https://github.com/cilium/cilium/pull/47546",
+          "state": "closed",
+          "created": "2026-07-27",
+          "closedAt": "2026-09-12",
+          "mergedAt": null,
+          "additions": 3,
+          "deletions": 3,
+          "closeReason": "auto",
+          "closeEvidence": "closed by github-actions",
+          "closedBy": "github-actions"
+        },
+        {
+          "number": 47516,
+          "title": "envoy/xds: use netip.ParseAddr to validate the node IP",
+          "url": "https://github.com/cilium/cilium/pull/47516",
+          "state": "merged",
+          "created": "2026-07-26",
+          "closedAt": "2026-07-27",
+          "mergedAt": "2026-07-27T12:13:12Z",
+          "additions": 2,
+          "deletions": 2,
+          "mergedBy": "mhofstetter"
+        }
+      ]
+    },
+    {
+      "full": "lightningdevkit/rust-lightning",
+      "owner": "lightningdevkit",
+      "name": "rust-lightning",
+      "slug": "lightningdevkit-rust-lightning",
+      "org": "lightningdevkit",
+      "stars": 1374,
+      "reach": "B",
+      "level": "L1",
+      "merged": 1,
+      "open": 0,
+      "closed": 2,
+      "prs": [
+        {
+          "number": 4622,
+          "title": "fuzz: Add cross-version ChannelMonitor roundtrip coverage",
+          "url": "https://github.com/lightningdevkit/rust-lightning/pull/4622",
+          "state": "closed",
+          "created": "2026-05-19",
+          "closedAt": "2026-07-03",
+          "mergedAt": null,
+          "additions": 47,
+          "deletions": 3,
+          "closeReason": "auto",
+          "closeEvidence": "closed by ldk-reviews-bot",
+          "closedBy": "ldk-reviews-bot"
+        },
+        {
+          "number": 4499,
+          "title": "fuzz: Add upgrade/downgrade simulation to chanmon_consistency and fix chacha20 build",
+          "url": "https://github.com/lightningdevkit/rust-lightning/pull/4499",
+          "state": "closed",
+          "created": "2026-03-19",
+          "closedAt": "2026-05-21",
+          "mergedAt": null,
+          "additions": 194,
+          "deletions": 39,
+          "closeReason": "declined",
+          "closeEvidence": "closed by @TheBlueMatt",
+          "closedBy": "TheBlueMatt"
+        },
+        {
+          "number": 4478,
+          "title": "This PR addresses the out-of-memory (OOM) errors during the artifact upload stage in the CI pipeline.",
+          "url": "https://github.com/lightningdevkit/rust-lightning/pull/4478",
+          "state": "merged",
+          "created": "2026-03-11",
+          "closedAt": "2026-03-19",
+          "mergedAt": "2026-03-19T14:26:49Z",
+          "additions": 6,
+          "deletions": 3,
+          "mergedBy": "TheBlueMatt"
+        }
+      ]
+    },
+    {
       "full": "AI-Hypercomputer/maxtext",
       "owner": "AI-Hypercomputer",
       "name": "maxtext",
@@ -2354,7 +2326,7 @@
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23545,
+      "stars": 23549,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2646,101 +2618,119 @@
       ]
     },
     {
-      "full": "urunc-dev/urunc",
-      "owner": "urunc-dev",
-      "name": "urunc",
-      "slug": "urunc-dev-urunc",
-      "org": "urunc-dev",
-      "stars": 317,
-      "reach": "C",
+      "full": "flwrlabs/flower",
+      "owner": "flwrlabs",
+      "name": "flower",
+      "slug": "flwrlabs-flower",
+      "org": "flwrlabs",
+      "stars": 7233,
+      "reach": "B",
       "level": "",
       "merged": 0,
-      "open": 0,
-      "closed": 6,
+      "open": 8,
+      "closed": 1,
       "prs": [
         {
-          "number": 812,
-          "title": "fix(hypervisors): treat zombie VMM as dead in killProcess to avoid 2s deadlock",
-          "url": "https://github.com/urunc-dev/urunc/pull/812",
-          "state": "closed",
-          "created": "2026-07-08",
-          "closedAt": "2026-07-09",
+          "number": 7765,
+          "title": "fix(framework): Raise when aggregate_qffl() receives a zero total h value",
+          "url": "https://github.com/flwrlabs/flower/pull/7765",
+          "state": "open",
+          "created": "2026-08-05",
+          "closedAt": null,
           "mergedAt": null,
-          "additions": 60,
+          "additions": 25,
+          "deletions": 2
+        },
+        {
+          "number": 7709,
+          "title": "fix(framework): Raise when Message-API aggregators get zero total weight",
+          "url": "https://github.com/flwrlabs/flower/pull/7709",
+          "state": "open",
+          "created": "2026-07-29",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 27,
+          "deletions": 0
+        },
+        {
+          "number": 7694,
+          "title": "fix(framework): Raise when weighted_loss_avg() receives zero total examples",
+          "url": "https://github.com/flwrlabs/flower/pull/7694",
+          "state": "open",
+          "created": "2026-07-27",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 21,
+          "deletions": 0
+        },
+        {
+          "number": 7652,
+          "title": "fix(framework): Do not crash push_messages() on an empty messages_list",
+          "url": "https://github.com/flwrlabs/flower/pull/7652",
+          "state": "closed",
+          "created": "2026-07-20",
+          "closedAt": "2026-11-01",
+          "mergedAt": null,
+          "additions": 26,
           "deletions": 0,
           "closeReason": "mine",
           "closeEvidence": "closed by me",
           "closedBy": "Atishyy27"
         },
         {
-          "number": 813,
-          "title": "fix(hooks): bound OCI hook stdout/stderr capture to avoid OOM",
-          "url": "https://github.com/urunc-dev/urunc/pull/813",
-          "state": "closed",
-          "created": "2026-07-08",
-          "closedAt": "2026-07-09",
+          "number": 7646,
+          "title": "fix(framework): Raise when aggregate() and aggregate_inplace() receive zero total examples",
+          "url": "https://github.com/flwrlabs/flower/pull/7646",
+          "state": "open",
+          "created": "2026-07-19",
+          "closedAt": null,
           "mergedAt": null,
-          "additions": 90,
-          "deletions": 3,
-          "closeReason": "mine",
-          "closeEvidence": "closed by me",
-          "closedBy": "Atishyy27"
+          "additions": 46,
+          "deletions": 0
         },
         {
-          "number": 681,
-          "title": "fix: close namespace fd after Setns in joinSandboxNetNs",
-          "url": "https://github.com/urunc-dev/urunc/pull/681",
-          "state": "closed",
-          "created": "2026-05-14",
-          "closedAt": "2026-05-14",
+          "number": 7631,
+          "title": "fix(framework): Guard DP clipping against zero-norm updates",
+          "url": "https://github.com/flwrlabs/flower/pull/7631",
+          "state": "open",
+          "created": "2026-07-17",
+          "closedAt": null,
           "mergedAt": null,
-          "additions": 5,
-          "deletions": 0,
-          "closeReason": "superseded",
-          "closeEvidence": "label: duplicate",
-          "closedBy": "Atishyy27"
+          "additions": 39,
+          "deletions": 2
         },
         {
-          "number": 682,
-          "title": "docs: update footer trademark link to LF Projects Series LLC",
-          "url": "https://github.com/urunc-dev/urunc/pull/682",
-          "state": "closed",
-          "created": "2026-05-14",
-          "closedAt": "2026-07-09",
+          "number": 7633,
+          "title": "fix(framework): Validate clipping_range in SecAggPlusWorkflow",
+          "url": "https://github.com/flwrlabs/flower/pull/7633",
+          "state": "open",
+          "created": "2026-07-17",
+          "closedAt": null,
           "mergedAt": null,
-          "additions": 3,
-          "deletions": 3,
-          "closeReason": "mine",
-          "closeEvidence": "closed by me",
-          "closedBy": "Atishyy27"
+          "additions": 45,
+          "deletions": 4
         },
         {
-          "number": 681,
-          "title": "fix: close namespace fd after Setns in joinSandboxNetNs",
-          "url": "https://github.com/urunc-dev/urunc/pull/681",
-          "state": "closed",
-          "created": "2026-05-14",
-          "closedAt": "2026-05-14",
+          "number": 7636,
+          "title": "fix(framework): Handle malformed auth metadata in NodeAuthServerInterceptor",
+          "url": "https://github.com/flwrlabs/flower/pull/7636",
+          "state": "open",
+          "created": "2026-07-17",
+          "closedAt": null,
           "mergedAt": null,
-          "additions": 5,
-          "deletions": 0,
-          "closeReason": "superseded",
-          "closeEvidence": "label: duplicate",
-          "closedBy": "Atishyy27"
+          "additions": 117,
+          "deletions": 2
         },
         {
-          "number": 682,
-          "title": "docs: update footer trademark link to LF Projects Series LLC",
-          "url": "https://github.com/urunc-dev/urunc/pull/682",
-          "state": "closed",
-          "created": "2026-05-14",
-          "closedAt": "2026-07-09",
+          "number": 7637,
+          "title": "fix(datasets): Add missing py.typed marker to flwr-datasets",
+          "url": "https://github.com/flwrlabs/flower/pull/7637",
+          "state": "open",
+          "created": "2026-07-17",
+          "closedAt": null,
           "mergedAt": null,
-          "additions": 3,
-          "deletions": 3,
-          "closeReason": "mine",
-          "closeEvidence": "closed by me",
-          "closedBy": "Atishyy27"
+          "additions": 0,
+          "deletions": 0
         }
       ]
     },
@@ -2815,6 +2805,77 @@
       ]
     },
     {
+      "full": "urunc-dev/urunc",
+      "owner": "urunc-dev",
+      "name": "urunc",
+      "slug": "urunc-dev-urunc",
+      "org": "urunc-dev",
+      "stars": 317,
+      "reach": "C",
+      "level": "",
+      "merged": 0,
+      "open": 0,
+      "closed": 4,
+      "prs": [
+        {
+          "number": 812,
+          "title": "fix(hypervisors): treat zombie VMM as dead in killProcess to avoid 2s deadlock",
+          "url": "https://github.com/urunc-dev/urunc/pull/812",
+          "state": "closed",
+          "created": "2026-07-08",
+          "closedAt": "2026-07-09",
+          "mergedAt": null,
+          "additions": 60,
+          "deletions": 0,
+          "closeReason": "mine",
+          "closeEvidence": "closed by me",
+          "closedBy": "Atishyy27"
+        },
+        {
+          "number": 813,
+          "title": "fix(hooks): bound OCI hook stdout/stderr capture to avoid OOM",
+          "url": "https://github.com/urunc-dev/urunc/pull/813",
+          "state": "closed",
+          "created": "2026-07-08",
+          "closedAt": "2026-07-09",
+          "mergedAt": null,
+          "additions": 90,
+          "deletions": 3,
+          "closeReason": "mine",
+          "closeEvidence": "closed by me",
+          "closedBy": "Atishyy27"
+        },
+        {
+          "number": 681,
+          "title": "fix: close namespace fd after Setns in joinSandboxNetNs",
+          "url": "https://github.com/urunc-dev/urunc/pull/681",
+          "state": "closed",
+          "created": "2026-05-14",
+          "closedAt": "2026-05-14",
+          "mergedAt": null,
+          "additions": 5,
+          "deletions": 0,
+          "closeReason": "superseded",
+          "closeEvidence": "label: duplicate",
+          "closedBy": "Atishyy27"
+        },
+        {
+          "number": 682,
+          "title": "docs: update footer trademark link to LF Projects Series LLC",
+          "url": "https://github.com/urunc-dev/urunc/pull/682",
+          "state": "closed",
+          "created": "2026-05-14",
+          "closedAt": "2026-07-09",
+          "mergedAt": null,
+          "additions": 3,
+          "deletions": 3,
+          "closeReason": "mine",
+          "closeEvidence": "closed by me",
+          "closedBy": "Atishyy27"
+        }
+      ]
+    },
+    {
       "full": "conda/rattler",
       "owner": "conda",
       "name": "rattler",
@@ -2858,54 +2919,6 @@
           "closedAt": null,
           "mergedAt": null,
           "additions": 101,
-          "deletions": 0
-        }
-      ]
-    },
-    {
-      "full": "flwrlabs/flower",
-      "owner": "flwrlabs",
-      "name": "flower",
-      "slug": "flwrlabs-flower",
-      "org": "flwrlabs",
-      "stars": 7233,
-      "reach": "B",
-      "level": "",
-      "merged": 0,
-      "open": 3,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 7765,
-          "title": "fix(framework): Raise when aggregate_qffl() receives a zero total h value",
-          "url": "https://github.com/flwrlabs/flower/pull/7765",
-          "state": "open",
-          "created": "2026-08-05",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 25,
-          "deletions": 2
-        },
-        {
-          "number": 7709,
-          "title": "fix(framework): Raise when Message-API aggregators get zero total weight",
-          "url": "https://github.com/flwrlabs/flower/pull/7709",
-          "state": "open",
-          "created": "2026-07-29",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 27,
-          "deletions": 0
-        },
-        {
-          "number": 7694,
-          "title": "fix(framework): Raise when weighted_loss_avg() receives zero total examples",
-          "url": "https://github.com/flwrlabs/flower/pull/7694",
-          "state": "open",
-          "created": "2026-07-27",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 21,
           "deletions": 0
         }
       ]
@@ -3007,88 +3020,50 @@
       ]
     },
     {
-      "full": "cbomkit/sonar-cryptography",
-      "owner": "cbomkit",
-      "name": "sonar-cryptography",
-      "slug": "cbomkit-sonar-cryptography",
-      "org": "cbomkit",
-      "stars": 100,
+      "full": "spdx/tools-python",
+      "owner": "spdx",
+      "name": "tools-python",
+      "slug": "spdx-tools-python",
+      "org": "spdx",
+      "stars": 261,
       "reach": "C",
       "level": "",
       "merged": 0,
-      "open": 0,
-      "closed": 2,
+      "open": 3,
+      "closed": 0,
       "prs": [
         {
-          "number": 412,
-          "title": "Memory monitoring for large project analysis",
-          "url": "https://github.com/cbomkit/sonar-cryptography/pull/412",
-          "state": "closed",
-          "created": "2026-05-14",
-          "closedAt": "2026-05-14",
+          "number": 904,
+          "title": "fix: reject an uppercase checksum value instead of silently dropping it",
+          "url": "https://github.com/spdx/tools-python/pull/904",
+          "state": "open",
+          "created": "2026-07-29",
+          "closedAt": null,
           "mergedAt": null,
           "additions": 15,
-          "deletions": 0,
-          "closeReason": "declined",
-          "closeEvidence": "closed by @san-zrl",
-          "closedBy": "san-zrl"
+          "deletions": 1
         },
         {
-          "number": 412,
-          "title": "Memory monitoring for large project analysis",
-          "url": "https://github.com/cbomkit/sonar-cryptography/pull/412",
-          "state": "closed",
-          "created": "2026-05-14",
-          "closedAt": "2026-05-14",
+          "number": 902,
+          "title": "fix: raise a clear error for an spdx_id with multiple colons",
+          "url": "https://github.com/spdx/tools-python/pull/902",
+          "state": "open",
+          "created": "2026-07-27",
+          "closedAt": null,
           "mergedAt": null,
-          "additions": 15,
-          "deletions": 0,
-          "closeReason": "declined",
-          "closeEvidence": "closed by @san-zrl",
-          "closedBy": "san-zrl"
-        }
-      ]
-    },
-    {
-      "full": "fedimint/ecash-app",
-      "owner": "fedimint",
-      "name": "ecash-app",
-      "slug": "fedimint-ecash-app",
-      "org": "fedimint",
-      "stars": 33,
-      "reach": "C",
-      "level": "",
-      "merged": 0,
-      "open": 0,
-      "closed": 2,
-      "prs": [
-        {
-          "number": 413,
-          "title": "fix: Restart client connections when client comes into foreground",
-          "url": "https://github.com/fedimint/ecash-app/pull/413",
-          "state": "closed",
-          "created": "2026-03-21",
-          "closedAt": "2026-03-24",
-          "mergedAt": null,
-          "additions": 14,
-          "deletions": 0,
-          "closeReason": "declined",
-          "closeEvidence": "closed by @m1sterc001guy",
-          "closedBy": "m1sterc001guy"
+          "additions": 25,
+          "deletions": 1
         },
         {
-          "number": 413,
-          "title": "fix: Restart client connections when client comes into foreground",
-          "url": "https://github.com/fedimint/ecash-app/pull/413",
-          "state": "closed",
-          "created": "2026-03-21",
-          "closedAt": "2026-03-24",
+          "number": 900,
+          "title": "Fix ExternalDocumentRef checksum parsing to accept all algorithms",
+          "url": "https://github.com/spdx/tools-python/pull/900",
+          "state": "open",
+          "created": "2026-07-09",
+          "closedAt": null,
           "mergedAt": null,
-          "additions": 14,
-          "deletions": 0,
-          "closeReason": "declined",
-          "closeEvidence": "closed by @m1sterc001guy",
-          "closedBy": "m1sterc001guy"
+          "additions": 36,
+          "deletions": 2
         }
       ]
     },
@@ -3176,6 +3151,49 @@
       ]
     },
     {
+      "full": "kubeflow/pipelines",
+      "owner": "kubeflow",
+      "name": "pipelines",
+      "slug": "kubeflow-pipelines",
+      "org": "kubeflow",
+      "stars": 4276,
+      "reach": "B",
+      "level": "",
+      "merged": 0,
+      "open": 0,
+      "closed": 2,
+      "prs": [
+        {
+          "number": 14038,
+          "title": "fix(backend): guard toModelRun against a malformed PipelineInfo in the pipeline spec",
+          "url": "https://github.com/kubeflow/pipelines/pull/14038",
+          "state": "closed",
+          "created": "2026-08-14",
+          "closedAt": "2026-09-23",
+          "mergedAt": null,
+          "additions": 35,
+          "deletions": 2,
+          "closeReason": "declined",
+          "closeEvidence": "closed by @droctothorpe",
+          "closedBy": "droctothorpe"
+        },
+        {
+          "number": 13877,
+          "title": "fix(cache): avoid admission-webhook panic on malformed ARGO_TEMPLATE",
+          "url": "https://github.com/kubeflow/pipelines/pull/13877",
+          "state": "closed",
+          "created": "2026-07-26",
+          "closedAt": "2026-09-23",
+          "mergedAt": null,
+          "additions": 29,
+          "deletions": 1,
+          "closeReason": "declined",
+          "closeEvidence": "closed by @droctothorpe",
+          "closedBy": "droctothorpe"
+        }
+      ]
+    },
+    {
       "full": "kubeflow/sdk",
       "owner": "kubeflow",
       "name": "sdk",
@@ -3256,43 +3274,6 @@
       ]
     },
     {
-      "full": "spdx/tools-python",
-      "owner": "spdx",
-      "name": "tools-python",
-      "slug": "spdx-tools-python",
-      "org": "spdx",
-      "stars": 261,
-      "reach": "C",
-      "level": "",
-      "merged": 0,
-      "open": 2,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 904,
-          "title": "fix: reject an uppercase checksum value instead of silently dropping it",
-          "url": "https://github.com/spdx/tools-python/pull/904",
-          "state": "open",
-          "created": "2026-07-29",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 15,
-          "deletions": 1
-        },
-        {
-          "number": 900,
-          "title": "Fix ExternalDocumentRef checksum parsing to accept all algorithms",
-          "url": "https://github.com/spdx/tools-python/pull/900",
-          "state": "open",
-          "created": "2026-07-09",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 36,
-          "deletions": 2
-        }
-      ]
-    },
-    {
       "full": "youki-dev/youki",
       "owner": "youki-dev",
       "name": "youki",
@@ -3362,31 +3343,31 @@
       ]
     },
     {
-      "full": "cilium/cilium",
-      "owner": "cilium",
-      "name": "cilium",
-      "slug": "cilium-cilium",
-      "org": "cilium",
-      "stars": 25954,
-      "reach": "A",
+      "full": "cbomkit/sonar-cryptography",
+      "owner": "cbomkit",
+      "name": "sonar-cryptography",
+      "slug": "cbomkit-sonar-cryptography",
+      "org": "cbomkit",
+      "stars": 100,
+      "reach": "C",
       "level": "",
       "merged": 0,
       "open": 0,
       "closed": 1,
       "prs": [
         {
-          "number": 47561,
-          "title": "cilium-cli/utils/features: use netip.ParseAddr in GetIPFamily",
-          "url": "https://github.com/cilium/cilium/pull/47561",
+          "number": 412,
+          "title": "Memory monitoring for large project analysis",
+          "url": "https://github.com/cbomkit/sonar-cryptography/pull/412",
           "state": "closed",
-          "created": "2026-07-28",
-          "closedAt": "2026-09-08",
+          "created": "2026-05-14",
+          "closedAt": "2026-05-14",
           "mergedAt": null,
-          "additions": 6,
-          "deletions": 8,
-          "closeReason": "auto",
-          "closeEvidence": "label: stale",
-          "closedBy": "tklauser"
+          "additions": 15,
+          "deletions": 0,
+          "closeReason": "declined",
+          "closeEvidence": "closed by @san-zrl",
+          "closedBy": "san-zrl"
         }
       ]
     },
@@ -3416,6 +3397,35 @@
           "closeReason": "declined",
           "closeEvidence": "closed by @mishushakov",
           "closedBy": "mishushakov"
+        }
+      ]
+    },
+    {
+      "full": "fedimint/ecash-app",
+      "owner": "fedimint",
+      "name": "ecash-app",
+      "slug": "fedimint-ecash-app",
+      "org": "fedimint",
+      "stars": 33,
+      "reach": "C",
+      "level": "",
+      "merged": 0,
+      "open": 0,
+      "closed": 1,
+      "prs": [
+        {
+          "number": 413,
+          "title": "fix: Restart client connections when client comes into foreground",
+          "url": "https://github.com/fedimint/ecash-app/pull/413",
+          "state": "closed",
+          "created": "2026-03-21",
+          "closedAt": "2026-03-24",
+          "mergedAt": null,
+          "additions": 14,
+          "deletions": 0,
+          "closeReason": "declined",
+          "closeEvidence": "closed by @m1sterc001guy",
+          "closedBy": "m1sterc001guy"
         }
       ]
     },
@@ -3451,7 +3461,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 18664,
+      "stars": 18667,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3501,35 +3511,6 @@
       ]
     },
     {
-      "full": "kubeflow/pipelines",
-      "owner": "kubeflow",
-      "name": "pipelines",
-      "slug": "kubeflow-pipelines",
-      "org": "kubeflow",
-      "stars": 4276,
-      "reach": "B",
-      "level": "",
-      "merged": 0,
-      "open": 0,
-      "closed": 1,
-      "prs": [
-        {
-          "number": 14038,
-          "title": "fix(backend): guard toModelRun against a malformed PipelineInfo in the pipeline spec",
-          "url": "https://github.com/kubeflow/pipelines/pull/14038",
-          "state": "closed",
-          "created": "2026-08-14",
-          "closedAt": "2026-09-23",
-          "mergedAt": null,
-          "additions": 35,
-          "deletions": 2,
-          "closeReason": "declined",
-          "closeEvidence": "closed by @droctothorpe",
-          "closedBy": "droctothorpe"
-        }
-      ]
-    },
-    {
       "full": "langfuse/langfuse-python",
       "owner": "langfuse",
       "name": "langfuse-python",
@@ -3552,6 +3533,32 @@
           "mergedAt": null,
           "additions": 44,
           "deletions": 0
+        }
+      ]
+    },
+    {
+      "full": "meshery/schemas",
+      "owner": "meshery",
+      "name": "schemas",
+      "slug": "meshery-schemas",
+      "org": "meshery",
+      "stars": 92,
+      "reach": "C",
+      "level": "",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 1096,
+          "title": "fix(validation): validate every non-deprecated construct version",
+          "url": "https://github.com/meshery/schemas/pull/1096",
+          "state": "open",
+          "created": "2026-07-26",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 56,
+          "deletions": 19
         }
       ]
     },
@@ -3587,7 +3594,7 @@
       "name": "pyannote-audio",
       "slug": "pyannote-pyannote-audio",
       "org": "pyannote",
-      "stars": 10863,
+      "stars": 10864,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3819,7 +3826,7 @@
     {
       "key": "superseded",
       "label": "Replaced by another PR",
-      "count": 2
+      "count": 1
     },
     {
       "key": "auto",
@@ -3834,8 +3841,8 @@
     {
       "key": "declined",
       "label": "Closed by a maintainer",
-      "count": 23
+      "count": 21
     }
   ],
-  "fetchedAt": "2026-12-02T15:56:48.799Z"
+  "fetchedAt": "2026-12-02T17:55:02.212Z"
 }
