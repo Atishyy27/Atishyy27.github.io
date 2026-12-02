@@ -1210,7 +1210,7 @@
           "created": "2026-11-21",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 6622,
+          "additions": 6678,
           "deletions": 258
         },
         {
@@ -1811,7 +1811,7 @@
       "name": "decluttarr",
       "slug": "manimatter-decluttarr",
       "org": "ManiMatter",
-      "stars": 910,
+      "stars": 911,
       "reach": "D",
       "level": "L3",
       "merged": 2,
@@ -1889,7 +1889,7 @@
       "name": "website",
       "slug": "kubernetes-website",
       "org": "kubernetes",
-      "stars": 5449,
+      "stars": 5450,
       "reach": "B",
       "level": "L3",
       "merged": 1,
@@ -2596,7 +2596,7 @@
       "name": "shap",
       "slug": "shap-shap",
       "org": "shap",
-      "stars": 25907,
+      "stars": 25908,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3073,7 +3073,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 18349,
+      "stars": 18352,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3236,7 +3236,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29055,
+      "stars": 29056,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3279,7 +3279,7 @@
       "name": "youki",
       "slug": "youki-dev-youki",
       "org": "youki-dev",
-      "stars": 7732,
+      "stars": 7733,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3594,7 +3594,7 @@
       "name": "pyannote-audio",
       "slug": "pyannote-pyannote-audio",
       "org": "pyannote",
-      "stars": 10863,
+      "stars": 10862,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3844,5 +3844,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-02T21:55:35.992Z"
+  "fetchedAt": "2026-12-02T23:55:49.542Z"
 }
