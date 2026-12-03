@@ -1210,7 +1210,7 @@
           "created": "2026-11-21",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 6939,
+          "additions": 7124,
           "deletions": 259
         },
         {
@@ -1538,7 +1538,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12411,
+      "stars": 12410,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2107,7 +2107,7 @@
       "name": "pixi",
       "slug": "prefix-dev-pixi",
       "org": "prefix-dev",
-      "stars": 8033,
+      "stars": 8032,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2176,7 +2176,7 @@
       "name": "cilium",
       "slug": "cilium-cilium",
       "org": "cilium",
-      "stars": 25959,
+      "stars": 25960,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2353,7 +2353,7 @@
       "name": "open_spiel",
       "slug": "google-deepmind-open-spiel",
       "org": "google-deepmind",
-      "stars": 5637,
+      "stars": 5638,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -3073,7 +3073,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 18371,
+      "stars": 18377,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3236,7 +3236,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29067,
+      "stars": 29069,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3279,7 +3279,7 @@
       "name": "youki",
       "slug": "youki-dev-youki",
       "org": "youki-dev",
-      "stars": 7735,
+      "stars": 7734,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3377,7 +3377,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15120,
+      "stars": 15121,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3844,5 +3844,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-03T17:55:42.313Z"
+  "fetchedAt": "2026-12-03T19:55:35.846Z"
 }
