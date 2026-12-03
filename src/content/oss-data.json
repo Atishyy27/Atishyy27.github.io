@@ -5,14 +5,14 @@
   "totals": {
     "contributions": 68,
     "merged": 59,
-    "open": 62,
+    "open": 63,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
-    "prs": 168,
-    "orgs": 49,
+    "prs": 169,
+    "orgs": 50,
     "orgsLanded": 29,
-    "repos": 58,
+    "repos": 59,
     "reposLanded": 30
   },
   "orgs": [
@@ -633,6 +633,22 @@
       ]
     },
     {
+      "org": "hickory-dns",
+      "slug": "hickory-dns",
+      "avatar": "https://github.com/hickory-dns.png",
+      "kind": "Organization",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 0,
+      "level": "",
+      "repos": [
+        "hickory-dns/hickory-dns"
+      ]
+    },
+    {
       "org": "langfuse",
       "slug": "langfuse",
       "avatar": "https://github.com/langfuse.png",
@@ -816,7 +832,7 @@
       "name": "fedimint",
       "slug": "fedimint-fedimint",
       "org": "fedimint",
-      "stars": 709,
+      "stars": 710,
       "reach": "C",
       "level": "L3",
       "merged": 8,
@@ -1538,7 +1554,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12410,
+      "stars": 12412,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -1850,7 +1866,7 @@
       "name": "opa",
       "slug": "open-policy-agent-opa",
       "org": "open-policy-agent",
-      "stars": 12559,
+      "stars": 12560,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2176,7 +2192,7 @@
       "name": "cilium",
       "slug": "cilium-cilium",
       "org": "cilium",
-      "stars": 25960,
+      "stars": 25963,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2326,7 +2342,7 @@
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23561,
+      "stars": 23563,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2623,7 +2639,7 @@
       "name": "flower",
       "slug": "flwrlabs-flower",
       "org": "flwrlabs",
-      "stars": 7234,
+      "stars": 7235,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -2740,7 +2756,7 @@
       "name": "meshkit",
       "slug": "meshery-meshkit",
       "org": "meshery",
-      "stars": 246,
+      "stars": 247,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -3073,7 +3089,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 18377,
+      "stars": 18382,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3236,7 +3252,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29069,
+      "stars": 29070,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3377,7 +3393,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15121,
+      "stars": 15123,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3461,7 +3477,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 18695,
+      "stars": 18696,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3511,6 +3527,32 @@
       ]
     },
     {
+      "full": "hickory-dns/hickory-dns",
+      "owner": "hickory-dns",
+      "name": "hickory-dns",
+      "slug": "hickory-dns-hickory-dns",
+      "org": "hickory-dns",
+      "stars": 5519,
+      "reach": "B",
+      "level": "",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 4269,
+          "title": "bin: reject non-finite and overflowing timeouts",
+          "url": "https://github.com/hickory-dns/hickory-dns/pull/4269",
+          "state": "open",
+          "created": "2026-12-03",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 8,
+          "deletions": 1
+        }
+      ]
+    },
+    {
       "full": "langfuse/langfuse-python",
       "owner": "langfuse",
       "name": "langfuse-python",
@@ -3542,7 +3584,7 @@
       "name": "schemas",
       "slug": "meshery-schemas",
       "org": "meshery",
-      "stars": 92,
+      "stars": 93,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -3594,7 +3636,7 @@
       "name": "pyannote-audio",
       "slug": "pyannote-pyannote-audio",
       "org": "pyannote",
-      "stars": 10866,
+      "stars": 10868,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3844,5 +3886,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-03T19:55:35.846Z"
+  "fetchedAt": "2026-12-03T21:58:01.742Z"
 }
