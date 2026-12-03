@@ -2488,7 +2488,7 @@
       "name": "uiautomator2",
       "slug": "openatx-uiautomator2",
       "org": "openatx",
-      "stars": 8562,
+      "stars": 8564,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -3073,7 +3073,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 18356,
+      "stars": 18357,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3156,7 +3156,7 @@
       "name": "pipelines",
       "slug": "kubeflow-pipelines",
       "org": "kubeflow",
-      "stars": 4276,
+      "stars": 4275,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3377,7 +3377,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15108,
+      "stars": 15109,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3461,7 +3461,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 18675,
+      "stars": 18676,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3844,5 +3844,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-03T03:55:15.309Z"
+  "fetchedAt": "2026-12-03T04:50:51.394Z"
 }
