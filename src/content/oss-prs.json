@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-04T19:56:30.400Z",
+ "generated": "2026-12-04T21:55:45.092Z",
  "level_note": "per repo from merged counts and author association; kind from the PR title and labels unless set by hand",
  "prs": [
+  {
+   "repo": "hickory-dns/hickory-dns",
+   "number": 4269,
+   "title": "bin: reject non-finite and overflowing timeouts",
+   "url": "https://github.com/hickory-dns/hickory-dns/pull/4269",
+   "merged_at": "2026-12-04T21:41:40Z",
+   "size": 15,
+   "kind": "Fix",
+   "level": "L1",
+   "reach": "B"
+  },
   {
    "repo": "conda-forge/conda-smithy",
    "number": 2708,

@@ -3,17 +3,17 @@
   "user": "Atishyy27",
   "definition": "A contribution is a merged pull request, a commit of mine that a maintainer carried through their own pull request, or a bug report of mine that was fixed upstream. Open pull requests are counted beside it, not inside it. Public repositories I do not own, counted from GitHub itself.",
   "totals": {
-    "contributions": 68,
-    "merged": 59,
-    "open": 63,
+    "contributions": 69,
+    "merged": 60,
+    "open": 62,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
     "prs": 169,
     "orgs": 50,
-    "orgsLanded": 29,
+    "orgsLanded": 30,
     "repos": 59,
-    "reposLanded": 30
+    "reposLanded": 31
   },
   "orgs": [
     {
@@ -390,6 +390,22 @@
       "repos": []
     },
     {
+      "org": "hickory-dns",
+      "slug": "hickory-dns",
+      "avatar": "https://github.com/hickory-dns.png",
+      "kind": "Organization",
+      "merged": 1,
+      "open": 0,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 1,
+      "level": "L1",
+      "repos": [
+        "hickory-dns/hickory-dns"
+      ]
+    },
+    {
       "org": "hyperledger",
       "slug": "hyperledger",
       "avatar": "https://github.com/hyperledger.png",
@@ -630,22 +646,6 @@
       "level": "",
       "repos": [
         "hibiken/asynq"
-      ]
-    },
-    {
-      "org": "hickory-dns",
-      "slug": "hickory-dns",
-      "avatar": "https://github.com/hickory-dns.png",
-      "kind": "Organization",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 0,
-      "level": "",
-      "repos": [
-        "hickory-dns/hickory-dns"
       ]
     },
     {
@@ -1341,7 +1341,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33455,
+      "stars": 33459,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1554,7 +1554,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12422,
+      "stars": 12423,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -1866,7 +1866,7 @@
       "name": "opa",
       "slug": "open-policy-agent-opa",
       "org": "open-policy-agent",
-      "stars": 12566,
+      "stars": 12567,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2123,7 +2123,7 @@
       "name": "pixi",
       "slug": "prefix-dev-pixi",
       "org": "prefix-dev",
-      "stars": 8032,
+      "stars": 8034,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2192,7 +2192,7 @@
       "name": "cilium",
       "slug": "cilium-cilium",
       "org": "cilium",
-      "stars": 25962,
+      "stars": 25959,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2342,7 +2342,7 @@
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23567,
+      "stars": 23569,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2414,6 +2414,33 @@
           "additions": 31,
           "deletions": 0,
           "mergedBy": "pellared"
+        }
+      ]
+    },
+    {
+      "full": "hickory-dns/hickory-dns",
+      "owner": "hickory-dns",
+      "name": "hickory-dns",
+      "slug": "hickory-dns-hickory-dns",
+      "org": "hickory-dns",
+      "stars": 5519,
+      "reach": "B",
+      "level": "L1",
+      "merged": 1,
+      "open": 0,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 4269,
+          "title": "bin: reject non-finite and overflowing timeouts",
+          "url": "https://github.com/hickory-dns/hickory-dns/pull/4269",
+          "state": "merged",
+          "created": "2026-12-03",
+          "closedAt": "2026-12-04",
+          "mergedAt": "2026-12-04T21:41:40Z",
+          "additions": 11,
+          "deletions": 4,
+          "mergedBy": "djc"
         }
       ]
     },
@@ -3089,7 +3116,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 18406,
+      "stars": 18408,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3252,7 +3279,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29090,
+      "stars": 29091,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3393,7 +3420,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15132,
+      "stars": 15134,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3477,7 +3504,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 18723,
+      "stars": 18726,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3523,32 +3550,6 @@
           "mergedAt": null,
           "additions": 410,
           "deletions": 0
-        }
-      ]
-    },
-    {
-      "full": "hickory-dns/hickory-dns",
-      "owner": "hickory-dns",
-      "name": "hickory-dns",
-      "slug": "hickory-dns-hickory-dns",
-      "org": "hickory-dns",
-      "stars": 5519,
-      "reach": "B",
-      "level": "",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 4269,
-          "title": "bin: reject non-finite and overflowing timeouts",
-          "url": "https://github.com/hickory-dns/hickory-dns/pull/4269",
-          "state": "open",
-          "created": "2026-12-03",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 9,
-          "deletions": 5
         }
       ]
     },
@@ -3886,5 +3887,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-04T19:56:30.400Z"
+  "fetchedAt": "2026-12-04T21:55:45.092Z"
 }
