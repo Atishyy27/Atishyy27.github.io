@@ -1554,7 +1554,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12423,
+      "stars": 12422,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -3116,7 +3116,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 18408,
+      "stars": 18407,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3279,7 +3279,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29091,
+      "stars": 29089,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3887,5 +3887,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-04T21:55:45.092Z"
+  "fetchedAt": "2026-12-04T22:27:01.771Z"
 }
