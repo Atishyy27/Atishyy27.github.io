@@ -1341,7 +1341,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33459,
+      "stars": 33460,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -2192,7 +2192,7 @@
       "name": "cilium",
       "slug": "cilium-cilium",
       "org": "cilium",
-      "stars": 25959,
+      "stars": 25957,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3020,7 +3020,7 @@
       "name": "sktime",
       "slug": "sktime-sktime",
       "org": "sktime",
-      "stars": 10116,
+      "stars": 10114,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3116,7 +3116,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 18407,
+      "stars": 18408,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3279,7 +3279,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29089,
+      "stars": 29087,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3504,7 +3504,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 18726,
+      "stars": 18728,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3887,5 +3887,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-04T22:27:01.771Z"
+  "fetchedAt": "2026-12-04T23:55:18.052Z"
 }
