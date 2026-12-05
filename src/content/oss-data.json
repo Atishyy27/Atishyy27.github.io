@@ -2342,7 +2342,7 @@
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23568,
+      "stars": 23569,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2612,7 +2612,7 @@
       "name": "pypdf",
       "slug": "py-pdf-pypdf",
       "org": "py-pdf",
-      "stars": 10330,
+      "stars": 10331,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3279,7 +3279,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29086,
+      "stars": 29087,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3887,5 +3887,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-05T03:54:49.850Z"
+  "fetchedAt": "2026-12-05T04:14:00.847Z"
 }
