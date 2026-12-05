@@ -1226,8 +1226,8 @@
           "created": "2026-11-21",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 7124,
-          "deletions": 259
+          "additions": 7284,
+          "deletions": 273
         },
         {
           "number": 1131,
@@ -1341,7 +1341,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33465,
+      "stars": 33467,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -2123,7 +2123,7 @@
       "name": "pixi",
       "slug": "prefix-dev-pixi",
       "org": "prefix-dev",
-      "stars": 8038,
+      "stars": 8039,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2423,7 +2423,7 @@
       "name": "hickory-dns",
       "slug": "hickory-dns-hickory-dns",
       "org": "hickory-dns",
-      "stars": 5521,
+      "stars": 5522,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2477,7 +2477,7 @@
       "name": "jc",
       "slug": "kellyjonbrazil-jc",
       "org": "kellyjonbrazil",
-      "stars": 8712,
+      "stars": 8713,
       "reach": "D",
       "level": "L1",
       "merged": 1,
@@ -3242,7 +3242,7 @@
       "name": "sdk",
       "slug": "kubeflow-sdk",
       "org": "kubeflow",
-      "stars": 163,
+      "stars": 164,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -3420,7 +3420,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15141,
+      "stars": 15143,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3887,5 +3887,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-05T20:49:41.465Z"
+  "fetchedAt": "2026-12-05T22:15:51.901Z"
 }
