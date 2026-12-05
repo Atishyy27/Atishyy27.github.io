@@ -1554,7 +1554,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12425,
+      "stars": 12427,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -1866,7 +1866,7 @@
       "name": "opa",
       "slug": "open-policy-agent-opa",
       "org": "open-policy-agent",
-      "stars": 12566,
+      "stars": 12565,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2086,8 +2086,8 @@
           "created": "2026-11-09",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 115,
-          "deletions": 16
+          "additions": 190,
+          "deletions": 86
         },
         {
           "number": 2851,
@@ -2192,7 +2192,7 @@
       "name": "cilium",
       "slug": "cilium-cilium",
       "org": "cilium",
-      "stars": 25959,
+      "stars": 25958,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3116,7 +3116,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 18418,
+      "stars": 18422,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3504,7 +3504,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 18736,
+      "stars": 18737,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3887,5 +3887,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-05T10:59:20.143Z"
+  "fetchedAt": "2026-12-05T12:12:34.495Z"
 }
