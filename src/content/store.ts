@@ -45,8 +45,8 @@ export const listings: Listing[] = [
     store: "Chrome Web Store",
     cta: "Add to Chrome",
     href: "https://chromewebstore.google.com/detail/leetcode-analytics/pcgnpclciloahjpjhhmjbalpcdmlkpba",
-    users: "228 users",
-    countedOn: "2026-12-05",
+    users: "221 users",
+    countedOn: "2026-12-06",
     icon: "/ext/leetcode-analytics.webp",
   },
   {
