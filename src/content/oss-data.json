@@ -5,14 +5,14 @@
   "totals": {
     "contributions": 69,
     "merged": 60,
-    "open": 62,
+    "open": 63,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
-    "prs": 169,
-    "orgs": 50,
+    "prs": 170,
+    "orgs": 51,
     "orgsLanded": 30,
-    "repos": 59,
+    "repos": 60,
     "reposLanded": 31
   },
   "orgs": [
@@ -681,6 +681,22 @@
       ]
     },
     {
+      "org": "ruvnet",
+      "slug": "ruvnet",
+      "avatar": "https://github.com/ruvnet.png",
+      "kind": "User",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 0,
+      "level": "",
+      "repos": [
+        "ruvnet/RuView"
+      ]
+    },
+    {
       "org": "sarvamai",
       "slug": "sarvamai",
       "avatar": "https://github.com/sarvamai.png",
@@ -1341,7 +1357,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33468,
+      "stars": 33470,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1554,7 +1570,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12427,
+      "stars": 12428,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -1718,7 +1734,7 @@
       "name": "kmesh",
       "slug": "kmesh-net-kmesh",
       "org": "kmesh-net",
-      "stars": 770,
+      "stars": 771,
       "reach": "C",
       "level": "L2",
       "merged": 2,
@@ -2369,7 +2385,7 @@
       "name": "open_spiel",
       "slug": "google-deepmind-open-spiel",
       "org": "google-deepmind",
-      "stars": 5641,
+      "stars": 5642,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2504,7 +2520,7 @@
       "name": "opentelemetry-collector-contrib",
       "slug": "open-telemetry-opentelemetry-collector-contrib",
       "org": "open-telemetry",
-      "stars": 5078,
+      "stars": 5079,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2531,7 +2547,7 @@
       "name": "uiautomator2",
       "slug": "openatx-uiautomator2",
       "org": "openatx",
-      "stars": 8567,
+      "stars": 8568,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2612,7 +2628,7 @@
       "name": "pypdf",
       "slug": "py-pdf-pypdf",
       "org": "py-pdf",
-      "stars": 10332,
+      "stars": 10333,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2639,7 +2655,7 @@
       "name": "shap",
       "slug": "shap-shap",
       "org": "shap",
-      "stars": 25912,
+      "stars": 25911,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3116,7 +3132,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 18440,
+      "stars": 18441,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3279,7 +3295,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29100,
+      "stars": 29101,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3322,7 +3338,7 @@
       "name": "youki",
       "slug": "youki-dev-youki",
       "org": "youki-dev",
-      "stars": 7735,
+      "stars": 7736,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3504,7 +3520,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 18756,
+      "stars": 18758,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3637,7 +3653,7 @@
       "name": "pyannote-audio",
       "slug": "pyannote-pyannote-audio",
       "org": "pyannote",
-      "stars": 10874,
+      "stars": 10875,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3657,6 +3673,32 @@
           "closeReason": "declined",
           "closeEvidence": "closed by @hbredin",
           "closedBy": "hbredin"
+        }
+      ]
+    },
+    {
+      "full": "ruvnet/RuView",
+      "owner": "ruvnet",
+      "name": "RuView",
+      "slug": "ruvnet-ruview",
+      "org": "ruvnet",
+      "stars": 106270,
+      "reach": "D",
+      "level": "",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 2700,
+          "title": "fix(sensing-server): bound RVF decode capacities by the remaining bytes",
+          "url": "https://github.com/ruvnet/RuView/pull/2700",
+          "state": "open",
+          "created": "2026-12-06",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 29,
+          "deletions": 8
         }
       ]
     },
@@ -3887,5 +3929,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-06T09:56:31.227Z"
+  "fetchedAt": "2026-12-06T11:55:06.323Z"
 }
