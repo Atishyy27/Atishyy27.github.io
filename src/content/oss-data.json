@@ -1243,8 +1243,8 @@
           "created": "2026-11-21",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 7284,
-          "deletions": 273
+          "additions": 9003,
+          "deletions": 422
         },
         {
           "number": 1131,
@@ -1358,7 +1358,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33474,
+      "stars": 33473,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -2209,7 +2209,7 @@
       "name": "cilium",
       "slug": "cilium-cilium",
       "org": "cilium",
-      "stars": 25961,
+      "stars": 25962,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2359,7 +2359,7 @@
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23574,
+      "stars": 23575,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2521,7 +2521,7 @@
       "name": "opentelemetry-collector-contrib",
       "slug": "open-telemetry-opentelemetry-collector-contrib",
       "org": "open-telemetry",
-      "stars": 5080,
+      "stars": 5081,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2683,7 +2683,7 @@
       "name": "flower",
       "slug": "flwrlabs-flower",
       "org": "flwrlabs",
-      "stars": 7236,
+      "stars": 7237,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3074,8 +3074,8 @@
           "created": "2026-09-20",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 175,
-          "deletions": 8
+          "additions": 216,
+          "deletions": 9
         }
       ]
     },
@@ -3133,7 +3133,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 18458,
+      "stars": 18459,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3296,7 +3296,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29106,
+      "stars": 29107,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3339,7 +3339,7 @@
       "name": "youki",
       "slug": "youki-dev-youki",
       "org": "youki-dev",
-      "stars": 7738,
+      "stars": 7737,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3521,7 +3521,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 18761,
+      "stars": 18762,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3550,7 +3550,7 @@
       "name": "asynq",
       "slug": "hibiken-asynq",
       "org": "hibiken",
-      "stars": 13864,
+      "stars": 13865,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -3680,7 +3680,7 @@
       "name": "pyannote-audio",
       "slug": "pyannote-pyannote-audio",
       "org": "pyannote",
-      "stars": 10877,
+      "stars": 10879,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3709,7 +3709,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 106304,
+      "stars": 106310,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -3956,5 +3956,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-06T20:55:50.368Z"
+  "fetchedAt": "2026-12-06T21:47:27.738Z"
 }
