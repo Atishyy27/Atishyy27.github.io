@@ -5,14 +5,14 @@
   "totals": {
     "contributions": 69,
     "merged": 60,
-    "open": 63,
+    "open": 64,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
-    "prs": 170,
+    "prs": 171,
     "orgs": 51,
     "orgsLanded": 30,
-    "repos": 60,
+    "repos": 61,
     "reposLanded": 31
   },
   "orgs": [
@@ -295,6 +295,23 @@
       ]
     },
     {
+      "org": "openMF",
+      "slug": "openmf",
+      "avatar": "https://github.com/openMF.png",
+      "kind": "Organization",
+      "merged": 1,
+      "open": 1,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 1,
+      "level": "L4",
+      "repos": [
+        "openMF/mifos-x-web-app-react",
+        "openMF/mifosx-platform"
+      ]
+    },
+    {
       "org": "AI-Hypercomputer",
       "slug": "ai-hypercomputer",
       "avatar": "https://github.com/AI-Hypercomputer.png",
@@ -451,22 +468,6 @@
       "level": "L1",
       "repos": [
         "openatx/uiautomator2"
-      ]
-    },
-    {
-      "org": "openMF",
-      "slug": "openmf",
-      "avatar": "https://github.com/openMF.png",
-      "kind": "Organization",
-      "merged": 1,
-      "open": 0,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 1,
-      "level": "L4",
-      "repos": [
-        "openMF/mifosx-platform"
       ]
     },
     {
@@ -1570,7 +1571,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12428,
+      "stars": 12430,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2520,7 +2521,7 @@
       "name": "opentelemetry-collector-contrib",
       "slug": "open-telemetry-opentelemetry-collector-contrib",
       "org": "open-telemetry",
-      "stars": 5079,
+      "stars": 5078,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2988,7 +2989,7 @@
       "name": "pytorch-forecasting",
       "slug": "sktime-pytorch-forecasting",
       "org": "sktime",
-      "stars": 5016,
+      "stars": 5017,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3036,7 +3037,7 @@
       "name": "sktime",
       "slug": "sktime-sktime",
       "org": "sktime",
-      "stars": 10114,
+      "stars": 10115,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3338,7 +3339,7 @@
       "name": "youki",
       "slug": "youki-dev-youki",
       "org": "youki-dev",
-      "stars": 7736,
+      "stars": 7737,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3622,6 +3623,32 @@
       ]
     },
     {
+      "full": "openMF/mifos-x-web-app-react",
+      "owner": "openMF",
+      "name": "mifos-x-web-app-react",
+      "slug": "openmf-mifos-x-web-app-react",
+      "org": "openMF",
+      "stars": 21,
+      "reach": "C",
+      "level": "",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 345,
+          "title": "MXWAR-313: Show every Search Activity match and add the missing activities",
+          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/345",
+          "state": "open",
+          "created": "2026-12-06",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 163,
+          "deletions": 8
+        }
+      ]
+    },
+    {
       "full": "patternfly/react-log-viewer",
       "owner": "patternfly",
       "name": "react-log-viewer",
@@ -3682,7 +3709,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 106270,
+      "stars": 106272,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -3929,5 +3956,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-06T11:55:06.323Z"
+  "fetchedAt": "2026-12-06T13:16:07.282Z"
 }
