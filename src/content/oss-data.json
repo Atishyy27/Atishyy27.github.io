@@ -3144,7 +3144,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 18485,
+      "stars": 18486,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3967,5 +3967,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-07T14:55:50.322Z"
+  "fetchedAt": "2026-12-07T15:03:39.448Z"
 }
