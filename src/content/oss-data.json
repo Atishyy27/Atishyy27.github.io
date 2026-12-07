@@ -1358,7 +1358,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33476,
+      "stars": 33471,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -2548,7 +2548,7 @@
       "name": "uiautomator2",
       "slug": "openatx-uiautomator2",
       "org": "openatx",
-      "stars": 8574,
+      "stars": 8575,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2870,7 +2870,7 @@
       "name": "sktime",
       "slug": "sktime-sktime",
       "org": "sktime",
-      "stars": 10117,
+      "stars": 10118,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3144,7 +3144,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 18478,
+      "stars": 18480,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3532,7 +3532,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 18779,
+      "stars": 18782,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3720,7 +3720,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 106378,
+      "stars": 106390,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -3967,5 +3967,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-07T10:57:20.133Z"
+  "fetchedAt": "2026-12-07T12:55:43.694Z"
 }
