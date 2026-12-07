@@ -13,5 +13,5 @@ export const OSS_STATS = {
   mergedRepos: 31,
   closed: 47,
   prs: 171,
-  fetchedAt: "2026-12-07T03:20:00.465Z",
+  fetchedAt: "2026-12-07T04:55:24.148Z",
 } as const;
