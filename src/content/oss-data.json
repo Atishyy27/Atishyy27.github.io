@@ -5,11 +5,11 @@
   "totals": {
     "contributions": 69,
     "merged": 60,
-    "open": 64,
+    "open": 65,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
-    "prs": 171,
+    "prs": 172,
     "orgs": 51,
     "orgsLanded": 30,
     "repos": 61,
@@ -524,7 +524,7 @@
       "avatar": "https://github.com/sktime.png",
       "kind": "Organization",
       "merged": 0,
-      "open": 7,
+      "open": 8,
       "closed": 0,
       "carried": 0,
       "reportsFixed": 0,
@@ -2683,7 +2683,7 @@
       "name": "flower",
       "slug": "flwrlabs-flower",
       "org": "flwrlabs",
-      "stars": 7238,
+      "stars": 7239,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -2865,6 +2865,65 @@
       ]
     },
     {
+      "full": "sktime/sktime",
+      "owner": "sktime",
+      "name": "sktime",
+      "slug": "sktime-sktime",
+      "org": "sktime",
+      "stars": 10117,
+      "reach": "A",
+      "level": "",
+      "merged": 0,
+      "open": 4,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 12133,
+          "title": "[BUG] keep the cutoff `freq` when `update` gets too few points to infer it",
+          "url": "https://github.com/sktime/sktime/pull/12133",
+          "state": "open",
+          "created": "2026-12-07",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 40,
+          "deletions": 0
+        },
+        {
+          "number": 11238,
+          "title": "[BUG] use the offset alias of a PeriodIndex frequency in the hypertrees forecasters",
+          "url": "https://github.com/sktime/sktime/pull/11238",
+          "state": "open",
+          "created": "2026-09-21",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 61,
+          "deletions": 0
+        },
+        {
+          "number": 11240,
+          "title": "[BUG] normalise the frequency alias in the neuralforecast adapter",
+          "url": "https://github.com/sktime/sktime/pull/11240",
+          "state": "open",
+          "created": "2026-09-21",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 63,
+          "deletions": 25
+        },
+        {
+          "number": 11219,
+          "title": "[BUG] slice X by the steps pmdarima predicts in the pmdarima adapter",
+          "url": "https://github.com/sktime/sktime/pull/11219",
+          "state": "open",
+          "created": "2026-09-20",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 216,
+          "deletions": 9
+        }
+      ]
+    },
+    {
       "full": "urunc-dev/urunc",
       "owner": "urunc-dev",
       "name": "urunc",
@@ -3032,54 +3091,6 @@
       ]
     },
     {
-      "full": "sktime/sktime",
-      "owner": "sktime",
-      "name": "sktime",
-      "slug": "sktime-sktime",
-      "org": "sktime",
-      "stars": 10117,
-      "reach": "A",
-      "level": "",
-      "merged": 0,
-      "open": 3,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 11238,
-          "title": "[BUG] use the offset alias of a PeriodIndex frequency in the hypertrees forecasters",
-          "url": "https://github.com/sktime/sktime/pull/11238",
-          "state": "open",
-          "created": "2026-09-21",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 61,
-          "deletions": 0
-        },
-        {
-          "number": 11240,
-          "title": "[BUG] normalise the frequency alias in the neuralforecast adapter",
-          "url": "https://github.com/sktime/sktime/pull/11240",
-          "state": "open",
-          "created": "2026-09-21",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 63,
-          "deletions": 25
-        },
-        {
-          "number": 11219,
-          "title": "[BUG] slice X by the steps pmdarima predicts in the pmdarima adapter",
-          "url": "https://github.com/sktime/sktime/pull/11219",
-          "state": "open",
-          "created": "2026-09-20",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 216,
-          "deletions": 9
-        }
-      ]
-    },
-    {
       "full": "spdx/tools-python",
       "owner": "spdx",
       "name": "tools-python",
@@ -3133,7 +3144,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 18472,
+      "stars": 18478,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3296,7 +3307,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29116,
+      "stars": 29118,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3437,7 +3448,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15156,
+      "stars": 15157,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3521,7 +3532,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 18774,
+      "stars": 18779,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3709,7 +3720,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 106366,
+      "stars": 106378,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -3956,5 +3967,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-07T08:56:03.912Z"
+  "fetchedAt": "2026-12-07T10:57:20.133Z"
 }
