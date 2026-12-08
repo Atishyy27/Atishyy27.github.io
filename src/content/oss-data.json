@@ -2140,7 +2140,7 @@
       "name": "pixi",
       "slug": "prefix-dev-pixi",
       "org": "prefix-dev",
-      "stars": 8042,
+      "stars": 8043,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -3144,7 +3144,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 18492,
+      "stars": 18494,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3419,7 +3419,7 @@
       "name": "sonar-cryptography",
       "slug": "cbomkit-sonar-cryptography",
       "org": "cbomkit",
-      "stars": 102,
+      "stars": 103,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -3532,7 +3532,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 18791,
+      "stars": 18794,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3720,7 +3720,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 106422,
+      "stars": 106428,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -3967,5 +3967,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-07T22:55:30.831Z"
+  "fetchedAt": "2026-12-08T00:56:10.916Z"
 }
