@@ -1,11 +1,11 @@
 {
-  "snapshot": "2026-12-08T07:55:44.078Z",
+  "snapshot": "2026-12-08T09:56:27.177Z",
   "merged": 60,
   "contributions": 69,
   "maintainersWhoMerged": 35,
   "orgsWithMerge": 29,
   "medianDaysToMerge": 7.9,
-  "medianHoursToFirstReview": 55,
+  "medianHoursToFirstReview": 51,
   "bySize": [
     {
       "bucket": "1-30",

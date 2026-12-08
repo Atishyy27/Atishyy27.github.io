@@ -5,14 +5,14 @@
   "totals": {
     "contributions": 69,
     "merged": 60,
-    "open": 65,
+    "open": 68,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
-    "prs": 172,
-    "orgs": 51,
+    "prs": 175,
+    "orgs": 52,
     "orgsLanded": 30,
-    "repos": 61,
+    "repos": 62,
     "reposLanded": 31
   },
   "orgs": [
@@ -263,6 +263,23 @@
       ]
     },
     {
+      "org": "openMF",
+      "slug": "openmf",
+      "avatar": "https://github.com/openMF.png",
+      "kind": "Organization",
+      "merged": 1,
+      "open": 3,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 1,
+      "level": "L4",
+      "repos": [
+        "openMF/mifos-x-web-app-react",
+        "openMF/mifosx-platform"
+      ]
+    },
+    {
       "org": "zowe",
       "slug": "zowe",
       "avatar": "https://github.com/zowe.png",
@@ -292,23 +309,6 @@
       "level": "L1",
       "repos": [
         "openeverest/openeverest"
-      ]
-    },
-    {
-      "org": "openMF",
-      "slug": "openmf",
-      "avatar": "https://github.com/openMF.png",
-      "kind": "Organization",
-      "merged": 1,
-      "open": 1,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 1,
-      "level": "L4",
-      "repos": [
-        "openMF/mifos-x-web-app-react",
-        "openMF/mifosx-platform"
       ]
     },
     {
@@ -727,6 +727,22 @@
       "level": "",
       "repos": [
         "StabilityNexus/Chainvoice"
+      ]
+    },
+    {
+      "org": "traceroot-ai",
+      "slug": "traceroot-ai",
+      "avatar": "https://github.com/traceroot-ai.png",
+      "kind": "Organization",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 0,
+      "level": "",
+      "repos": [
+        "traceroot-ai/traceroot"
       ]
     },
     {
@@ -2140,7 +2156,7 @@
       "name": "pixi",
       "slug": "prefix-dev-pixi",
       "org": "prefix-dev",
-      "stars": 8043,
+      "stars": 8044,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2319,7 +2335,7 @@
       "name": "maxtext",
       "slug": "ai-hypercomputer-maxtext",
       "org": "AI-Hypercomputer",
-      "stars": 2496,
+      "stars": 2497,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2629,7 +2645,7 @@
       "name": "pypdf",
       "slug": "py-pdf-pypdf",
       "org": "py-pdf",
-      "stars": 10334,
+      "stars": 10333,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2870,7 +2886,7 @@
       "name": "sktime",
       "slug": "sktime-sktime",
       "org": "sktime",
-      "stars": 10118,
+      "stars": 10117,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3043,6 +3059,54 @@
       ]
     },
     {
+      "full": "openMF/mifos-x-web-app-react",
+      "owner": "openMF",
+      "name": "mifos-x-web-app-react",
+      "slug": "openmf-mifos-x-web-app-react",
+      "org": "openMF",
+      "stars": 21,
+      "reach": "C",
+      "level": "",
+      "merged": 0,
+      "open": 3,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 358,
+          "title": "MXWAR-377: Open the page the user asked for after sign-in",
+          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/358",
+          "state": "open",
+          "created": "2026-12-08",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 508,
+          "deletions": 14
+        },
+        {
+          "number": 360,
+          "title": "MXWAR-379: Sign out the other open tabs when the user signs out",
+          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/360",
+          "state": "open",
+          "created": "2026-12-08",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 296,
+          "deletions": 0
+        },
+        {
+          "number": 345,
+          "title": "MXWAR-313: Show every Search Activity match and add the missing activities",
+          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/345",
+          "state": "open",
+          "created": "2026-12-06",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 163,
+          "deletions": 8
+        }
+      ]
+    },
+    {
       "full": "sktime/pytorch-forecasting",
       "owner": "sktime",
       "name": "pytorch-forecasting",
@@ -3144,7 +3208,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 18503,
+      "stars": 18506,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3419,7 +3483,7 @@
       "name": "sonar-cryptography",
       "slug": "cbomkit-sonar-cryptography",
       "org": "cbomkit",
-      "stars": 104,
+      "stars": 105,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -3448,7 +3512,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15165,
+      "stars": 15168,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3532,7 +3596,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 18805,
+      "stars": 18808,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3561,7 +3625,7 @@
       "name": "asynq",
       "slug": "hibiken-asynq",
       "org": "hibiken",
-      "stars": 13867,
+      "stars": 13868,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -3634,32 +3698,6 @@
       ]
     },
     {
-      "full": "openMF/mifos-x-web-app-react",
-      "owner": "openMF",
-      "name": "mifos-x-web-app-react",
-      "slug": "openmf-mifos-x-web-app-react",
-      "org": "openMF",
-      "stars": 21,
-      "reach": "C",
-      "level": "",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 345,
-          "title": "MXWAR-313: Show every Search Activity match and add the missing activities",
-          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/345",
-          "state": "open",
-          "created": "2026-12-06",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 163,
-          "deletions": 8
-        }
-      ]
-    },
-    {
       "full": "patternfly/react-log-viewer",
       "owner": "patternfly",
       "name": "react-log-viewer",
@@ -3720,7 +3758,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 106451,
+      "stars": 106464,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -3815,6 +3853,32 @@
           "mergedAt": null,
           "additions": 133,
           "deletions": 13
+        }
+      ]
+    },
+    {
+      "full": "traceroot-ai/traceroot",
+      "owner": "traceroot-ai",
+      "name": "traceroot",
+      "slug": "traceroot-ai-traceroot",
+      "org": "traceroot-ai",
+      "stars": 1584,
+      "reach": "B",
+      "level": "",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 3689,
+          "title": "fix(clickhouse): split trace and span inserts that span too many months",
+          "url": "https://github.com/traceroot-ai/traceroot/pull/3689",
+          "state": "open",
+          "created": "2026-12-08",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 189,
+          "deletions": 56
         }
       ]
     },
@@ -3967,5 +4031,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-08T07:55:44.078Z"
+  "fetchedAt": "2026-12-08T09:56:27.177Z"
 }
