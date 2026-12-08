@@ -3,9 +3,9 @@
   "user": "Atishyy27",
   "definition": "A contribution is a merged pull request, a commit of mine that a maintainer carried through their own pull request, or a bug report of mine that was fixed upstream. Open pull requests are counted beside it, not inside it. Public repositories I do not own, counted from GitHub itself.",
   "totals": {
-    "contributions": 69,
-    "merged": 60,
-    "open": 68,
+    "contributions": 70,
+    "merged": 61,
+    "open": 67,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
@@ -67,6 +67,23 @@
       ]
     },
     {
+      "org": "pyannote",
+      "slug": "pyannote",
+      "avatar": "https://github.com/pyannote.png",
+      "kind": "Organization",
+      "merged": 4,
+      "open": 1,
+      "closed": 1,
+      "carried": 0,
+      "reportsFixed": 1,
+      "contributions": 5,
+      "level": "L3",
+      "repos": [
+        "pyannote/pyannote-metrics",
+        "pyannote/pyannote-audio"
+      ]
+    },
+    {
       "org": "podman-container-tools",
       "slug": "podman-container-tools",
       "avatar": "https://github.com/podman-container-tools.png",
@@ -98,23 +115,6 @@
         "meshery/meshery",
         "meshery/meshkit",
         "meshery/schemas"
-      ]
-    },
-    {
-      "org": "pyannote",
-      "slug": "pyannote",
-      "avatar": "https://github.com/pyannote.png",
-      "kind": "Organization",
-      "merged": 3,
-      "open": 2,
-      "closed": 1,
-      "carried": 0,
-      "reportsFixed": 1,
-      "contributions": 4,
-      "level": "L2",
-      "repos": [
-        "pyannote/pyannote-metrics",
-        "pyannote/pyannote-audio"
       ]
     },
     {
@@ -1374,7 +1374,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33482,
+      "stars": 33484,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1446,6 +1446,80 @@
       ]
     },
     {
+      "full": "pyannote/pyannote-metrics",
+      "owner": "pyannote",
+      "name": "pyannote-metrics",
+      "slug": "pyannote-pyannote-metrics",
+      "org": "pyannote",
+      "stars": 261,
+      "reach": "C",
+      "level": "L3",
+      "merged": 4,
+      "open": 1,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 99,
+          "title": "feat: add metrics together to evaluate files in parallel",
+          "url": "https://github.com/pyannote/pyannote-metrics/pull/99",
+          "state": "merged",
+          "created": "2026-09-11",
+          "closedAt": "2026-12-08",
+          "mergedAt": "2026-12-08T14:05:22Z",
+          "additions": 291,
+          "deletions": 0,
+          "mergedBy": "hbredin"
+        },
+        {
+          "number": 96,
+          "title": "fix: match segmentation boundaries optimally instead of greedily",
+          "url": "https://github.com/pyannote/pyannote-metrics/pull/96",
+          "state": "open",
+          "created": "2026-07-30",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 29,
+          "deletions": 25
+        },
+        {
+          "number": 92,
+          "title": "fix: guard JaccardErrorRate against an empty reference",
+          "url": "https://github.com/pyannote/pyannote-metrics/pull/92",
+          "state": "merged",
+          "created": "2026-07-29",
+          "closedAt": "2026-07-29",
+          "mergedAt": "2026-07-29T21:16:19Z",
+          "additions": 13,
+          "deletions": 2,
+          "mergedBy": "hbredin"
+        },
+        {
+          "number": 94,
+          "title": "fix: clamp SegmentationPrecision boundary counts for empty timelines",
+          "url": "https://github.com/pyannote/pyannote-metrics/pull/94",
+          "state": "merged",
+          "created": "2026-07-29",
+          "closedAt": "2026-07-29",
+          "mergedAt": "2026-07-29T21:22:24Z",
+          "additions": 18,
+          "deletions": 2,
+          "mergedBy": "hbredin"
+        },
+        {
+          "number": 90,
+          "title": "fix: handle empty annotations in segmentation metrics",
+          "url": "https://github.com/pyannote/pyannote-metrics/pull/90",
+          "state": "merged",
+          "created": "2026-07-28",
+          "closedAt": "2026-07-29",
+          "mergedAt": "2026-07-29T21:11:58Z",
+          "additions": 77,
+          "deletions": 3,
+          "mergedBy": "hbredin"
+        }
+      ]
+    },
+    {
       "full": "open-telemetry/opentelemetry-python-contrib",
       "owner": "open-telemetry",
       "name": "opentelemetry-python-contrib",
@@ -1509,85 +1583,12 @@
       ]
     },
     {
-      "full": "pyannote/pyannote-metrics",
-      "owner": "pyannote",
-      "name": "pyannote-metrics",
-      "slug": "pyannote-pyannote-metrics",
-      "org": "pyannote",
-      "stars": 261,
-      "reach": "C",
-      "level": "L2",
-      "merged": 3,
-      "open": 2,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 99,
-          "title": "feat: add metrics together to evaluate files in parallel",
-          "url": "https://github.com/pyannote/pyannote-metrics/pull/99",
-          "state": "open",
-          "created": "2026-09-11",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 291,
-          "deletions": 0
-        },
-        {
-          "number": 96,
-          "title": "fix: match segmentation boundaries optimally instead of greedily",
-          "url": "https://github.com/pyannote/pyannote-metrics/pull/96",
-          "state": "open",
-          "created": "2026-07-30",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 29,
-          "deletions": 25
-        },
-        {
-          "number": 92,
-          "title": "fix: guard JaccardErrorRate against an empty reference",
-          "url": "https://github.com/pyannote/pyannote-metrics/pull/92",
-          "state": "merged",
-          "created": "2026-07-29",
-          "closedAt": "2026-07-29",
-          "mergedAt": "2026-07-29T21:16:19Z",
-          "additions": 13,
-          "deletions": 2,
-          "mergedBy": "hbredin"
-        },
-        {
-          "number": 94,
-          "title": "fix: clamp SegmentationPrecision boundary counts for empty timelines",
-          "url": "https://github.com/pyannote/pyannote-metrics/pull/94",
-          "state": "merged",
-          "created": "2026-07-29",
-          "closedAt": "2026-07-29",
-          "mergedAt": "2026-07-29T21:22:24Z",
-          "additions": 18,
-          "deletions": 2,
-          "mergedBy": "hbredin"
-        },
-        {
-          "number": 90,
-          "title": "fix: handle empty annotations in segmentation metrics",
-          "url": "https://github.com/pyannote/pyannote-metrics/pull/90",
-          "state": "merged",
-          "created": "2026-07-28",
-          "closedAt": "2026-07-29",
-          "mergedAt": "2026-07-29T21:11:58Z",
-          "additions": 77,
-          "deletions": 3,
-          "mergedBy": "hbredin"
-        }
-      ]
-    },
-    {
       "full": "meshery/meshery",
       "owner": "meshery",
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12443,
+      "stars": 12446,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -1899,7 +1900,7 @@
       "name": "opa",
       "slug": "open-policy-agent-opa",
       "org": "open-policy-agent",
-      "stars": 12573,
+      "stars": 12574,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2225,7 +2226,7 @@
       "name": "cilium",
       "slug": "cilium-cilium",
       "org": "cilium",
-      "stars": 25966,
+      "stars": 25967,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2456,7 +2457,7 @@
       "name": "hickory-dns",
       "slug": "hickory-dns-hickory-dns",
       "org": "hickory-dns",
-      "stars": 5528,
+      "stars": 5529,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2564,7 +2565,7 @@
       "name": "uiautomator2",
       "slug": "openatx-uiautomator2",
       "org": "openatx",
-      "stars": 8576,
+      "stars": 8577,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2816,7 +2817,7 @@
       "name": "meshkit",
       "slug": "meshery-meshkit",
       "org": "meshery",
-      "stars": 247,
+      "stars": 248,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -3208,7 +3209,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 18508,
+      "stars": 18510,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3371,7 +3372,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29142,
+      "stars": 29143,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3596,7 +3597,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 18811,
+      "stars": 18812,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3758,7 +3759,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 106490,
+      "stars": 106507,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4031,5 +4032,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-08T13:55:50.991Z"
+  "fetchedAt": "2026-12-08T15:56:04.721Z"
 }

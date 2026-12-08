@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-08T13:55:50.991Z",
+ "generated": "2026-12-08T15:56:04.721Z",
  "level_note": "per repo from merged counts and author association; kind from the PR title and labels unless set by hand",
  "prs": [
+  {
+   "repo": "pyannote/pyannote-metrics",
+   "number": 99,
+   "title": "feat: add metrics together to evaluate files in parallel",
+   "url": "https://github.com/pyannote/pyannote-metrics/pull/99",
+   "merged_at": "2026-12-08T14:05:22Z",
+   "size": 291,
+   "kind": "Feature",
+   "level": "L3",
+   "reach": "C"
+  },
   {
    "repo": "hickory-dns/hickory-dns",
    "number": 4269,
@@ -538,7 +549,7 @@
    "merged_at": "2026-07-29T21:22:24Z",
    "size": 20,
    "kind": "Fix",
-   "level": "L2",
+   "level": "L3",
    "reach": "C"
   },
   {
@@ -549,7 +560,7 @@
    "merged_at": "2026-07-29T21:16:19Z",
    "size": 15,
    "kind": "Fix",
-   "level": "L2",
+   "level": "L3",
    "reach": "C"
   },
   {
@@ -560,7 +571,7 @@
    "merged_at": "2026-07-29T21:11:58Z",
    "size": 80,
    "kind": "Fix",
-   "level": "L2",
+   "level": "L3",
    "reach": "C"
   },
   {
