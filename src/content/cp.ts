@@ -3,9 +3,9 @@
 // own API (CodeChef has none, so its public profile page is parsed). Hardcoded
 // versions of these four lines had all drifted; see the script for the diff.
 //
-// Generated 2026-12-09T07:55:46.207Z
+// Generated 2026-12-09T15:34:40.450Z
 export const CP = {
- "generated": "2026-12-09T07:55:46.207Z",
+ "generated": "2026-12-09T15:34:40.450Z",
  "handles": {
   "leetcode": "atishayjain78001",
   "codeforces": "sethatishayjain",
@@ -15,19 +15,19 @@ export const CP = {
  "meta": {
   "leetcode": {
    "ok": true,
-   "at": "2026-12-09T07:55:45.208Z"
+   "at": "2026-12-09T15:34:39.203Z"
   },
   "codeforces": {
    "ok": true,
-   "at": "2026-12-09T07:55:45.456Z"
+   "at": "2026-12-09T15:34:39.559Z"
   },
   "codechef": {
    "ok": true,
-   "at": "2026-12-09T07:55:45.969Z"
+   "at": "2026-12-09T15:34:40.102Z"
   },
   "atcoder": {
    "ok": true,
-   "at": "2026-12-09T07:55:46.206Z"
+   "at": "2026-12-09T15:34:40.450Z"
   }
  },
  "profiles": [
@@ -45,7 +45,7 @@ export const CP = {
     "rating": 1786,
     "topPercentage": 9.06,
     "contests": 84,
-    "globalRanking": 32479
+    "globalRanking": 32400
    }
   },
   {
