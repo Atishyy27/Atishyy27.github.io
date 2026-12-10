@@ -3,9 +3,9 @@
   "user": "Atishyy27",
   "definition": "A contribution is a merged pull request, a commit of mine that a maintainer carried through their own pull request, or a bug report of mine that was fixed upstream. Open pull requests are counted beside it, not inside it. Public repositories I do not own, counted from GitHub itself.",
   "totals": {
-    "contributions": 70,
-    "merged": 61,
-    "open": 67,
+    "contributions": 71,
+    "merged": 62,
+    "open": 66,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
@@ -166,6 +166,22 @@
       ]
     },
     {
+      "org": "openeverest",
+      "slug": "openeverest",
+      "avatar": "https://github.com/openeverest.png",
+      "kind": "Organization",
+      "merged": 2,
+      "open": 1,
+      "closed": 1,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 2,
+      "level": "L2",
+      "repos": [
+        "openeverest/openeverest"
+      ]
+    },
+    {
       "org": "conda-forge",
       "slug": "conda-forge",
       "avatar": "https://github.com/conda-forge.png",
@@ -293,22 +309,6 @@
       "level": "L1",
       "repos": [
         "zowe/zowe-cli"
-      ]
-    },
-    {
-      "org": "openeverest",
-      "slug": "openeverest",
-      "avatar": "https://github.com/openeverest.png",
-      "kind": "Organization",
-      "merged": 1,
-      "open": 2,
-      "closed": 1,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 1,
-      "level": "L1",
-      "repos": [
-        "openeverest/openeverest"
       ]
     },
     {
@@ -1374,7 +1374,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33493,
+      "stars": 33495,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1806,6 +1806,70 @@
       ]
     },
     {
+      "full": "openeverest/openeverest",
+      "owner": "openeverest",
+      "name": "openeverest",
+      "slug": "openeverest-openeverest",
+      "org": "openeverest",
+      "stars": 996,
+      "reach": "C",
+      "level": "L2",
+      "merged": 2,
+      "open": 1,
+      "closed": 1,
+      "prs": [
+        {
+          "number": 3561,
+          "title": "fix(cli): skip operators without a CSV in namespaces list",
+          "url": "https://github.com/openeverest/openeverest/pull/3561",
+          "state": "open",
+          "created": "2026-11-09",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 181,
+          "deletions": 4
+        },
+        {
+          "number": 3563,
+          "title": "fix(rbac): try the preset path when create denies a reference",
+          "url": "https://github.com/openeverest/openeverest/pull/3563",
+          "state": "merged",
+          "created": "2026-11-09",
+          "closedAt": "2026-12-10",
+          "mergedAt": "2026-12-10T09:38:47Z",
+          "additions": 190,
+          "deletions": 86,
+          "mergedBy": "recharte"
+        },
+        {
+          "number": 2851,
+          "title": "fix(session): avoid nil pointer panic when the JWT private key PEM is invalid",
+          "url": "https://github.com/openeverest/openeverest/pull/2851",
+          "state": "merged",
+          "created": "2026-08-10",
+          "closedAt": "2026-08-10",
+          "mergedAt": "2026-08-10T15:51:00Z",
+          "additions": 86,
+          "deletions": 1,
+          "mergedBy": "recharte"
+        },
+        {
+          "number": 2862,
+          "title": "fix(session): avoid nil pointer panic when the JWT private key PEM is invalid (release-2.0)",
+          "url": "https://github.com/openeverest/openeverest/pull/2862",
+          "state": "closed",
+          "created": "2026-08-10",
+          "closedAt": "2026-08-11",
+          "mergedAt": null,
+          "additions": 0,
+          "deletions": 0,
+          "closeReason": "declined",
+          "closeEvidence": "closed by @spron-in",
+          "closedBy": "spron-in"
+        }
+      ]
+    },
+    {
       "full": "michaeldcanady/servicenow-sdk-go",
       "owner": "michaeldcanady",
       "name": "servicenow-sdk-go",
@@ -1900,7 +1964,7 @@
       "name": "opa",
       "slug": "open-policy-agent-opa",
       "org": "open-policy-agent",
-      "stars": 12575,
+      "stars": 12576,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2089,75 +2153,12 @@
       ]
     },
     {
-      "full": "openeverest/openeverest",
-      "owner": "openeverest",
-      "name": "openeverest",
-      "slug": "openeverest-openeverest",
-      "org": "openeverest",
-      "stars": 996,
-      "reach": "C",
-      "level": "L1",
-      "merged": 1,
-      "open": 2,
-      "closed": 1,
-      "prs": [
-        {
-          "number": 3561,
-          "title": "fix(cli): skip operators without a CSV in namespaces list",
-          "url": "https://github.com/openeverest/openeverest/pull/3561",
-          "state": "open",
-          "created": "2026-11-09",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 181,
-          "deletions": 4
-        },
-        {
-          "number": 3563,
-          "title": "fix(rbac): try the preset path when create denies a reference",
-          "url": "https://github.com/openeverest/openeverest/pull/3563",
-          "state": "open",
-          "created": "2026-11-09",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 190,
-          "deletions": 86
-        },
-        {
-          "number": 2851,
-          "title": "fix(session): avoid nil pointer panic when the JWT private key PEM is invalid",
-          "url": "https://github.com/openeverest/openeverest/pull/2851",
-          "state": "merged",
-          "created": "2026-08-10",
-          "closedAt": "2026-08-10",
-          "mergedAt": "2026-08-10T15:51:00Z",
-          "additions": 86,
-          "deletions": 1,
-          "mergedBy": "recharte"
-        },
-        {
-          "number": 2862,
-          "title": "fix(session): avoid nil pointer panic when the JWT private key PEM is invalid (release-2.0)",
-          "url": "https://github.com/openeverest/openeverest/pull/2862",
-          "state": "closed",
-          "created": "2026-08-10",
-          "closedAt": "2026-08-11",
-          "mergedAt": null,
-          "additions": 0,
-          "deletions": 0,
-          "closeReason": "declined",
-          "closeEvidence": "closed by @spron-in",
-          "closedBy": "spron-in"
-        }
-      ]
-    },
-    {
       "full": "prefix-dev/pixi",
       "owner": "prefix-dev",
       "name": "pixi",
       "slug": "prefix-dev-pixi",
       "org": "prefix-dev",
-      "stars": 8045,
+      "stars": 8046,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2226,7 +2227,7 @@
       "name": "cilium",
       "slug": "cilium-cilium",
       "org": "cilium",
-      "stars": 25986,
+      "stars": 25987,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2376,7 +2377,7 @@
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23600,
+      "stars": 23601,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2673,7 +2674,7 @@
       "name": "shap",
       "slug": "shap-shap",
       "org": "shap",
-      "stars": 25917,
+      "stars": 25918,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2700,7 +2701,7 @@
       "name": "flower",
       "slug": "flwrlabs-flower",
       "org": "flwrlabs",
-      "stars": 7244,
+      "stars": 7243,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -2726,8 +2727,8 @@
           "created": "2026-07-29",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 27,
-          "deletions": 0
+          "additions": 35,
+          "deletions": 4
         },
         {
           "number": 7694,
@@ -2887,7 +2888,7 @@
       "name": "sktime",
       "slug": "sktime-sktime",
       "org": "sktime",
-      "stars": 10118,
+      "stars": 10119,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3209,7 +3210,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 18853,
+      "stars": 18867,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3292,7 +3293,7 @@
       "name": "pipelines",
       "slug": "kubeflow-pipelines",
       "org": "kubeflow",
-      "stars": 4281,
+      "stars": 4282,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3372,7 +3373,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29169,
+      "stars": 29173,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3513,7 +3514,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15193,
+      "stars": 15194,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3571,7 +3572,7 @@
       "name": "responses",
       "slug": "getsentry-responses",
       "org": "getsentry",
-      "stars": 4343,
+      "stars": 4344,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3597,7 +3598,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 18882,
+      "stars": 18885,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3626,7 +3627,7 @@
       "name": "asynq",
       "slug": "hibiken-asynq",
       "org": "hibiken",
-      "stars": 13875,
+      "stars": 13877,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -3759,7 +3760,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 106721,
+      "stars": 106737,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4032,5 +4033,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-10T08:58:23.189Z"
+  "fetchedAt": "2026-12-10T10:55:50.324Z"
 }

@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-10T08:58:23.189Z",
+ "generated": "2026-12-10T10:55:50.324Z",
  "level_note": "per repo from merged counts and author association; kind from the PR title and labels unless set by hand",
  "prs": [
+  {
+   "repo": "openeverest/openeverest",
+   "number": 3563,
+   "title": "fix(rbac): try the preset path when create denies a reference",
+   "url": "https://github.com/openeverest/openeverest/pull/3563",
+   "merged_at": "2026-12-10T09:38:47Z",
+   "size": 276,
+   "kind": "Fix",
+   "level": "L2",
+   "reach": "C"
+  },
   {
    "repo": "pyannote/pyannote-metrics",
    "number": 99,
@@ -483,7 +494,7 @@
    "merged_at": "2026-08-10T15:51:00Z",
    "size": 87,
    "kind": "Fix",
-   "level": "L1",
+   "level": "L2",
    "reach": "C"
   },
   {
