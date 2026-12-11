@@ -1259,8 +1259,8 @@
           "created": "2026-11-21",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 9461,
-          "deletions": 416
+          "additions": 9660,
+          "deletions": 532
         },
         {
           "number": 1131,
@@ -1374,7 +1374,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33492,
+      "stars": 33491,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1588,7 +1588,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12467,
+      "stars": 12468,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -1964,7 +1964,7 @@
       "name": "opa",
       "slug": "open-policy-agent-opa",
       "org": "open-policy-agent",
-      "stars": 12577,
+      "stars": 12578,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -3210,7 +3210,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 18917,
+      "stars": 18923,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3598,7 +3598,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 18904,
+      "stars": 18908,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3731,7 +3731,7 @@
       "name": "pyannote-audio",
       "slug": "pyannote-pyannote-audio",
       "org": "pyannote",
-      "stars": 10890,
+      "stars": 10891,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3760,7 +3760,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 106944,
+      "stars": 106957,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -3864,7 +3864,7 @@
       "name": "traceroot",
       "slug": "traceroot-ai-traceroot",
       "org": "traceroot-ai",
-      "stars": 1612,
+      "stars": 1613,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -4033,5 +4033,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-11T04:56:39.041Z"
+  "fetchedAt": "2026-12-11T06:56:55.085Z"
 }
