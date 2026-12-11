@@ -129,7 +129,7 @@
     "state_reason": null,
     "created_at": "2026-08-21T00:10:40Z",
     "closed_at": null,
-    "comments": 2
+    "comments": 3
   },
   {
     "title": "mesheryctl system logs --follow busy-spins forever once the log stream reports EOF",
