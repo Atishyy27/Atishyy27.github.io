@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T04:56:51.867Z",
+ "generated": "2026-12-12T06:55:39.196Z",
  "level_note": "per repo from merged counts and author association; kind from the PR title and labels unless set by hand",
  "prs": [
   {
@@ -11,7 +11,7 @@
    "size": 276,
    "kind": "Fix",
    "level": "L2",
-   "reach": "C"
+   "reach": "B"
   },
   {
    "repo": "pyannote/pyannote-metrics",
@@ -495,7 +495,7 @@
    "size": 87,
    "kind": "Fix",
    "level": "L2",
-   "reach": "C"
+   "reach": "B"
   },
   {
    "repo": "michaeldcanady/servicenow-sdk-go",
