@@ -2227,7 +2227,7 @@
       "name": "cilium",
       "slug": "cilium-cilium",
       "org": "cilium",
-      "stars": 25993,
+      "stars": 25995,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2674,7 +2674,7 @@
       "name": "shap",
       "slug": "shap-shap",
       "org": "shap",
-      "stars": 25923,
+      "stars": 25924,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3210,7 +3210,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 18965,
+      "stars": 18966,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3760,7 +3760,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 107079,
+      "stars": 107083,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4033,5 +4033,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-12T06:55:39.196Z"
+  "fetchedAt": "2026-12-12T07:38:23.571Z"
 }
