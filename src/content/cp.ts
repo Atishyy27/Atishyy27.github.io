@@ -3,9 +3,9 @@
 // own API (CodeChef has none, so its public profile page is parsed). Hardcoded
 // versions of these four lines had all drifted; see the script for the diff.
 //
-// Generated 2026-12-14T04:59:00.423Z
+// Generated 2026-12-14T15:13:11.208Z
 export const CP = {
- "generated": "2026-12-14T04:59:00.423Z",
+ "generated": "2026-12-14T15:13:11.208Z",
  "handles": {
   "leetcode": "atishayjain78001",
   "codeforces": "sethatishayjain",
@@ -15,19 +15,19 @@ export const CP = {
  "meta": {
   "leetcode": {
    "ok": true,
-   "at": "2026-12-14T04:58:54.576Z"
+   "at": "2026-12-14T15:13:10.183Z"
   },
   "codeforces": {
    "ok": true,
-   "at": "2026-12-14T04:58:54.872Z"
+   "at": "2026-12-14T15:13:10.502Z"
   },
   "codechef": {
    "ok": true,
-   "at": "2026-12-14T04:58:55.602Z"
+   "at": "2026-12-14T15:13:11.011Z"
   },
   "atcoder": {
    "ok": true,
-   "at": "2026-12-14T04:59:00.423Z"
+   "at": "2026-12-14T15:13:11.208Z"
   }
  },
  "profiles": [
@@ -45,7 +45,7 @@ export const CP = {
     "rating": 1786,
     "topPercentage": 9.08,
     "contests": 84,
-    "globalRanking": 32081
+    "globalRanking": 32106
    }
   },
   {
@@ -77,11 +77,11 @@ export const CP = {
    "site": "AtCoder",
    "handle": "fever_tub_71",
    "rank": "Kyu 6",
-   "detail": "max 641 over 9 rated contests",
+   "detail": "max 647 over 9 rated contests",
    "href": "https://atcoder.jp/users/fever_tub_71",
    "raw": {
-    "rating": 641,
-    "maxRating": 641,
+    "rating": 647,
+    "maxRating": 647,
     "contests": 9
    }
   }
