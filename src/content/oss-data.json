@@ -1259,8 +1259,8 @@
           "created": "2026-11-21",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 9660,
-          "deletions": 532
+          "additions": 6649,
+          "deletions": 100
         },
         {
           "number": 1131,
@@ -2888,7 +2888,7 @@
       "name": "sktime",
       "slug": "sktime-sktime",
       "org": "sktime",
-      "stars": 10130,
+      "stars": 10128,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3210,7 +3210,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19072,
+      "stars": 19076,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3598,7 +3598,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 18992,
+      "stars": 18994,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3760,7 +3760,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 107413,
+      "stars": 107416,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4033,5 +4033,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-15T04:23:39.314Z"
+  "fetchedAt": "2026-12-15T05:55:58.695Z"
 }
