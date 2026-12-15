@@ -1,5 +1,16 @@
 [
   {
+    "title": "Dropped single ZIM can't be reselected later in Firefox/Safari",
+    "number": 1603,
+    "repo": "kiwix/kiwix-js",
+    "url": "https://github.com/kiwix/kiwix-js/issues/1603",
+    "state": "open",
+    "state_reason": null,
+    "created_at": "2026-12-15T10:20:16Z",
+    "closed_at": null,
+    "comments": 0
+  },
+  {
     "title": "Popover preview links break for titles with a question mark",
     "number": 1595,
     "repo": "kiwix/kiwix-js",

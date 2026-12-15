@@ -5,14 +5,14 @@
   "totals": {
     "contributions": 71,
     "merged": 62,
-    "open": 66,
+    "open": 68,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
-    "prs": 175,
-    "orgs": 52,
+    "prs": 177,
+    "orgs": 53,
     "orgsLanded": 30,
-    "repos": 62,
+    "repos": 63,
     "reposLanded": 31
   },
   "orgs": [
@@ -566,6 +566,22 @@
       "level": "",
       "repos": [
         "spdx/tools-python"
+      ]
+    },
+    {
+      "org": "kiwix",
+      "slug": "kiwix",
+      "avatar": "https://github.com/kiwix.png",
+      "kind": "Organization",
+      "merged": 0,
+      "open": 2,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 0,
+      "level": "",
+      "repos": [
+        "kiwix/kiwix-js"
       ]
     },
     {
@@ -1374,7 +1390,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33520,
+      "stars": 33522,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1588,7 +1604,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12512,
+      "stars": 12513,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -1964,7 +1980,7 @@
       "name": "opa",
       "slug": "open-policy-agent-opa",
       "org": "open-policy-agent",
-      "stars": 12590,
+      "stars": 12591,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2227,7 +2243,7 @@
       "name": "cilium",
       "slug": "cilium-cilium",
       "org": "cilium",
-      "stars": 26012,
+      "stars": 26013,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2404,7 +2420,7 @@
       "name": "open_spiel",
       "slug": "google-deepmind-open-spiel",
       "org": "google-deepmind",
-      "stars": 5661,
+      "stars": 5663,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2485,7 +2501,7 @@
       "name": "fabric",
       "slug": "hyperledger-fabric",
       "org": "hyperledger",
-      "stars": 16798,
+      "stars": 16799,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2674,7 +2690,7 @@
       "name": "shap",
       "slug": "shap-shap",
       "org": "shap",
-      "stars": 25927,
+      "stars": 25928,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3081,8 +3097,8 @@
           "created": "2026-12-08",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 508,
-          "deletions": 14
+          "additions": 738,
+          "deletions": 23
         },
         {
           "number": 360,
@@ -3114,7 +3130,7 @@
       "name": "pytorch-forecasting",
       "slug": "sktime-pytorch-forecasting",
       "org": "sktime",
-      "stars": 5026,
+      "stars": 5028,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3210,7 +3226,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19083,
+      "stars": 19088,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3284,6 +3300,43 @@
           "closeReason": "mine",
           "closeEvidence": "closed by me",
           "closedBy": "Atishyy27"
+        }
+      ]
+    },
+    {
+      "full": "kiwix/kiwix-js",
+      "owner": "kiwix",
+      "name": "kiwix-js",
+      "slug": "kiwix-kiwix-js",
+      "org": "kiwix",
+      "stars": 511,
+      "reach": "C",
+      "level": "",
+      "merged": 0,
+      "open": 2,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 1602,
+          "title": "Encode ? and # in the ZIM paths of popover links and images #1595",
+          "url": "https://github.com/kiwix/kiwix-js/pull/1602",
+          "state": "open",
+          "created": "2026-12-15",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 105,
+          "deletions": 3
+        },
+        {
+          "number": 1604,
+          "title": "Return the File when a single archive is dropped via webkitGetAsEntry #1603",
+          "url": "https://github.com/kiwix/kiwix-js/pull/1604",
+          "state": "open",
+          "created": "2026-12-15",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 52,
+          "deletions": 1
         }
       ]
     },
@@ -3373,7 +3426,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29234,
+      "stars": 29236,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3514,7 +3567,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15248,
+      "stars": 15249,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3598,7 +3651,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 18999,
+      "stars": 19000,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3731,7 +3784,7 @@
       "name": "pyannote-audio",
       "slug": "pyannote-pyannote-audio",
       "org": "pyannote",
-      "stars": 10909,
+      "stars": 10910,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3760,7 +3813,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 107427,
+      "stars": 107437,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -3864,7 +3917,7 @@
       "name": "traceroot",
       "slug": "traceroot-ai-traceroot",
       "org": "traceroot-ai",
-      "stars": 1646,
+      "stars": 1647,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -4033,5 +4086,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-15T09:55:41.236Z"
+  "fetchedAt": "2026-12-15T12:05:07.095Z"
 }
