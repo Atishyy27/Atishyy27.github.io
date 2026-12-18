@@ -2174,7 +2174,7 @@
       "name": "pixi",
       "slug": "prefix-dev-pixi",
       "org": "prefix-dev",
-      "stars": 8068,
+      "stars": 8069,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -3226,7 +3226,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19171,
+      "stars": 19172,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4086,5 +4086,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-18T17:06:30.716Z"
+  "fetchedAt": "2026-12-18T17:39:52.932Z"
 }
