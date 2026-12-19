@@ -3226,7 +3226,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19194,
+      "stars": 19195,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3426,7 +3426,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29295,
+      "stars": 29296,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3651,7 +3651,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19096,
+      "stars": 19097,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3784,7 +3784,7 @@
       "name": "pyannote-audio",
       "slug": "pyannote-pyannote-audio",
       "org": "pyannote",
-      "stars": 10920,
+      "stars": 10921,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3813,7 +3813,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 107767,
+      "stars": 107768,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4086,5 +4086,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-19T13:55:36.074Z"
+  "fetchedAt": "2026-12-19T14:01:50.834Z"
 }
