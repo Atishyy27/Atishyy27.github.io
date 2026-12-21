@@ -5,14 +5,14 @@
   "totals": {
     "contributions": 71,
     "merged": 62,
-    "open": 68,
+    "open": 69,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
-    "prs": 177,
-    "orgs": 53,
+    "prs": 178,
+    "orgs": 54,
     "orgsLanded": 30,
-    "repos": 63,
+    "repos": 64,
     "reposLanded": 31
   },
   "orgs": [
@@ -695,6 +695,22 @@
       "level": "",
       "repos": [
         "patternfly/react-log-viewer"
+      ]
+    },
+    {
+      "org": "probabl-ai",
+      "slug": "probabl-ai",
+      "avatar": "https://github.com/probabl-ai.png",
+      "kind": "Organization",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 0,
+      "level": "",
+      "repos": [
+        "probabl-ai/skore"
       ]
     },
     {
@@ -2690,7 +2706,7 @@
       "name": "shap",
       "slug": "shap-shap",
       "org": "shap",
-      "stars": 25940,
+      "stars": 25941,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3226,7 +3242,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19253,
+      "stars": 19256,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3266,7 +3282,7 @@
       "name": "infigraph",
       "slug": "intuit-infigraph",
       "org": "intuit",
-      "stars": 106,
+      "stars": 107,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -3426,7 +3442,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29319,
+      "stars": 29320,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3469,7 +3485,7 @@
       "name": "youki",
       "slug": "youki-dev-youki",
       "org": "youki-dev",
-      "stars": 7762,
+      "stars": 7763,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3651,7 +3667,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19136,
+      "stars": 19138,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3779,6 +3795,32 @@
       ]
     },
     {
+      "full": "probabl-ai/skore",
+      "owner": "probabl-ai",
+      "name": "skore",
+      "slug": "probabl-ai-skore",
+      "org": "probabl-ai",
+      "stars": 690,
+      "reach": "C",
+      "level": "",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 3418,
+          "title": "fix(skore): Persist the checks registry in report state",
+          "url": "https://github.com/probabl-ai/skore/pull/3418",
+          "state": "open",
+          "created": "2026-12-21",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 143,
+          "deletions": 6
+        }
+      ]
+    },
+    {
       "full": "pyannote/pyannote-audio",
       "owner": "pyannote",
       "name": "pyannote-audio",
@@ -3813,7 +3855,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 108011,
+      "stars": 108019,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4086,5 +4128,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-21T15:20:57.140Z"
+  "fetchedAt": "2026-12-21T16:56:08.000Z"
 }
