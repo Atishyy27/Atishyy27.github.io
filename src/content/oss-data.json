@@ -2243,7 +2243,7 @@
       "name": "cilium",
       "slug": "cilium-cilium",
       "org": "cilium",
-      "stars": 26040,
+      "stars": 26041,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2582,7 +2582,7 @@
       "name": "uiautomator2",
       "slug": "openatx-uiautomator2",
       "org": "openatx",
-      "stars": 8595,
+      "stars": 8596,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2717,7 +2717,7 @@
       "name": "flower",
       "slug": "flwrlabs-flower",
       "org": "flwrlabs",
-      "stars": 7248,
+      "stars": 7249,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3426,7 +3426,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29312,
+      "stars": 29313,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3651,7 +3651,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19131,
+      "stars": 19132,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3813,7 +3813,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 107918,
+      "stars": 107924,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4086,5 +4086,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-21T08:29:11.435Z"
+  "fetchedAt": "2026-12-21T08:45:24.558Z"
 }
