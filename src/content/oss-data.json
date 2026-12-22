@@ -1422,7 +1422,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33576,
+      "stars": 33577,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -2463,7 +2463,7 @@
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23692,
+      "stars": 23693,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3909,7 +3909,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 109056,
+      "stars": 109057,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4182,5 +4182,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-22T08:43:17.728Z"
+  "fetchedAt": "2026-12-22T08:45:06.165Z"
 }
