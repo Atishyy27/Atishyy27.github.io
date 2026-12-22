@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-21T18:51:41.197Z",
+ "generated": "2026-12-22T01:20:01.071Z",
  "level_note": "per repo from merged counts and author association; kind from the PR title and labels unless set by hand",
  "prs": [
+  {
+   "repo": "LaihoE/demoparser",
+   "number": 388,
+   "title": "Reject implausible repeated count in usercmd delta",
+   "url": "https://github.com/LaihoE/demoparser/pull/388",
+   "merged_at": "2026-12-21T19:08:36Z",
+   "size": 16,
+   "kind": "Fix",
+   "level": "L1",
+   "reach": "D"
+  },
   {
    "repo": "openeverest/openeverest",
    "number": 3563,

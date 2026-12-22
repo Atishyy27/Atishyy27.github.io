@@ -3,17 +3,17 @@
   "user": "Atishyy27",
   "definition": "A contribution is a merged pull request, a commit of mine that a maintainer carried through their own pull request, or a bug report of mine that was fixed upstream. Open pull requests are counted beside it, not inside it. Public repositories I do not own, counted from GitHub itself.",
   "totals": {
-    "contributions": 71,
-    "merged": 62,
-    "open": 69,
+    "contributions": 72,
+    "merged": 63,
+    "open": 70,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
-    "prs": 178,
-    "orgs": 54,
-    "orgsLanded": 30,
-    "repos": 64,
-    "reposLanded": 31
+    "prs": 180,
+    "orgs": 55,
+    "orgsLanded": 31,
+    "repos": 65,
+    "reposLanded": 32
   },
   "orgs": [
     {
@@ -312,6 +312,22 @@
       ]
     },
     {
+      "org": "hickory-dns",
+      "slug": "hickory-dns",
+      "avatar": "https://github.com/hickory-dns.png",
+      "kind": "Organization",
+      "merged": 1,
+      "open": 1,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 1,
+      "level": "L1",
+      "repos": [
+        "hickory-dns/hickory-dns"
+      ]
+    },
+    {
       "org": "AI-Hypercomputer",
       "slug": "ai-hypercomputer",
       "avatar": "https://github.com/AI-Hypercomputer.png",
@@ -407,22 +423,6 @@
       "repos": []
     },
     {
-      "org": "hickory-dns",
-      "slug": "hickory-dns",
-      "avatar": "https://github.com/hickory-dns.png",
-      "kind": "Organization",
-      "merged": 1,
-      "open": 0,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 1,
-      "level": "L1",
-      "repos": [
-        "hickory-dns/hickory-dns"
-      ]
-    },
-    {
       "org": "hyperledger",
       "slug": "hyperledger",
       "avatar": "https://github.com/hyperledger.png",
@@ -436,6 +436,22 @@
       "level": "L1",
       "repos": [
         "hyperledger/fabric"
+      ]
+    },
+    {
+      "org": "LaihoE",
+      "slug": "laihoe",
+      "avatar": "https://github.com/LaihoE.png",
+      "kind": "User",
+      "merged": 1,
+      "open": 0,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 1,
+      "level": "L1",
+      "repos": [
+        "LaihoE/demoparser"
       ]
     },
     {
@@ -1406,7 +1422,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33554,
+      "stars": 33559,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1620,7 +1636,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12611,
+      "stars": 12617,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -1843,7 +1859,7 @@
       "name": "openeverest",
       "slug": "openeverest-openeverest",
       "org": "openeverest",
-      "stars": 1016,
+      "stars": 1017,
       "reach": "B",
       "level": "L2",
       "merged": 2,
@@ -2035,7 +2051,7 @@
       "name": "website",
       "slug": "kubernetes-website",
       "org": "kubernetes",
-      "stars": 5462,
+      "stars": 5463,
       "reach": "B",
       "level": "L3",
       "merged": 1,
@@ -2044,7 +2060,7 @@
       "prs": [
         {
           "number": 56378,
-          "title": "Add Hindi localization for Cluster Components page",
+          "title": "[hi] Localize concepts/overview/components.md",
           "url": "https://github.com/kubernetes/website/pull/56378",
           "state": "open",
           "created": "2026-07-04",
@@ -2190,7 +2206,7 @@
       "name": "pixi",
       "slug": "prefix-dev-pixi",
       "org": "prefix-dev",
-      "stars": 8078,
+      "stars": 8079,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2259,7 +2275,7 @@
       "name": "cilium",
       "slug": "cilium-cilium",
       "org": "cilium",
-      "stars": 26042,
+      "stars": 26044,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2404,12 +2420,50 @@
       ]
     },
     {
+      "full": "hickory-dns/hickory-dns",
+      "owner": "hickory-dns",
+      "name": "hickory-dns",
+      "slug": "hickory-dns-hickory-dns",
+      "org": "hickory-dns",
+      "stars": 5540,
+      "reach": "B",
+      "level": "L1",
+      "merged": 1,
+      "open": 1,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 4335,
+          "title": "bin: reject duplicate zones in the configuration file",
+          "url": "https://github.com/hickory-dns/hickory-dns/pull/4335",
+          "state": "open",
+          "created": "2026-12-21",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 54,
+          "deletions": 3
+        },
+        {
+          "number": 4269,
+          "title": "bin: reject non-finite and overflowing timeouts",
+          "url": "https://github.com/hickory-dns/hickory-dns/pull/4269",
+          "state": "merged",
+          "created": "2026-12-03",
+          "closedAt": "2026-12-04",
+          "mergedAt": "2026-12-04T21:41:40Z",
+          "additions": 11,
+          "deletions": 4,
+          "mergedBy": "djc"
+        }
+      ]
+    },
+    {
       "full": "comet-ml/opik",
       "owner": "comet-ml",
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23686,
+      "stars": 23688,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2485,33 +2539,6 @@
       ]
     },
     {
-      "full": "hickory-dns/hickory-dns",
-      "owner": "hickory-dns",
-      "name": "hickory-dns",
-      "slug": "hickory-dns-hickory-dns",
-      "org": "hickory-dns",
-      "stars": 5539,
-      "reach": "B",
-      "level": "L1",
-      "merged": 1,
-      "open": 0,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 4269,
-          "title": "bin: reject non-finite and overflowing timeouts",
-          "url": "https://github.com/hickory-dns/hickory-dns/pull/4269",
-          "state": "merged",
-          "created": "2026-12-03",
-          "closedAt": "2026-12-04",
-          "mergedAt": "2026-12-04T21:41:40Z",
-          "additions": 11,
-          "deletions": 4,
-          "mergedBy": "djc"
-        }
-      ]
-    },
-    {
       "full": "hyperledger/fabric",
       "owner": "hyperledger",
       "name": "fabric",
@@ -2544,7 +2571,7 @@
       "name": "jc",
       "slug": "kellyjonbrazil-jc",
       "org": "kellyjonbrazil",
-      "stars": 8724,
+      "stars": 8725,
       "reach": "D",
       "level": "L1",
       "merged": 1,
@@ -2566,12 +2593,39 @@
       ]
     },
     {
+      "full": "LaihoE/demoparser",
+      "owner": "LaihoE",
+      "name": "demoparser",
+      "slug": "laihoe-demoparser",
+      "org": "LaihoE",
+      "stars": 756,
+      "reach": "D",
+      "level": "L1",
+      "merged": 1,
+      "open": 0,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 388,
+          "title": "Reject implausible repeated count in usercmd delta",
+          "url": "https://github.com/LaihoE/demoparser/pull/388",
+          "state": "merged",
+          "created": "2026-12-21",
+          "closedAt": "2026-12-21",
+          "mergedAt": "2026-12-21T19:08:36Z",
+          "additions": 16,
+          "deletions": 0,
+          "mergedBy": "LaihoE"
+        }
+      ]
+    },
+    {
       "full": "open-telemetry/opentelemetry-collector-contrib",
       "owner": "open-telemetry",
       "name": "opentelemetry-collector-contrib",
       "slug": "open-telemetry-opentelemetry-collector-contrib",
       "org": "open-telemetry",
-      "stars": 5113,
+      "stars": 5114,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2679,7 +2733,7 @@
       "name": "pypdf",
       "slug": "py-pdf-pypdf",
       "org": "py-pdf",
-      "stars": 10341,
+      "stars": 10340,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2706,7 +2760,7 @@
       "name": "shap",
       "slug": "shap-shap",
       "org": "shap",
-      "stars": 25941,
+      "stars": 25942,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3242,7 +3296,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19257,
+      "stars": 19263,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3442,7 +3496,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29320,
+      "stars": 29329,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3485,7 +3539,7 @@
       "name": "youki",
       "slug": "youki-dev-youki",
       "org": "youki-dev",
-      "stars": 7763,
+      "stars": 7766,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3583,7 +3637,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15322,
+      "stars": 15323,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3667,7 +3721,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19139,
+      "stars": 19142,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3800,7 +3854,7 @@
       "name": "skore",
       "slug": "probabl-ai-skore",
       "org": "probabl-ai",
-      "stars": 690,
+      "stars": 691,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -3855,7 +3909,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 108033,
+      "stars": 108557,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -3959,7 +4013,7 @@
       "name": "traceroot",
       "slug": "traceroot-ai-traceroot",
       "org": "traceroot-ai",
-      "stars": 1702,
+      "stars": 1704,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -4128,5 +4182,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-21T18:51:41.197Z"
+  "fetchedAt": "2026-12-22T01:20:01.071Z"
 }
