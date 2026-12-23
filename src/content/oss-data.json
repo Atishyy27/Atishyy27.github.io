@@ -5,11 +5,11 @@
   "totals": {
     "contributions": 72,
     "merged": 63,
-    "open": 70,
+    "open": 72,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
-    "prs": 180,
+    "prs": 182,
     "orgs": 55,
     "orgsLanded": 31,
     "repos": 65,
@@ -328,6 +328,22 @@
       ]
     },
     {
+      "org": "LaihoE",
+      "slug": "laihoe",
+      "avatar": "https://github.com/LaihoE.png",
+      "kind": "User",
+      "merged": 1,
+      "open": 1,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 1,
+      "level": "L1",
+      "repos": [
+        "LaihoE/demoparser"
+      ]
+    },
+    {
       "org": "AI-Hypercomputer",
       "slug": "ai-hypercomputer",
       "avatar": "https://github.com/AI-Hypercomputer.png",
@@ -436,22 +452,6 @@
       "level": "L1",
       "repos": [
         "hyperledger/fabric"
-      ]
-    },
-    {
-      "org": "LaihoE",
-      "slug": "laihoe",
-      "avatar": "https://github.com/LaihoE.png",
-      "kind": "User",
-      "merged": 1,
-      "open": 0,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 1,
-      "level": "L1",
-      "repos": [
-        "LaihoE/demoparser"
       ]
     },
     {
@@ -618,6 +618,22 @@
       ]
     },
     {
+      "org": "traceroot-ai",
+      "slug": "traceroot-ai",
+      "avatar": "https://github.com/traceroot-ai.png",
+      "kind": "Organization",
+      "merged": 0,
+      "open": 2,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 0,
+      "level": "",
+      "repos": [
+        "traceroot-ai/traceroot"
+      ]
+    },
+    {
       "org": "bowtie-json-schema",
       "slug": "bowtie-json-schema",
       "avatar": "https://github.com/bowtie-json-schema.png",
@@ -775,22 +791,6 @@
       "level": "",
       "repos": [
         "StabilityNexus/Chainvoice"
-      ]
-    },
-    {
-      "org": "traceroot-ai",
-      "slug": "traceroot-ai",
-      "avatar": "https://github.com/traceroot-ai.png",
-      "kind": "Organization",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 0,
-      "level": "",
-      "repos": [
-        "traceroot-ai/traceroot"
       ]
     },
     {
@@ -1307,7 +1307,7 @@
           "created": "2026-11-21",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 6661,
+          "additions": 6728,
           "deletions": 100
         },
         {
@@ -1422,7 +1422,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33592,
+      "stars": 33593,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1636,7 +1636,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12637,
+      "stars": 12638,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2275,7 +2275,7 @@
       "name": "cilium",
       "slug": "cilium-cilium",
       "org": "cilium",
-      "stars": 26051,
+      "stars": 26053,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2458,12 +2458,50 @@
       ]
     },
     {
+      "full": "LaihoE/demoparser",
+      "owner": "LaihoE",
+      "name": "demoparser",
+      "slug": "laihoe-demoparser",
+      "org": "LaihoE",
+      "stars": 756,
+      "reach": "D",
+      "level": "L1",
+      "merged": 1,
+      "open": 1,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 391,
+          "title": "Return an error for files shorter than the demo header",
+          "url": "https://github.com/LaihoE/demoparser/pull/391",
+          "state": "open",
+          "created": "2026-12-23",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 10,
+          "deletions": 2
+        },
+        {
+          "number": 388,
+          "title": "Reject implausible repeated count in usercmd delta",
+          "url": "https://github.com/LaihoE/demoparser/pull/388",
+          "state": "merged",
+          "created": "2026-12-21",
+          "closedAt": "2026-12-21",
+          "mergedAt": "2026-12-21T19:08:36Z",
+          "additions": 16,
+          "deletions": 0,
+          "mergedBy": "LaihoE"
+        }
+      ]
+    },
+    {
       "full": "comet-ml/opik",
       "owner": "comet-ml",
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23698,
+      "stars": 23697,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2490,7 +2528,7 @@
       "name": "open_spiel",
       "slug": "google-deepmind-open-spiel",
       "org": "google-deepmind",
-      "stars": 5680,
+      "stars": 5681,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2589,33 +2627,6 @@
           "additions": 24,
           "deletions": 5,
           "mergedBy": "kellyjonbrazil"
-        }
-      ]
-    },
-    {
-      "full": "LaihoE/demoparser",
-      "owner": "LaihoE",
-      "name": "demoparser",
-      "slug": "laihoe-demoparser",
-      "org": "LaihoE",
-      "stars": 756,
-      "reach": "D",
-      "level": "L1",
-      "merged": 1,
-      "open": 0,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 388,
-          "title": "Reject implausible repeated count in usercmd delta",
-          "url": "https://github.com/LaihoE/demoparser/pull/388",
-          "state": "merged",
-          "created": "2026-12-21",
-          "closedAt": "2026-12-21",
-          "mergedAt": "2026-12-21T19:08:36Z",
-          "additions": 16,
-          "deletions": 0,
-          "mergedBy": "LaihoE"
         }
       ]
     },
@@ -2760,7 +2771,7 @@
       "name": "shap",
       "slug": "shap-shap",
       "org": "shap",
-      "stars": 25941,
+      "stars": 25944,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2904,7 +2915,7 @@
       "name": "meshkit",
       "slug": "meshery-meshkit",
       "org": "meshery",
-      "stars": 255,
+      "stars": 256,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -2974,7 +2985,7 @@
       "name": "sktime",
       "slug": "sktime-sktime",
       "org": "sktime",
-      "stars": 10151,
+      "stars": 10152,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3189,7 +3200,7 @@
           "created": "2026-12-06",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 163,
+          "additions": 178,
           "deletions": 8
         }
       ]
@@ -3296,7 +3307,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19364,
+      "stars": 19382,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3459,7 +3470,7 @@
       "name": "sdk",
       "slug": "kubeflow-sdk",
       "org": "kubeflow",
-      "stars": 171,
+      "stars": 172,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -3530,6 +3541,43 @@
           "closeReason": "auto",
           "closeEvidence": "closed by github-actions",
           "closedBy": "github-actions"
+        }
+      ]
+    },
+    {
+      "full": "traceroot-ai/traceroot",
+      "owner": "traceroot-ai",
+      "name": "traceroot",
+      "slug": "traceroot-ai-traceroot",
+      "org": "traceroot-ai",
+      "stars": 1717,
+      "reach": "B",
+      "level": "",
+      "merged": 0,
+      "open": 2,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 4288,
+          "title": "fix(retention): delete future-dated traces and spans once they outlive the TTL",
+          "url": "https://github.com/traceroot-ai/traceroot/pull/4288",
+          "state": "open",
+          "created": "2026-12-23",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 89,
+          "deletions": 6
+        },
+        {
+          "number": 3689,
+          "title": "fix(clickhouse): split trace and span inserts that span too many months",
+          "url": "https://github.com/traceroot-ai/traceroot/pull/3689",
+          "state": "open",
+          "created": "2026-12-08",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 193,
+          "deletions": 60
         }
       ]
     },
@@ -3637,7 +3685,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15340,
+      "stars": 15341,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3721,7 +3769,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19196,
+      "stars": 19203,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3750,7 +3798,7 @@
       "name": "asynq",
       "slug": "hibiken-asynq",
       "org": "hibiken",
-      "stars": 13894,
+      "stars": 13895,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -3880,7 +3928,7 @@
       "name": "pyannote-audio",
       "slug": "pyannote-pyannote-audio",
       "org": "pyannote",
-      "stars": 10930,
+      "stars": 10931,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3909,7 +3957,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 109912,
+      "stars": 109946,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4004,32 +4052,6 @@
           "mergedAt": null,
           "additions": 133,
           "deletions": 13
-        }
-      ]
-    },
-    {
-      "full": "traceroot-ai/traceroot",
-      "owner": "traceroot-ai",
-      "name": "traceroot",
-      "slug": "traceroot-ai-traceroot",
-      "org": "traceroot-ai",
-      "stars": 1716,
-      "reach": "B",
-      "level": "",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 3689,
-          "title": "fix(clickhouse): split trace and span inserts that span too many months",
-          "url": "https://github.com/traceroot-ai/traceroot/pull/3689",
-          "state": "open",
-          "created": "2026-12-08",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 189,
-          "deletions": 56
         }
       ]
     },
@@ -4182,5 +4204,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-23T09:49:08.302Z"
+  "fetchedAt": "2026-12-23T11:43:26.971Z"
 }

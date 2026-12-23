@@ -1,5 +1,16 @@
 [
   {
+    "title": "Trace TTL never deletes a trace or span whose start time is in the future",
+    "number": 4287,
+    "repo": "traceroot-ai/traceroot",
+    "url": "https://github.com/traceroot-ai/traceroot/issues/4287",
+    "state": "open",
+    "state_reason": null,
+    "created_at": "2026-12-23T10:03:06Z",
+    "closed_at": null,
+    "comments": 0
+  },
+  {
     "title": "Dropped single ZIM can't be reselected later in Firefox/Safari",
     "number": 1603,
     "repo": "kiwix/kiwix-js",
