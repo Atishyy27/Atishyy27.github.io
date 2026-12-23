@@ -5,14 +5,14 @@
   "totals": {
     "contributions": 72,
     "merged": 63,
-    "open": 72,
+    "open": 79,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
-    "prs": 182,
-    "orgs": 55,
+    "prs": 189,
+    "orgs": 56,
     "orgsLanded": 31,
-    "repos": 65,
+    "repos": 66,
     "reposLanded": 32
   },
   "orgs": [
@@ -72,7 +72,7 @@
       "avatar": "https://github.com/pyannote.png",
       "kind": "Organization",
       "merged": 4,
-      "open": 1,
+      "open": 2,
       "closed": 1,
       "carried": 0,
       "reportsFixed": 1,
@@ -123,7 +123,7 @@
       "avatar": "https://github.com/citadel-foss.png",
       "kind": "Organization",
       "merged": 4,
-      "open": 1,
+      "open": 4,
       "closed": 4,
       "carried": 0,
       "reportsFixed": 0,
@@ -279,6 +279,22 @@
       ]
     },
     {
+      "org": "LaihoE",
+      "slug": "laihoe",
+      "avatar": "https://github.com/LaihoE.png",
+      "kind": "User",
+      "merged": 1,
+      "open": 3,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 1,
+      "level": "L1",
+      "repos": [
+        "LaihoE/demoparser"
+      ]
+    },
+    {
       "org": "openMF",
       "slug": "openmf",
       "avatar": "https://github.com/openMF.png",
@@ -325,22 +341,6 @@
       "level": "L1",
       "repos": [
         "hickory-dns/hickory-dns"
-      ]
-    },
-    {
-      "org": "LaihoE",
-      "slug": "laihoe",
-      "avatar": "https://github.com/LaihoE.png",
-      "kind": "User",
-      "merged": 1,
-      "open": 1,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 1,
-      "level": "L1",
-      "repos": [
-        "LaihoE/demoparser"
       ]
     },
     {
@@ -727,6 +727,22 @@
       "level": "",
       "repos": [
         "patternfly/react-log-viewer"
+      ]
+    },
+    {
+      "org": "pipecat-ai",
+      "slug": "pipecat-ai",
+      "avatar": "https://github.com/pipecat-ai.png",
+      "kind": "Organization",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 0,
+      "level": "",
+      "repos": [
+        "pipecat-ai/pipecat"
       ]
     },
     {
@@ -1296,9 +1312,42 @@
       "reach": "C",
       "level": "L2",
       "merged": 4,
-      "open": 1,
+      "open": 4,
       "closed": 4,
       "prs": [
+        {
+          "number": 1306,
+          "title": "fix(wallet): refuse an overflowing output sum in a multi-output spend",
+          "url": "https://github.com/citadel-foss/openswap/pull/1306",
+          "state": "open",
+          "created": "2026-12-23",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 115,
+          "deletions": 9
+        },
+        {
+          "number": 1307,
+          "title": "fix(maker): bound how long one RPC request may take to arrive",
+          "url": "https://github.com/citadel-foss/openswap/pull/1307",
+          "state": "open",
+          "created": "2026-12-23",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 295,
+          "deletions": 20
+        },
+        {
+          "number": 1308,
+          "title": "fix(wallet): keep an unlisted fidelity bond until its spend confirms",
+          "url": "https://github.com/citadel-foss/openswap/pull/1308",
+          "state": "open",
+          "created": "2026-12-23",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 462,
+          "deletions": 12
+        },
         {
           "number": 1247,
           "title": "fix(lightning): price htlc spends from the fee estimate",
@@ -1417,12 +1466,97 @@
       ]
     },
     {
+      "full": "pyannote/pyannote-metrics",
+      "owner": "pyannote",
+      "name": "pyannote-metrics",
+      "slug": "pyannote-pyannote-metrics",
+      "org": "pyannote",
+      "stars": 265,
+      "reach": "C",
+      "level": "L3",
+      "merged": 4,
+      "open": 2,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 121,
+          "title": "fix: apply uem in DiarizationPurity and DiarizationCoverage",
+          "url": "https://github.com/pyannote/pyannote-metrics/pull/121",
+          "state": "open",
+          "created": "2026-12-23",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 24,
+          "deletions": 0
+        },
+        {
+          "number": 99,
+          "title": "feat: add metrics together to evaluate files in parallel",
+          "url": "https://github.com/pyannote/pyannote-metrics/pull/99",
+          "state": "merged",
+          "created": "2026-09-11",
+          "closedAt": "2026-12-08",
+          "mergedAt": "2026-12-08T14:05:22Z",
+          "additions": 291,
+          "deletions": 0,
+          "mergedBy": "hbredin"
+        },
+        {
+          "number": 96,
+          "title": "fix: match segmentation boundaries optimally instead of greedily",
+          "url": "https://github.com/pyannote/pyannote-metrics/pull/96",
+          "state": "open",
+          "created": "2026-07-30",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 29,
+          "deletions": 25
+        },
+        {
+          "number": 92,
+          "title": "fix: guard JaccardErrorRate against an empty reference",
+          "url": "https://github.com/pyannote/pyannote-metrics/pull/92",
+          "state": "merged",
+          "created": "2026-07-29",
+          "closedAt": "2026-07-29",
+          "mergedAt": "2026-07-29T21:16:19Z",
+          "additions": 13,
+          "deletions": 2,
+          "mergedBy": "hbredin"
+        },
+        {
+          "number": 94,
+          "title": "fix: clamp SegmentationPrecision boundary counts for empty timelines",
+          "url": "https://github.com/pyannote/pyannote-metrics/pull/94",
+          "state": "merged",
+          "created": "2026-07-29",
+          "closedAt": "2026-07-29",
+          "mergedAt": "2026-07-29T21:22:24Z",
+          "additions": 18,
+          "deletions": 2,
+          "mergedBy": "hbredin"
+        },
+        {
+          "number": 90,
+          "title": "fix: handle empty annotations in segmentation metrics",
+          "url": "https://github.com/pyannote/pyannote-metrics/pull/90",
+          "state": "merged",
+          "created": "2026-07-28",
+          "closedAt": "2026-07-29",
+          "mergedAt": "2026-07-29T21:11:58Z",
+          "additions": 77,
+          "deletions": 3,
+          "mergedBy": "hbredin"
+        }
+      ]
+    },
+    {
       "full": "podman-container-tools/podman",
       "owner": "podman-container-tools",
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33593,
+      "stars": 33594,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1490,80 +1624,6 @@
           "additions": 11,
           "deletions": 0,
           "mergedBy": "giuseppe"
-        }
-      ]
-    },
-    {
-      "full": "pyannote/pyannote-metrics",
-      "owner": "pyannote",
-      "name": "pyannote-metrics",
-      "slug": "pyannote-pyannote-metrics",
-      "org": "pyannote",
-      "stars": 265,
-      "reach": "C",
-      "level": "L3",
-      "merged": 4,
-      "open": 1,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 99,
-          "title": "feat: add metrics together to evaluate files in parallel",
-          "url": "https://github.com/pyannote/pyannote-metrics/pull/99",
-          "state": "merged",
-          "created": "2026-09-11",
-          "closedAt": "2026-12-08",
-          "mergedAt": "2026-12-08T14:05:22Z",
-          "additions": 291,
-          "deletions": 0,
-          "mergedBy": "hbredin"
-        },
-        {
-          "number": 96,
-          "title": "fix: match segmentation boundaries optimally instead of greedily",
-          "url": "https://github.com/pyannote/pyannote-metrics/pull/96",
-          "state": "open",
-          "created": "2026-07-30",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 29,
-          "deletions": 25
-        },
-        {
-          "number": 92,
-          "title": "fix: guard JaccardErrorRate against an empty reference",
-          "url": "https://github.com/pyannote/pyannote-metrics/pull/92",
-          "state": "merged",
-          "created": "2026-07-29",
-          "closedAt": "2026-07-29",
-          "mergedAt": "2026-07-29T21:16:19Z",
-          "additions": 13,
-          "deletions": 2,
-          "mergedBy": "hbredin"
-        },
-        {
-          "number": 94,
-          "title": "fix: clamp SegmentationPrecision boundary counts for empty timelines",
-          "url": "https://github.com/pyannote/pyannote-metrics/pull/94",
-          "state": "merged",
-          "created": "2026-07-29",
-          "closedAt": "2026-07-29",
-          "mergedAt": "2026-07-29T21:22:24Z",
-          "additions": 18,
-          "deletions": 2,
-          "mergedBy": "hbredin"
-        },
-        {
-          "number": 90,
-          "title": "fix: handle empty annotations in segmentation metrics",
-          "url": "https://github.com/pyannote/pyannote-metrics/pull/90",
-          "state": "merged",
-          "created": "2026-07-28",
-          "closedAt": "2026-07-29",
-          "mergedAt": "2026-07-29T21:11:58Z",
-          "additions": 77,
-          "deletions": 3,
-          "mergedBy": "hbredin"
         }
       ]
     },
@@ -1636,7 +1696,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12638,
+      "stars": 12639,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2201,12 +2261,72 @@
       ]
     },
     {
+      "full": "LaihoE/demoparser",
+      "owner": "LaihoE",
+      "name": "demoparser",
+      "slug": "laihoe-demoparser",
+      "org": "LaihoE",
+      "stars": 756,
+      "reach": "D",
+      "level": "L1",
+      "merged": 1,
+      "open": 3,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 391,
+          "title": "Return an error for files shorter than the demo header",
+          "url": "https://github.com/LaihoE/demoparser/pull/391",
+          "state": "open",
+          "created": "2026-12-23",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 10,
+          "deletions": 2
+        },
+        {
+          "number": 392,
+          "title": "Return an error for out of range class ids in class info",
+          "url": "https://github.com/LaihoE/demoparser/pull/392",
+          "state": "open",
+          "created": "2026-12-23",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 37,
+          "deletions": 1
+        },
+        {
+          "number": 393,
+          "title": "Check the bytes left before sizing a buffer to a message",
+          "url": "https://github.com/LaihoE/demoparser/pull/393",
+          "state": "open",
+          "created": "2026-12-23",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 50,
+          "deletions": 5
+        },
+        {
+          "number": 388,
+          "title": "Reject implausible repeated count in usercmd delta",
+          "url": "https://github.com/LaihoE/demoparser/pull/388",
+          "state": "merged",
+          "created": "2026-12-21",
+          "closedAt": "2026-12-21",
+          "mergedAt": "2026-12-21T19:08:36Z",
+          "additions": 16,
+          "deletions": 0,
+          "mergedBy": "LaihoE"
+        }
+      ]
+    },
+    {
       "full": "prefix-dev/pixi",
       "owner": "prefix-dev",
       "name": "pixi",
       "slug": "prefix-dev-pixi",
       "org": "prefix-dev",
-      "stars": 8084,
+      "stars": 8085,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2454,44 +2574,6 @@
           "additions": 11,
           "deletions": 4,
           "mergedBy": "djc"
-        }
-      ]
-    },
-    {
-      "full": "LaihoE/demoparser",
-      "owner": "LaihoE",
-      "name": "demoparser",
-      "slug": "laihoe-demoparser",
-      "org": "LaihoE",
-      "stars": 756,
-      "reach": "D",
-      "level": "L1",
-      "merged": 1,
-      "open": 1,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 391,
-          "title": "Return an error for files shorter than the demo header",
-          "url": "https://github.com/LaihoE/demoparser/pull/391",
-          "state": "open",
-          "created": "2026-12-23",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 10,
-          "deletions": 2
-        },
-        {
-          "number": 388,
-          "title": "Reject implausible repeated count in usercmd delta",
-          "url": "https://github.com/LaihoE/demoparser/pull/388",
-          "state": "merged",
-          "created": "2026-12-21",
-          "closedAt": "2026-12-21",
-          "mergedAt": "2026-12-21T19:08:36Z",
-          "additions": 16,
-          "deletions": 0,
-          "mergedBy": "LaihoE"
         }
       ]
     },
@@ -3307,7 +3389,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19382,
+      "stars": 19396,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3347,7 +3429,7 @@
       "name": "infigraph",
       "slug": "intuit-infigraph",
       "org": "intuit",
-      "stars": 107,
+      "stars": 108,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -3507,7 +3589,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29375,
+      "stars": 29376,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3685,7 +3767,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15341,
+      "stars": 15345,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3769,7 +3851,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19203,
+      "stars": 19205,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3897,6 +3979,32 @@
       ]
     },
     {
+      "full": "pipecat-ai/pipecat",
+      "owner": "pipecat-ai",
+      "name": "pipecat",
+      "slug": "pipecat-ai-pipecat",
+      "org": "pipecat-ai",
+      "stars": 18119,
+      "reach": "A",
+      "level": "",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 7633,
+          "title": "Send AzureLLMService's default_headers with its requests",
+          "url": "https://github.com/pipecat-ai/pipecat/pull/7633",
+          "state": "open",
+          "created": "2026-12-23",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 40,
+          "deletions": 1
+        }
+      ]
+    },
+    {
       "full": "probabl-ai/skore",
       "owner": "probabl-ai",
       "name": "skore",
@@ -3957,7 +4065,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 109946,
+      "stars": 109971,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4204,5 +4312,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-23T11:43:26.971Z"
+  "fetchedAt": "2026-12-23T13:56:10.942Z"
 }
