@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-23T20:57:06.269Z",
+ "generated": "2026-12-23T22:50:05.235Z",
  "level_note": "per repo from merged counts and author association; kind from the PR title and labels unless set by hand",
  "prs": [
+  {
+   "repo": "pipecat-ai/pipecat",
+   "number": 7636,
+   "title": "Keep streamed tokens' own spacing in the text of a TTS span",
+   "url": "https://github.com/pipecat-ai/pipecat/pull/7636",
+   "merged_at": "2026-12-23T21:30:10Z",
+   "size": 118,
+   "kind": "Fix",
+   "level": "L1",
+   "reach": "A"
+  },
   {
    "repo": "LaihoE/demoparser",
    "number": 388,

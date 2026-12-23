@@ -3,17 +3,17 @@
   "user": "Atishyy27",
   "definition": "A contribution is a merged pull request, a commit of mine that a maintainer carried through their own pull request, or a bug report of mine that was fixed upstream. Open pull requests are counted beside it, not inside it. Public repositories I do not own, counted from GitHub itself.",
   "totals": {
-    "contributions": 72,
-    "merged": 63,
-    "open": 80,
+    "contributions": 73,
+    "merged": 64,
+    "open": 79,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
     "prs": 190,
     "orgs": 56,
-    "orgsLanded": 31,
+    "orgsLanded": 32,
     "repos": 66,
-    "reposLanded": 32
+    "reposLanded": 33
   },
   "orgs": [
     {
@@ -344,6 +344,22 @@
       ]
     },
     {
+      "org": "pipecat-ai",
+      "slug": "pipecat-ai",
+      "avatar": "https://github.com/pipecat-ai.png",
+      "kind": "Organization",
+      "merged": 1,
+      "open": 1,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 1,
+      "level": "L1",
+      "repos": [
+        "pipecat-ai/pipecat"
+      ]
+    },
+    {
       "org": "AI-Hypercomputer",
       "slug": "ai-hypercomputer",
       "avatar": "https://github.com/AI-Hypercomputer.png",
@@ -615,22 +631,6 @@
       "repos": [
         "kubeflow/pipelines",
         "kubeflow/sdk"
-      ]
-    },
-    {
-      "org": "pipecat-ai",
-      "slug": "pipecat-ai",
-      "avatar": "https://github.com/pipecat-ai.png",
-      "kind": "Organization",
-      "merged": 0,
-      "open": 2,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 0,
-      "level": "",
-      "repos": [
-        "pipecat-ai/pipecat"
       ]
     },
     {
@@ -1334,7 +1334,7 @@
           "created": "2026-12-23",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 295,
+          "additions": 300,
           "deletions": 20
         },
         {
@@ -1345,8 +1345,8 @@
           "created": "2026-12-23",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 462,
-          "deletions": 12
+          "additions": 668,
+          "deletions": 19
         },
         {
           "number": 1247,
@@ -1696,7 +1696,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12646,
+      "stars": 12647,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2395,7 +2395,7 @@
       "name": "cilium",
       "slug": "cilium-cilium",
       "org": "cilium",
-      "stars": 26054,
+      "stars": 26055,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2578,12 +2578,50 @@
       ]
     },
     {
+      "full": "pipecat-ai/pipecat",
+      "owner": "pipecat-ai",
+      "name": "pipecat",
+      "slug": "pipecat-ai-pipecat",
+      "org": "pipecat-ai",
+      "stars": 18130,
+      "reach": "A",
+      "level": "L1",
+      "merged": 1,
+      "open": 1,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 7633,
+          "title": "Send AzureLLMService's default_headers with its requests",
+          "url": "https://github.com/pipecat-ai/pipecat/pull/7633",
+          "state": "open",
+          "created": "2026-12-23",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 40,
+          "deletions": 1
+        },
+        {
+          "number": 7636,
+          "title": "Keep streamed tokens' own spacing in the text of a TTS span",
+          "url": "https://github.com/pipecat-ai/pipecat/pull/7636",
+          "state": "merged",
+          "created": "2026-12-23",
+          "closedAt": "2026-12-23",
+          "mergedAt": "2026-12-23T21:30:10Z",
+          "additions": 113,
+          "deletions": 5,
+          "mergedBy": "markbackman"
+        }
+      ]
+    },
+    {
       "full": "comet-ml/opik",
       "owner": "comet-ml",
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23697,
+      "stars": 23698,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3389,7 +3427,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19444,
+      "stars": 19448,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3552,7 +3590,7 @@
       "name": "sdk",
       "slug": "kubeflow-sdk",
       "org": "kubeflow",
-      "stars": 173,
+      "stars": 174,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -3623,43 +3661,6 @@
           "closeReason": "auto",
           "closeEvidence": "closed by github-actions",
           "closedBy": "github-actions"
-        }
-      ]
-    },
-    {
-      "full": "pipecat-ai/pipecat",
-      "owner": "pipecat-ai",
-      "name": "pipecat",
-      "slug": "pipecat-ai-pipecat",
-      "org": "pipecat-ai",
-      "stars": 18124,
-      "reach": "A",
-      "level": "",
-      "merged": 0,
-      "open": 2,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 7633,
-          "title": "Send AzureLLMService's default_headers with its requests",
-          "url": "https://github.com/pipecat-ai/pipecat/pull/7633",
-          "state": "open",
-          "created": "2026-12-23",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 40,
-          "deletions": 1
-        },
-        {
-          "number": 7636,
-          "title": "Keep streamed tokens' own spacing in the text of a TTS span",
-          "url": "https://github.com/pipecat-ai/pipecat/pull/7636",
-          "state": "open",
-          "created": "2026-12-23",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 113,
-          "deletions": 5
         }
       ]
     },
@@ -3775,7 +3776,7 @@
       "name": "sonar-cryptography",
       "slug": "cbomkit-sonar-cryptography",
       "org": "cbomkit",
-      "stars": 113,
+      "stars": 114,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -3804,7 +3805,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15348,
+      "stars": 15350,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4076,7 +4077,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 110021,
+      "stars": 110026,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4323,5 +4324,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-23T20:57:06.269Z"
+  "fetchedAt": "2026-12-23T22:50:05.235Z"
 }
