@@ -5,11 +5,11 @@
   "totals": {
     "contributions": 72,
     "merged": 63,
-    "open": 79,
+    "open": 80,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
-    "prs": 189,
+    "prs": 190,
     "orgs": 56,
     "orgsLanded": 31,
     "repos": 66,
@@ -618,6 +618,22 @@
       ]
     },
     {
+      "org": "pipecat-ai",
+      "slug": "pipecat-ai",
+      "avatar": "https://github.com/pipecat-ai.png",
+      "kind": "Organization",
+      "merged": 0,
+      "open": 2,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 0,
+      "level": "",
+      "repos": [
+        "pipecat-ai/pipecat"
+      ]
+    },
+    {
       "org": "traceroot-ai",
       "slug": "traceroot-ai",
       "avatar": "https://github.com/traceroot-ai.png",
@@ -727,22 +743,6 @@
       "level": "",
       "repos": [
         "patternfly/react-log-viewer"
-      ]
-    },
-    {
-      "org": "pipecat-ai",
-      "slug": "pipecat-ai",
-      "avatar": "https://github.com/pipecat-ai.png",
-      "kind": "Organization",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 0,
-      "level": "",
-      "repos": [
-        "pipecat-ai/pipecat"
       ]
     },
     {
@@ -1696,7 +1696,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12646,
+      "stars": 12647,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2072,7 +2072,7 @@
       "name": "opa",
       "slug": "open-policy-agent-opa",
       "org": "open-policy-agent",
-      "stars": 12623,
+      "stars": 12625,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2326,7 +2326,7 @@
       "name": "pixi",
       "slug": "prefix-dev-pixi",
       "org": "prefix-dev",
-      "stars": 8085,
+      "stars": 8086,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2583,7 +2583,7 @@
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23698,
+      "stars": 23697,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2664,7 +2664,7 @@
       "name": "fabric",
       "slug": "hyperledger-fabric",
       "org": "hyperledger",
-      "stars": 16800,
+      "stars": 16799,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2826,7 +2826,7 @@
       "name": "pypdf",
       "slug": "py-pdf-pypdf",
       "org": "py-pdf",
-      "stars": 10340,
+      "stars": 10342,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2880,7 +2880,7 @@
       "name": "flower",
       "slug": "flwrlabs-flower",
       "org": "flwrlabs",
-      "stars": 7252,
+      "stars": 7253,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3293,7 +3293,7 @@
       "name": "pytorch-forecasting",
       "slug": "sktime-pytorch-forecasting",
       "org": "sktime",
-      "stars": 5037,
+      "stars": 5038,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3389,7 +3389,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19429,
+      "stars": 19438,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3589,7 +3589,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29380,
+      "stars": 29381,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3627,12 +3627,49 @@
       ]
     },
     {
+      "full": "pipecat-ai/pipecat",
+      "owner": "pipecat-ai",
+      "name": "pipecat",
+      "slug": "pipecat-ai-pipecat",
+      "org": "pipecat-ai",
+      "stars": 18122,
+      "reach": "A",
+      "level": "",
+      "merged": 0,
+      "open": 2,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 7633,
+          "title": "Send AzureLLMService's default_headers with its requests",
+          "url": "https://github.com/pipecat-ai/pipecat/pull/7633",
+          "state": "open",
+          "created": "2026-12-23",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 40,
+          "deletions": 1
+        },
+        {
+          "number": 7636,
+          "title": "Keep streamed tokens' own spacing in the text of a TTS span",
+          "url": "https://github.com/pipecat-ai/pipecat/pull/7636",
+          "state": "open",
+          "created": "2026-12-23",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 112,
+          "deletions": 5
+        }
+      ]
+    },
+    {
       "full": "traceroot-ai/traceroot",
       "owner": "traceroot-ai",
       "name": "traceroot",
       "slug": "traceroot-ai-traceroot",
       "org": "traceroot-ai",
-      "stars": 1717,
+      "stars": 1719,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3825,7 +3862,7 @@
       "name": "responses",
       "slug": "getsentry-responses",
       "org": "getsentry",
-      "stars": 4344,
+      "stars": 4343,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3851,7 +3888,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19209,
+      "stars": 19214,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3880,7 +3917,7 @@
       "name": "asynq",
       "slug": "hibiken-asynq",
       "org": "hibiken",
-      "stars": 13893,
+      "stars": 13894,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -3979,32 +4016,6 @@
       ]
     },
     {
-      "full": "pipecat-ai/pipecat",
-      "owner": "pipecat-ai",
-      "name": "pipecat",
-      "slug": "pipecat-ai-pipecat",
-      "org": "pipecat-ai",
-      "stars": 18122,
-      "reach": "A",
-      "level": "",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 7633,
-          "title": "Send AzureLLMService's default_headers with its requests",
-          "url": "https://github.com/pipecat-ai/pipecat/pull/7633",
-          "state": "open",
-          "created": "2026-12-23",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 40,
-          "deletions": 1
-        }
-      ]
-    },
-    {
       "full": "probabl-ai/skore",
       "owner": "probabl-ai",
       "name": "skore",
@@ -4065,7 +4076,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 110002,
+      "stars": 110015,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4312,5 +4323,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-23T17:11:54.604Z"
+  "fetchedAt": "2026-12-23T19:05:12.976Z"
 }
