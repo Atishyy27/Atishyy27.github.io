@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-24T19:57:53.351Z",
+ "generated": "2026-12-24T22:04:14.292Z",
  "level_note": "per repo from merged counts and author association; kind from the PR title and labels unless set by hand",
  "prs": [
+  {
+   "repo": "traceroot-ai/traceroot",
+   "number": 4331,
+   "title": "fix(rest): match a renamed detector's earlier findings in the findings filter",
+   "url": "https://github.com/traceroot-ai/traceroot/pull/4331",
+   "merged_at": "2026-12-24T20:53:28Z",
+   "size": 126,
+   "kind": "Fix",
+   "level": "L1",
+   "reach": "B"
+  },
   {
    "repo": "pipecat-ai/pipecat",
    "number": 7636,

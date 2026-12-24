@@ -1,10 +1,10 @@
 {
-  "snapshot": "2026-12-24T19:57:53.351Z",
-  "merged": 64,
-  "contributions": 73,
-  "maintainersWhoMerged": 37,
-  "orgsWithMerge": 31,
-  "medianDaysToMerge": 7.9,
+  "snapshot": "2026-12-24T22:04:14.292Z",
+  "merged": 65,
+  "contributions": 74,
+  "maintainersWhoMerged": 38,
+  "orgsWithMerge": 32,
+  "medianDaysToMerge": 7.8,
   "medianHoursToFirstReview": 42,
   "bySize": [
     {
@@ -19,8 +19,8 @@
     },
     {
       "bucket": "101-300",
-      "merged": 16,
-      "decided": 28
+      "merged": 17,
+      "decided": 29
     },
     {
       "bucket": "300+",
@@ -63,12 +63,12 @@
     },
     {
       "month": "2026-12",
-      "merged": 5
+      "merged": 6
     }
   ],
   "definition": "Medians over merged PRs (days to merge) and over all PRs that got a human reply (hours to first review or comment). Sizes are lines added plus deleted.",
   "detail": {
-    "decided": 111,
-    "mergeRate": 0.577
+    "decided": 112,
+    "mergeRate": 0.58
   }
 }
