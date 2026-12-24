@@ -1996,7 +1996,7 @@
       "name": "openeverest",
       "slug": "openeverest-openeverest",
       "org": "openeverest",
-      "stars": 1018,
+      "stars": 1019,
       "reach": "B",
       "level": "L2",
       "merged": 2,
@@ -2532,7 +2532,7 @@
       "name": "pipecat",
       "slug": "pipecat-ai-pipecat",
       "org": "pipecat-ai",
-      "stars": 18158,
+      "stars": 18159,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3514,7 +3514,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19504,
+      "stars": 19508,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3965,7 +3965,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19244,
+      "stars": 19246,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4153,7 +4153,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 110365,
+      "stars": 110370,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4400,5 +4400,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-24T22:04:14.292Z"
+  "fetchedAt": "2026-12-24T23:25:45.827Z"
 }
