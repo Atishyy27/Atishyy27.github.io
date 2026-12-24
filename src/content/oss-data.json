@@ -2583,7 +2583,7 @@
       "name": "pipecat",
       "slug": "pipecat-ai-pipecat",
       "org": "pipecat-ai",
-      "stars": 18135,
+      "stars": 18136,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3627,7 +3627,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 29570,
+      "stars": 29577,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3805,7 +3805,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15354,
+      "stars": 15355,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4077,7 +4077,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 110110,
+      "stars": 110115,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4324,5 +4324,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-24T03:03:27.945Z"
+  "fetchedAt": "2026-12-24T03:10:01.558Z"
 }
