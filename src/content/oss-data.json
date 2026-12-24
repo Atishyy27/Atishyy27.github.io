@@ -5,14 +5,14 @@
   "totals": {
     "contributions": 73,
     "merged": 64,
-    "open": 81,
+    "open": 83,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
-    "prs": 192,
-    "orgs": 56,
+    "prs": 194,
+    "orgs": 57,
     "orgsLanded": 32,
-    "repos": 66,
+    "repos": 67,
     "reposLanded": 33
   },
   "orgs": [
@@ -601,6 +601,22 @@
       ]
     },
     {
+      "org": "traceroot-ai",
+      "slug": "traceroot-ai",
+      "avatar": "https://github.com/traceroot-ai.png",
+      "kind": "Organization",
+      "merged": 0,
+      "open": 3,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 0,
+      "level": "",
+      "repos": [
+        "traceroot-ai/traceroot"
+      ]
+    },
+    {
       "org": "kiwix",
       "slug": "kiwix",
       "avatar": "https://github.com/kiwix.png",
@@ -634,22 +650,6 @@
       ]
     },
     {
-      "org": "traceroot-ai",
-      "slug": "traceroot-ai",
-      "avatar": "https://github.com/traceroot-ai.png",
-      "kind": "Organization",
-      "merged": 0,
-      "open": 2,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 0,
-      "level": "",
-      "repos": [
-        "traceroot-ai/traceroot"
-      ]
-    },
-    {
       "org": "bowtie-json-schema",
       "slug": "bowtie-json-schema",
       "avatar": "https://github.com/bowtie-json-schema.png",
@@ -663,6 +663,22 @@
       "level": "",
       "repos": [
         "bowtie-json-schema/bowtie"
+      ]
+    },
+    {
+      "org": "ClickHouse",
+      "slug": "clickhouse",
+      "avatar": "https://github.com/ClickHouse.png",
+      "kind": "Organization",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 0,
+      "level": "",
+      "repos": [
+        "ClickHouse/ClickStack"
       ]
     },
     {
@@ -1556,7 +1572,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33604,
+      "stars": 33603,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1696,7 +1712,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12656,
+      "stars": 12659,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2337,7 +2353,7 @@
       "name": "pixi",
       "slug": "prefix-dev-pixi",
       "org": "prefix-dev",
-      "stars": 8086,
+      "stars": 8088,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2516,7 +2532,7 @@
       "name": "pipecat",
       "slug": "pipecat-ai-pipecat",
       "org": "pipecat-ai",
-      "stars": 18148,
+      "stars": 18151,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2643,7 +2659,7 @@
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23709,
+      "stars": 23711,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2670,7 +2686,7 @@
       "name": "open_spiel",
       "slug": "google-deepmind-open-spiel",
       "org": "google-deepmind",
-      "stars": 5684,
+      "stars": 5685,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2778,7 +2794,7 @@
       "name": "opentelemetry-collector-contrib",
       "slug": "open-telemetry-opentelemetry-collector-contrib",
       "org": "open-telemetry",
-      "stars": 5119,
+      "stars": 5120,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -3444,12 +3460,60 @@
       ]
     },
     {
+      "full": "traceroot-ai/traceroot",
+      "owner": "traceroot-ai",
+      "name": "traceroot",
+      "slug": "traceroot-ai-traceroot",
+      "org": "traceroot-ai",
+      "stars": 1724,
+      "reach": "B",
+      "level": "",
+      "merged": 0,
+      "open": 3,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 4331,
+          "title": "fix(rest): match a renamed detector's earlier findings in the findings filter",
+          "url": "https://github.com/traceroot-ai/traceroot/pull/4331",
+          "state": "open",
+          "created": "2026-12-24",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 32,
+          "deletions": 5
+        },
+        {
+          "number": 4288,
+          "title": "fix(retention): delete future-dated traces and spans once they outlive the TTL",
+          "url": "https://github.com/traceroot-ai/traceroot/pull/4288",
+          "state": "open",
+          "created": "2026-12-23",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 89,
+          "deletions": 6
+        },
+        {
+          "number": 3689,
+          "title": "fix(clickhouse): split trace and span inserts that span too many months",
+          "url": "https://github.com/traceroot-ai/traceroot/pull/3689",
+          "state": "open",
+          "created": "2026-12-08",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 193,
+          "deletions": 60
+        }
+      ]
+    },
+    {
       "full": "google/artemis",
       "owner": "google",
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19479,
+      "stars": 19483,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3649,7 +3713,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 30048,
+      "stars": 30052,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3687,49 +3751,12 @@
       ]
     },
     {
-      "full": "traceroot-ai/traceroot",
-      "owner": "traceroot-ai",
-      "name": "traceroot",
-      "slug": "traceroot-ai-traceroot",
-      "org": "traceroot-ai",
-      "stars": 1723,
-      "reach": "B",
-      "level": "",
-      "merged": 0,
-      "open": 2,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 4288,
-          "title": "fix(retention): delete future-dated traces and spans once they outlive the TTL",
-          "url": "https://github.com/traceroot-ai/traceroot/pull/4288",
-          "state": "open",
-          "created": "2026-12-23",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 89,
-          "deletions": 6
-        },
-        {
-          "number": 3689,
-          "title": "fix(clickhouse): split trace and span inserts that span too many months",
-          "url": "https://github.com/traceroot-ai/traceroot/pull/3689",
-          "state": "open",
-          "created": "2026-12-08",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 193,
-          "deletions": 60
-        }
-      ]
-    },
-    {
       "full": "youki-dev/youki",
       "owner": "youki-dev",
       "name": "youki",
       "slug": "youki-dev-youki",
       "org": "youki-dev",
-      "stars": 7770,
+      "stars": 7771,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3818,6 +3845,32 @@
           "closeReason": "declined",
           "closeEvidence": "closed by @san-zrl",
           "closedBy": "san-zrl"
+        }
+      ]
+    },
+    {
+      "full": "ClickHouse/ClickStack",
+      "owner": "ClickHouse",
+      "name": "ClickStack",
+      "slug": "clickhouse-clickstack",
+      "org": "ClickHouse",
+      "stars": 10178,
+      "reach": "A",
+      "level": "",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 4025,
+          "title": "fix(common-utils): correct histogram percentiles when a bucket boundary is 0",
+          "url": "https://github.com/ClickHouse/ClickStack/pull/4025",
+          "state": "open",
+          "created": "2026-12-24",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 63,
+          "deletions": 31
         }
       ]
     },
@@ -3911,7 +3964,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19229,
+      "stars": 19233,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3940,7 +3993,7 @@
       "name": "asynq",
       "slug": "hibiken-asynq",
       "org": "hibiken",
-      "stars": 13898,
+      "stars": 13899,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4099,7 +4152,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 110320,
+      "stars": 110328,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4125,7 +4178,7 @@
       "name": "skills",
       "slug": "sarvamai-skills",
       "org": "sarvamai",
-      "stars": 76,
+      "stars": 77,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -4346,5 +4399,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-24T12:57:04.593Z"
+  "fetchedAt": "2026-12-24T14:59:56.475Z"
 }
