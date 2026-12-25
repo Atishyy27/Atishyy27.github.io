@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-25T19:44:09.550Z",
+ "generated": "2026-12-25T21:02:06.233Z",
  "level_note": "per repo from merged counts and author association; kind from the PR title and labels unless set by hand",
  "prs": [
+  {
+   "repo": "traceroot-ai/traceroot",
+   "number": 4288,
+   "title": "fix(retention): delete future-dated traces and spans once they outlive the TTL",
+   "url": "https://github.com/traceroot-ai/traceroot/pull/4288",
+   "merged_at": "2026-12-25T20:34:34Z",
+   "size": 73,
+   "kind": "Fix",
+   "level": "L2",
+   "reach": "B"
+  },
   {
    "repo": "openMF/mifos-x-web-app-react",
    "number": 358,
@@ -32,7 +43,7 @@
    "merged_at": "2026-12-24T20:53:28Z",
    "size": 126,
    "kind": "Fix",
-   "level": "L1",
+   "level": "L2",
    "reach": "B"
   },
   {
