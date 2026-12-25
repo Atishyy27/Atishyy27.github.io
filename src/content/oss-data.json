@@ -5,11 +5,11 @@
   "totals": {
     "contributions": 77,
     "merged": 68,
-    "open": 80,
+    "open": 82,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
-    "prs": 195,
+    "prs": 197,
     "orgs": 58,
     "orgsLanded": 33,
     "repos": 68,
@@ -183,6 +183,22 @@
       ]
     },
     {
+      "org": "traceroot-ai",
+      "slug": "traceroot-ai",
+      "avatar": "https://github.com/traceroot-ai.png",
+      "kind": "Organization",
+      "merged": 2,
+      "open": 2,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 2,
+      "level": "L2",
+      "repos": [
+        "traceroot-ai/traceroot"
+      ]
+    },
+    {
       "org": "openeverest",
       "slug": "openeverest",
       "avatar": "https://github.com/openeverest.png",
@@ -196,22 +212,6 @@
       "level": "L2",
       "repos": [
         "openeverest/openeverest"
-      ]
-    },
-    {
-      "org": "traceroot-ai",
-      "slug": "traceroot-ai",
-      "avatar": "https://github.com/traceroot-ai.png",
-      "kind": "Organization",
-      "merged": 2,
-      "open": 1,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 2,
-      "level": "L2",
-      "repos": [
-        "traceroot-ai/traceroot"
       ]
     },
     {
@@ -344,6 +344,22 @@
       ]
     },
     {
+      "org": "hickory-dns",
+      "slug": "hickory-dns",
+      "avatar": "https://github.com/hickory-dns.png",
+      "kind": "Organization",
+      "merged": 1,
+      "open": 2,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 1,
+      "level": "L1",
+      "repos": [
+        "hickory-dns/hickory-dns"
+      ]
+    },
+    {
       "org": "pipecat-ai",
       "slug": "pipecat-ai",
       "avatar": "https://github.com/pipecat-ai.png",
@@ -357,22 +373,6 @@
       "level": "L1",
       "repos": [
         "pipecat-ai/pipecat"
-      ]
-    },
-    {
-      "org": "hickory-dns",
-      "slug": "hickory-dns",
-      "avatar": "https://github.com/hickory-dns.png",
-      "kind": "Organization",
-      "merged": 1,
-      "open": 1,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 1,
-      "level": "L1",
-      "repos": [
-        "hickory-dns/hickory-dns"
       ]
     },
     {
@@ -2071,6 +2071,67 @@
       ]
     },
     {
+      "full": "traceroot-ai/traceroot",
+      "owner": "traceroot-ai",
+      "name": "traceroot",
+      "slug": "traceroot-ai-traceroot",
+      "org": "traceroot-ai",
+      "stars": 1733,
+      "reach": "B",
+      "level": "L2",
+      "merged": 2,
+      "open": 2,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 4406,
+          "title": "fix(worker): find images in OpenTelemetry GenAI blob parts",
+          "url": "https://github.com/traceroot-ai/traceroot/pull/4406",
+          "state": "open",
+          "created": "2026-12-25",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 39,
+          "deletions": 7
+        },
+        {
+          "number": 4331,
+          "title": "fix(rest): match a renamed detector's earlier findings in the findings filter",
+          "url": "https://github.com/traceroot-ai/traceroot/pull/4331",
+          "state": "merged",
+          "created": "2026-12-24",
+          "closedAt": "2026-12-24",
+          "mergedAt": "2026-12-24T20:53:28Z",
+          "additions": 66,
+          "deletions": 60,
+          "mergedBy": "lqiu03"
+        },
+        {
+          "number": 4288,
+          "title": "fix(retention): delete future-dated traces and spans once they outlive the TTL",
+          "url": "https://github.com/traceroot-ai/traceroot/pull/4288",
+          "state": "merged",
+          "created": "2026-12-23",
+          "closedAt": "2026-12-25",
+          "mergedAt": "2026-12-25T20:34:34Z",
+          "additions": 51,
+          "deletions": 22,
+          "mergedBy": "lqiu03"
+        },
+        {
+          "number": 3689,
+          "title": "fix(clickhouse): split trace and span inserts that span too many months",
+          "url": "https://github.com/traceroot-ai/traceroot/pull/3689",
+          "state": "open",
+          "created": "2026-12-08",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 193,
+          "deletions": 60
+        }
+      ]
+    },
+    {
       "full": "openMF/mifos-x-web-app-react",
       "owner": "openMF",
       "name": "mifos-x-web-app-react",
@@ -2117,56 +2178,6 @@
           "additions": 178,
           "deletions": 8,
           "mergedBy": "devvaansh"
-        }
-      ]
-    },
-    {
-      "full": "traceroot-ai/traceroot",
-      "owner": "traceroot-ai",
-      "name": "traceroot",
-      "slug": "traceroot-ai-traceroot",
-      "org": "traceroot-ai",
-      "stars": 1733,
-      "reach": "B",
-      "level": "L2",
-      "merged": 2,
-      "open": 1,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 4331,
-          "title": "fix(rest): match a renamed detector's earlier findings in the findings filter",
-          "url": "https://github.com/traceroot-ai/traceroot/pull/4331",
-          "state": "merged",
-          "created": "2026-12-24",
-          "closedAt": "2026-12-24",
-          "mergedAt": "2026-12-24T20:53:28Z",
-          "additions": 66,
-          "deletions": 60,
-          "mergedBy": "lqiu03"
-        },
-        {
-          "number": 4288,
-          "title": "fix(retention): delete future-dated traces and spans once they outlive the TTL",
-          "url": "https://github.com/traceroot-ai/traceroot/pull/4288",
-          "state": "merged",
-          "created": "2026-12-23",
-          "closedAt": "2026-12-25",
-          "mergedAt": "2026-12-25T20:34:34Z",
-          "additions": 51,
-          "deletions": 22,
-          "mergedBy": "lqiu03"
-        },
-        {
-          "number": 3689,
-          "title": "fix(clickhouse): split trace and span inserts that span too many months",
-          "url": "https://github.com/traceroot-ai/traceroot/pull/3689",
-          "state": "open",
-          "created": "2026-12-08",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 193,
-          "deletions": 60
         }
       ]
     },
@@ -2588,6 +2599,55 @@
       ]
     },
     {
+      "full": "hickory-dns/hickory-dns",
+      "owner": "hickory-dns",
+      "name": "hickory-dns",
+      "slug": "hickory-dns-hickory-dns",
+      "org": "hickory-dns",
+      "stars": 5545,
+      "reach": "B",
+      "level": "L1",
+      "merged": 1,
+      "open": 2,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 4348,
+          "title": "proto: reject truncated EDNS options",
+          "url": "https://github.com/hickory-dns/hickory-dns/pull/4348",
+          "state": "open",
+          "created": "2026-12-25",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 18,
+          "deletions": 6
+        },
+        {
+          "number": 4335,
+          "title": "bin: reject duplicate zones in the configuration file",
+          "url": "https://github.com/hickory-dns/hickory-dns/pull/4335",
+          "state": "open",
+          "created": "2026-12-21",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 52,
+          "deletions": 3
+        },
+        {
+          "number": 4269,
+          "title": "bin: reject non-finite and overflowing timeouts",
+          "url": "https://github.com/hickory-dns/hickory-dns/pull/4269",
+          "state": "merged",
+          "created": "2026-12-03",
+          "closedAt": "2026-12-04",
+          "mergedAt": "2026-12-04T21:41:40Z",
+          "additions": 11,
+          "deletions": 4,
+          "mergedBy": "djc"
+        }
+      ]
+    },
+    {
       "full": "lightningdevkit/rust-lightning",
       "owner": "lightningdevkit",
       "name": "rust-lightning",
@@ -2648,7 +2708,7 @@
       "name": "pipecat",
       "slug": "pipecat-ai-pipecat",
       "org": "pipecat-ai",
-      "stars": 18178,
+      "stars": 18179,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2728,44 +2788,6 @@
           "closeReason": "mine",
           "closeEvidence": "closed by me",
           "closedBy": "Atishyy27"
-        }
-      ]
-    },
-    {
-      "full": "hickory-dns/hickory-dns",
-      "owner": "hickory-dns",
-      "name": "hickory-dns",
-      "slug": "hickory-dns-hickory-dns",
-      "org": "hickory-dns",
-      "stars": 5545,
-      "reach": "B",
-      "level": "L1",
-      "merged": 1,
-      "open": 1,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 4335,
-          "title": "bin: reject duplicate zones in the configuration file",
-          "url": "https://github.com/hickory-dns/hickory-dns/pull/4335",
-          "state": "open",
-          "created": "2026-12-21",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 52,
-          "deletions": 3
-        },
-        {
-          "number": 4269,
-          "title": "bin: reject non-finite and overflowing timeouts",
-          "url": "https://github.com/hickory-dns/hickory-dns/pull/4269",
-          "state": "merged",
-          "created": "2026-12-03",
-          "closedAt": "2026-12-04",
-          "mergedAt": "2026-12-04T21:41:40Z",
-          "additions": 11,
-          "deletions": 4,
-          "mergedBy": "djc"
         }
       ]
     },
@@ -3259,7 +3281,7 @@
       "name": "sktime",
       "slug": "sktime-sktime",
       "org": "sktime",
-      "stars": 10159,
+      "stars": 10160,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3533,7 +3555,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19663,
+      "stars": 19666,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3733,7 +3755,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 30284,
+      "stars": 30298,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4198,7 +4220,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 110454,
+      "stars": 110456,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4445,5 +4467,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-25T22:57:12.375Z"
+  "fetchedAt": "2026-12-25T23:52:59.435Z"
 }
