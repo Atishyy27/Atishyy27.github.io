@@ -3,9 +3,9 @@
   "user": "Atishyy27",
   "definition": "A contribution is a merged pull request, a commit of mine that a maintainer carried through their own pull request, or a bug report of mine that was fixed upstream. Open pull requests are counted beside it, not inside it. Public repositories I do not own, counted from GitHub itself.",
   "totals": {
-    "contributions": 74,
-    "merged": 65,
-    "open": 82,
+    "contributions": 76,
+    "merged": 67,
+    "open": 80,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
@@ -13,7 +13,7 @@
     "orgs": 57,
     "orgsLanded": 33,
     "repos": 67,
-    "reposLanded": 34
+    "reposLanded": 35
   },
   "orgs": [
     {
@@ -147,6 +147,23 @@
       "level": "L2",
       "repos": [
         "michaeldcanady/servicenow-sdk-go"
+      ]
+    },
+    {
+      "org": "openMF",
+      "slug": "openmf",
+      "avatar": "https://github.com/openMF.png",
+      "kind": "Organization",
+      "merged": 3,
+      "open": 1,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 3,
+      "level": "L4",
+      "repos": [
+        "openMF/mifos-x-web-app-react",
+        "openMF/mifosx-platform"
       ]
     },
     {
@@ -292,23 +309,6 @@
       "level": "L1",
       "repos": [
         "LaihoE/demoparser"
-      ]
-    },
-    {
-      "org": "openMF",
-      "slug": "openmf",
-      "avatar": "https://github.com/openMF.png",
-      "kind": "Organization",
-      "merged": 1,
-      "open": 3,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 1,
-      "level": "L4",
-      "repos": [
-        "openMF/mifos-x-web-app-react",
-        "openMF/mifosx-platform"
       ]
     },
     {
@@ -2055,6 +2055,56 @@
       ]
     },
     {
+      "full": "openMF/mifos-x-web-app-react",
+      "owner": "openMF",
+      "name": "mifos-x-web-app-react",
+      "slug": "openmf-mifos-x-web-app-react",
+      "org": "openMF",
+      "stars": 25,
+      "reach": "C",
+      "level": "L4",
+      "merged": 2,
+      "open": 1,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 358,
+          "title": "MXWAR-377: Open the page the user asked for after sign-in",
+          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/358",
+          "state": "merged",
+          "created": "2026-12-08",
+          "closedAt": "2026-12-25",
+          "mergedAt": "2026-12-25T13:15:36Z",
+          "additions": 804,
+          "deletions": 25,
+          "mergedBy": "devvaansh"
+        },
+        {
+          "number": 360,
+          "title": "MXWAR-379: Sign out the other open tabs when the user signs out",
+          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/360",
+          "state": "open",
+          "created": "2026-12-08",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 567,
+          "deletions": 9
+        },
+        {
+          "number": 345,
+          "title": "MXWAR-313: Show every Search Activity match and add the missing activities",
+          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/345",
+          "state": "merged",
+          "created": "2026-12-06",
+          "closedAt": "2026-12-25",
+          "mergedAt": "2026-12-25T13:05:18Z",
+          "additions": 178,
+          "deletions": 8,
+          "mergedBy": "devvaansh"
+        }
+      ]
+    },
+    {
       "full": "ManiMatter/decluttarr",
       "owner": "ManiMatter",
       "name": "decluttarr",
@@ -2422,7 +2472,7 @@
       "name": "cilium",
       "slug": "cilium-cilium",
       "org": "cilium",
-      "stars": 26065,
+      "stars": 26064,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2532,7 +2582,7 @@
       "name": "pipecat",
       "slug": "pipecat-ai-pipecat",
       "org": "pipecat-ai",
-      "stars": 18170,
+      "stars": 18171,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3365,54 +3415,6 @@
       ]
     },
     {
-      "full": "openMF/mifos-x-web-app-react",
-      "owner": "openMF",
-      "name": "mifos-x-web-app-react",
-      "slug": "openmf-mifos-x-web-app-react",
-      "org": "openMF",
-      "stars": 25,
-      "reach": "C",
-      "level": "",
-      "merged": 0,
-      "open": 3,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 358,
-          "title": "MXWAR-377: Open the page the user asked for after sign-in",
-          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/358",
-          "state": "open",
-          "created": "2026-12-08",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 804,
-          "deletions": 25
-        },
-        {
-          "number": 360,
-          "title": "MXWAR-379: Sign out the other open tabs when the user signs out",
-          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/360",
-          "state": "open",
-          "created": "2026-12-08",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 567,
-          "deletions": 9
-        },
-        {
-          "number": 345,
-          "title": "MXWAR-313: Show every Search Activity match and add the missing activities",
-          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/345",
-          "state": "open",
-          "created": "2026-12-06",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 178,
-          "deletions": 8
-        }
-      ]
-    },
-    {
       "full": "sktime/pytorch-forecasting",
       "owner": "sktime",
       "name": "pytorch-forecasting",
@@ -3514,7 +3516,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19593,
+      "stars": 19597,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3714,7 +3716,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 30123,
+      "stars": 30134,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4400,5 +4402,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-25T13:03:40.576Z"
+  "fetchedAt": "2026-12-25T13:33:02.887Z"
 }

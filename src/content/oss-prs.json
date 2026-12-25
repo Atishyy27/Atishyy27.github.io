@@ -1,7 +1,29 @@
 {
- "generated": "2026-12-25T13:03:40.576Z",
+ "generated": "2026-12-25T13:33:02.887Z",
  "level_note": "per repo from merged counts and author association; kind from the PR title and labels unless set by hand",
  "prs": [
+  {
+   "repo": "openMF/mifos-x-web-app-react",
+   "number": 358,
+   "title": "MXWAR-377: Open the page the user asked for after sign-in",
+   "url": "https://github.com/openMF/mifos-x-web-app-react/pull/358",
+   "merged_at": "2026-12-25T13:15:36Z",
+   "size": 829,
+   "kind": "Fix",
+   "level": "L4",
+   "reach": "C"
+  },
+  {
+   "repo": "openMF/mifos-x-web-app-react",
+   "number": 345,
+   "title": "MXWAR-313: Show every Search Activity match and add the missing activities",
+   "url": "https://github.com/openMF/mifos-x-web-app-react/pull/345",
+   "merged_at": "2026-12-25T13:05:18Z",
+   "size": 186,
+   "kind": "Fix",
+   "level": "L4",
+   "reach": "C"
+  },
   {
    "repo": "traceroot-ai/traceroot",
    "number": 4331,
