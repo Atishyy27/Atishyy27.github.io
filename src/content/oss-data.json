@@ -5,14 +5,14 @@
   "totals": {
     "contributions": 77,
     "merged": 68,
-    "open": 79,
+    "open": 80,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
-    "prs": 194,
-    "orgs": 57,
+    "prs": 195,
+    "orgs": 58,
     "orgsLanded": 33,
-    "repos": 67,
+    "repos": 68,
     "reposLanded": 35
   },
   "orgs": [
@@ -727,6 +727,22 @@
       "level": "",
       "repos": [
         "hibiken/asynq"
+      ]
+    },
+    {
+      "org": "lancedb",
+      "slug": "lancedb",
+      "avatar": "https://github.com/lancedb.png",
+      "kind": "Organization",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 0,
+      "level": "",
+      "repos": [
+        "lancedb/lancedb"
       ]
     },
     {
@@ -1572,7 +1588,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33607,
+      "stars": 33608,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1712,7 +1728,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12676,
+      "stars": 12677,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2110,7 +2126,7 @@
       "name": "traceroot",
       "slug": "traceroot-ai-traceroot",
       "org": "traceroot-ai",
-      "stars": 1732,
+      "stars": 1733,
       "reach": "B",
       "level": "L2",
       "merged": 2,
@@ -2393,7 +2409,7 @@
       "name": "demoparser",
       "slug": "laihoe-demoparser",
       "org": "LaihoE",
-      "stars": 757,
+      "stars": 758,
       "reach": "D",
       "level": "L1",
       "merged": 1,
@@ -2759,7 +2775,7 @@
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23721,
+      "stars": 23722,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3517,7 +3533,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19648,
+      "stars": 19663,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3717,7 +3733,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 30271,
+      "stars": 30284,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3968,7 +3984,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19274,
+      "stars": 19276,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3997,7 +4013,7 @@
       "name": "asynq",
       "slug": "hibiken-asynq",
       "org": "hibiken",
-      "stars": 13902,
+      "stars": 13903,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4014,6 +4030,32 @@
           "mergedAt": null,
           "additions": 410,
           "deletions": 0
+        }
+      ]
+    },
+    {
+      "full": "lancedb/lancedb",
+      "owner": "lancedb",
+      "name": "lancedb",
+      "slug": "lancedb-lancedb",
+      "org": "lancedb",
+      "stars": 12145,
+      "reach": "A",
+      "level": "",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 7368,
+          "title": "fix(nodejs)!: reject rows that leave out a required struct",
+          "url": "https://github.com/lancedb/lancedb/pull/7368",
+          "state": "open",
+          "created": "2026-12-25",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 26,
+          "deletions": 16
         }
       ]
     },
@@ -4156,7 +4198,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 110451,
+      "stars": 110454,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4403,5 +4445,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-25T21:02:06.233Z"
+  "fetchedAt": "2026-12-25T22:57:12.375Z"
 }
