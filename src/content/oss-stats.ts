@@ -3,7 +3,7 @@
 export const OSS_STATS = {
   contributions: 77,
   merged: 68,
-  open: 82,
+  open: 83,
   carried: 1,
   reportsFixed: 8,
   orgsLanded: 33,
@@ -12,6 +12,6 @@ export const OSS_STATS = {
   repos: 68,
   mergedRepos: 35,
   closed: 47,
-  prs: 197,
-  fetchedAt: "2026-12-25T23:52:59.435Z",
+  prs: 198,
+  fetchedAt: "2026-12-26T01:57:37.398Z",
 } as const;

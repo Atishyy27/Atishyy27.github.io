@@ -5,11 +5,11 @@
   "totals": {
     "contributions": 77,
     "merged": 68,
-    "open": 82,
+    "open": 83,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
-    "prs": 197,
+    "prs": 198,
     "orgs": 58,
     "orgsLanded": 33,
     "repos": 68,
@@ -167,6 +167,22 @@
       ]
     },
     {
+      "org": "traceroot-ai",
+      "slug": "traceroot-ai",
+      "avatar": "https://github.com/traceroot-ai.png",
+      "kind": "Organization",
+      "merged": 2,
+      "open": 3,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 2,
+      "level": "L2",
+      "repos": [
+        "traceroot-ai/traceroot"
+      ]
+    },
+    {
       "org": "kmesh-net",
       "slug": "kmesh-net",
       "avatar": "https://github.com/kmesh-net.png",
@@ -180,22 +196,6 @@
       "level": "L2",
       "repos": [
         "kmesh-net/kmesh"
-      ]
-    },
-    {
-      "org": "traceroot-ai",
-      "slug": "traceroot-ai",
-      "avatar": "https://github.com/traceroot-ai.png",
-      "kind": "Organization",
-      "merged": 2,
-      "open": 2,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 2,
-      "level": "L2",
-      "repos": [
-        "traceroot-ai/traceroot"
       ]
     },
     {
@@ -1728,7 +1728,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12677,
+      "stars": 12679,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -1816,6 +1816,78 @@
           "additions": 108,
           "deletions": 4,
           "mergedBy": "ritzorama"
+        }
+      ]
+    },
+    {
+      "full": "traceroot-ai/traceroot",
+      "owner": "traceroot-ai",
+      "name": "traceroot",
+      "slug": "traceroot-ai-traceroot",
+      "org": "traceroot-ai",
+      "stars": 1733,
+      "reach": "B",
+      "level": "L2",
+      "merged": 2,
+      "open": 3,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 4407,
+          "title": "fix(loops): count a durable run's deadline from its claim",
+          "url": "https://github.com/traceroot-ai/traceroot/pull/4407",
+          "state": "open",
+          "created": "2026-12-26",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 207,
+          "deletions": 87
+        },
+        {
+          "number": 4406,
+          "title": "fix(worker): find images in OpenTelemetry GenAI blob parts",
+          "url": "https://github.com/traceroot-ai/traceroot/pull/4406",
+          "state": "open",
+          "created": "2026-12-25",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 44,
+          "deletions": 6
+        },
+        {
+          "number": 4331,
+          "title": "fix(rest): match a renamed detector's earlier findings in the findings filter",
+          "url": "https://github.com/traceroot-ai/traceroot/pull/4331",
+          "state": "merged",
+          "created": "2026-12-24",
+          "closedAt": "2026-12-24",
+          "mergedAt": "2026-12-24T20:53:28Z",
+          "additions": 66,
+          "deletions": 60,
+          "mergedBy": "lqiu03"
+        },
+        {
+          "number": 4288,
+          "title": "fix(retention): delete future-dated traces and spans once they outlive the TTL",
+          "url": "https://github.com/traceroot-ai/traceroot/pull/4288",
+          "state": "merged",
+          "created": "2026-12-23",
+          "closedAt": "2026-12-25",
+          "mergedAt": "2026-12-25T20:34:34Z",
+          "additions": 51,
+          "deletions": 22,
+          "mergedBy": "lqiu03"
+        },
+        {
+          "number": 3689,
+          "title": "fix(clickhouse): split trace and span inserts that span too many months",
+          "url": "https://github.com/traceroot-ai/traceroot/pull/3689",
+          "state": "open",
+          "created": "2026-12-08",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 193,
+          "deletions": 60
         }
       ]
     },
@@ -2067,67 +2139,6 @@
           "closeReason": "declined",
           "closeEvidence": "closed by @spron-in",
           "closedBy": "spron-in"
-        }
-      ]
-    },
-    {
-      "full": "traceroot-ai/traceroot",
-      "owner": "traceroot-ai",
-      "name": "traceroot",
-      "slug": "traceroot-ai-traceroot",
-      "org": "traceroot-ai",
-      "stars": 1733,
-      "reach": "B",
-      "level": "L2",
-      "merged": 2,
-      "open": 2,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 4406,
-          "title": "fix(worker): find images in OpenTelemetry GenAI blob parts",
-          "url": "https://github.com/traceroot-ai/traceroot/pull/4406",
-          "state": "open",
-          "created": "2026-12-25",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 39,
-          "deletions": 7
-        },
-        {
-          "number": 4331,
-          "title": "fix(rest): match a renamed detector's earlier findings in the findings filter",
-          "url": "https://github.com/traceroot-ai/traceroot/pull/4331",
-          "state": "merged",
-          "created": "2026-12-24",
-          "closedAt": "2026-12-24",
-          "mergedAt": "2026-12-24T20:53:28Z",
-          "additions": 66,
-          "deletions": 60,
-          "mergedBy": "lqiu03"
-        },
-        {
-          "number": 4288,
-          "title": "fix(retention): delete future-dated traces and spans once they outlive the TTL",
-          "url": "https://github.com/traceroot-ai/traceroot/pull/4288",
-          "state": "merged",
-          "created": "2026-12-23",
-          "closedAt": "2026-12-25",
-          "mergedAt": "2026-12-25T20:34:34Z",
-          "additions": 51,
-          "deletions": 22,
-          "mergedBy": "lqiu03"
-        },
-        {
-          "number": 3689,
-          "title": "fix(clickhouse): split trace and span inserts that span too many months",
-          "url": "https://github.com/traceroot-ai/traceroot/pull/3689",
-          "state": "open",
-          "created": "2026-12-08",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 193,
-          "deletions": 60
         }
       ]
     },
@@ -2480,7 +2491,7 @@
       "name": "pixi",
       "slug": "prefix-dev-pixi",
       "org": "prefix-dev",
-      "stars": 8090,
+      "stars": 8091,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2708,7 +2719,7 @@
       "name": "pipecat",
       "slug": "pipecat-ai-pipecat",
       "org": "pipecat-ai",
-      "stars": 18179,
+      "stars": 18180,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3555,7 +3566,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19666,
+      "stars": 19669,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3755,7 +3766,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 30298,
+      "stars": 30324,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3922,7 +3933,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15373,
+      "stars": 15374,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4006,7 +4017,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19276,
+      "stars": 19275,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4191,7 +4202,7 @@
       "name": "pyannote-audio",
       "slug": "pyannote-pyannote-audio",
       "org": "pyannote",
-      "stars": 10935,
+      "stars": 10934,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4220,7 +4231,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 110456,
+      "stars": 110462,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4467,5 +4478,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-25T23:52:59.435Z"
+  "fetchedAt": "2026-12-26T01:57:37.398Z"
 }
