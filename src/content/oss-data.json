@@ -2507,7 +2507,7 @@
       "name": "pixi",
       "slug": "prefix-dev-pixi",
       "org": "prefix-dev",
-      "stars": 8091,
+      "stars": 8092,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -3121,7 +3121,7 @@
       "name": "flower",
       "slug": "flwrlabs-flower",
       "org": "flwrlabs",
-      "stars": 7256,
+      "stars": 7255,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3308,7 +3308,7 @@
       "name": "sktime",
       "slug": "sktime-sktime",
       "org": "sktime",
-      "stars": 10160,
+      "stars": 10161,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4520,5 +4520,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-26T17:47:05.339Z"
+  "fetchedAt": "2026-12-26T18:00:09.753Z"
 }
