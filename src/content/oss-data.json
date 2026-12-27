@@ -3,13 +3,13 @@
   "user": "Atishyy27",
   "definition": "A contribution is a merged pull request, a commit of mine that a maintainer carried through their own pull request, or a bug report of mine that was fixed upstream. Open pull requests are counted beside it, not inside it. Public repositories I do not own, counted from GitHub itself.",
   "totals": {
-    "contributions": 78,
-    "merged": 69,
+    "contributions": 79,
+    "merged": 70,
     "open": 84,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
-    "prs": 200,
+    "prs": 201,
     "orgs": 60,
     "orgsLanded": 34,
     "repos": 70,
@@ -167,6 +167,22 @@
       ]
     },
     {
+      "org": "kellyjonbrazil",
+      "slug": "kellyjonbrazil",
+      "avatar": "https://github.com/kellyjonbrazil.png",
+      "kind": "User",
+      "merged": 2,
+      "open": 0,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 1,
+      "contributions": 3,
+      "level": "L2",
+      "repos": [
+        "kellyjonbrazil/jc"
+      ]
+    },
+    {
       "org": "traceroot-ai",
       "slug": "traceroot-ai",
       "avatar": "https://github.com/traceroot-ai.png",
@@ -228,22 +244,6 @@
       "level": "L2",
       "repos": [
         "conda-forge/conda-smithy"
-      ]
-    },
-    {
-      "org": "kellyjonbrazil",
-      "slug": "kellyjonbrazil",
-      "avatar": "https://github.com/kellyjonbrazil.png",
-      "kind": "User",
-      "merged": 1,
-      "open": 0,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 1,
-      "contributions": 2,
-      "level": "L1",
-      "repos": [
-        "kellyjonbrazil/jc"
       ]
     },
     {
@@ -1620,7 +1620,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33631,
+      "stars": 33632,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -2225,6 +2225,45 @@
       ]
     },
     {
+      "full": "kellyjonbrazil/jc",
+      "owner": "kellyjonbrazil",
+      "name": "jc",
+      "slug": "kellyjonbrazil-jc",
+      "org": "kellyjonbrazil",
+      "stars": 8727,
+      "reach": "D",
+      "level": "L2",
+      "merged": 2,
+      "open": 0,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 1069,
+          "title": "hashsum: support openssl dgst and shasum --tag with SHA512/256",
+          "url": "https://github.com/kellyjonbrazil/jc/pull/1069",
+          "state": "merged",
+          "created": "2026-12-27",
+          "closedAt": "2026-12-27",
+          "mergedAt": "2026-12-27T22:00:26Z",
+          "additions": 33,
+          "deletions": 4,
+          "mergedBy": "kellyjonbrazil"
+        },
+        {
+          "number": 776,
+          "title": "Fix cksum/sum IndexError on stdin output without a filename",
+          "url": "https://github.com/kellyjonbrazil/jc/pull/776",
+          "state": "merged",
+          "created": "2026-09-24",
+          "closedAt": "2026-10-17",
+          "mergedAt": "2026-10-17T22:02:27Z",
+          "additions": 24,
+          "deletions": 5,
+          "mergedBy": "kellyjonbrazil"
+        }
+      ]
+    },
+    {
       "full": "ManiMatter/decluttarr",
       "owner": "ManiMatter",
       "name": "decluttarr",
@@ -2523,7 +2562,7 @@
       "name": "pixi",
       "slug": "prefix-dev-pixi",
       "org": "prefix-dev",
-      "stars": 8096,
+      "stars": 8095,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2751,7 +2790,7 @@
       "name": "pipecat",
       "slug": "pipecat-ai-pipecat",
       "org": "pipecat-ai",
-      "stars": 18223,
+      "stars": 18228,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2766,7 +2805,7 @@
           "created": "2026-12-24",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 114,
+          "additions": 133,
           "deletions": 3
         },
         {
@@ -2970,33 +3009,6 @@
       ]
     },
     {
-      "full": "kellyjonbrazil/jc",
-      "owner": "kellyjonbrazil",
-      "name": "jc",
-      "slug": "kellyjonbrazil-jc",
-      "org": "kellyjonbrazil",
-      "stars": 8727,
-      "reach": "D",
-      "level": "L1",
-      "merged": 1,
-      "open": 0,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 776,
-          "title": "Fix cksum/sum IndexError on stdin output without a filename",
-          "url": "https://github.com/kellyjonbrazil/jc/pull/776",
-          "state": "merged",
-          "created": "2026-09-24",
-          "closedAt": "2026-10-17",
-          "mergedAt": "2026-10-17T22:02:27Z",
-          "additions": 24,
-          "deletions": 5,
-          "mergedBy": "kellyjonbrazil"
-        }
-      ]
-    },
-    {
       "full": "open-telemetry/opentelemetry-collector-contrib",
       "owner": "open-telemetry",
       "name": "opentelemetry-collector-contrib",
@@ -3137,7 +3149,7 @@
       "name": "shap",
       "slug": "shap-shap",
       "org": "shap",
-      "stars": 25955,
+      "stars": 25956,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3625,7 +3637,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19831,
+      "stars": 19836,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3825,7 +3837,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 30616,
+      "stars": 30624,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3911,7 +3923,7 @@
       "name": "bowtie",
       "slug": "bowtie-json-schema-bowtie",
       "org": "bowtie-json-schema",
-      "stars": 100,
+      "stars": 101,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -4076,7 +4088,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19329,
+      "stars": 19330,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4131,7 +4143,7 @@
       "name": "lancedb",
       "slug": "lancedb-lancedb",
       "org": "lancedb",
-      "stars": 12156,
+      "stars": 12157,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4316,7 +4328,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 110577,
+      "stars": 110584,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4563,5 +4575,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-27T20:34:46.186Z"
+  "fetchedAt": "2026-12-27T22:38:46.259Z"
 }

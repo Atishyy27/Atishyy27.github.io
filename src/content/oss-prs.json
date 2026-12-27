@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-27T20:34:46.186Z",
+ "generated": "2026-12-27T22:38:46.259Z",
  "level_note": "per repo from merged counts and author association; kind from the PR title and labels unless set by hand",
  "prs": [
+  {
+   "repo": "kellyjonbrazil/jc",
+   "number": 1069,
+   "title": "hashsum: support openssl dgst and shasum --tag with SHA512/256",
+   "url": "https://github.com/kellyjonbrazil/jc/pull/1069",
+   "merged_at": "2026-12-27T22:00:26Z",
+   "size": 37,
+   "kind": "Fix",
+   "level": "L2",
+   "reach": "D"
+  },
   {
    "repo": "igrigorik/videospeed",
    "number": 1703,
@@ -296,7 +307,7 @@
    "merged_at": "2026-10-17T22:02:27Z",
    "size": 29,
    "kind": "Fix",
-   "level": "L1",
+   "level": "L2",
    "reach": "D"
   },
   {
