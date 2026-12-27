@@ -19,7 +19,7 @@
     "state_reason": null,
     "created_at": "2026-12-15T10:20:16Z",
     "closed_at": null,
-    "comments": 0
+    "comments": 1
   },
   {
     "title": "Popover preview links break for titles with a question mark",

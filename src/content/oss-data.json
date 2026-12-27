@@ -3,17 +3,17 @@
   "user": "Atishyy27",
   "definition": "A contribution is a merged pull request, a commit of mine that a maintainer carried through their own pull request, or a bug report of mine that was fixed upstream. Open pull requests are counted beside it, not inside it. Public repositories I do not own, counted from GitHub itself.",
   "totals": {
-    "contributions": 77,
-    "merged": 68,
-    "open": 85,
+    "contributions": 78,
+    "merged": 69,
+    "open": 84,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
     "prs": 200,
     "orgs": 60,
-    "orgsLanded": 33,
+    "orgsLanded": 34,
     "repos": 70,
-    "reposLanded": 35
+    "reposLanded": 36
   },
   "orgs": [
     {
@@ -487,6 +487,22 @@
       ]
     },
     {
+      "org": "igrigorik",
+      "slug": "igrigorik",
+      "avatar": "https://github.com/igrigorik.png",
+      "kind": "User",
+      "merged": 1,
+      "open": 0,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 1,
+      "level": "L1",
+      "repos": [
+        "igrigorik/videospeed"
+      ]
+    },
+    {
       "org": "lightningdevkit",
       "slug": "lightningdevkit",
       "avatar": "https://github.com/lightningdevkit.png",
@@ -727,22 +743,6 @@
       "level": "",
       "repos": [
         "hibiken/asynq"
-      ]
-    },
-    {
-      "org": "igrigorik",
-      "slug": "igrigorik",
-      "avatar": "https://github.com/igrigorik.png",
-      "kind": "User",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 0,
-      "level": "",
-      "repos": [
-        "igrigorik/videospeed"
       ]
     },
     {
@@ -1620,7 +1620,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33624,
+      "stars": 33627,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1760,7 +1760,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12706,
+      "stars": 12709,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2269,7 +2269,7 @@
       "name": "opa",
       "slug": "open-policy-agent-opa",
       "org": "open-policy-agent",
-      "stars": 12645,
+      "stars": 12650,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2308,7 +2308,7 @@
       "name": "website",
       "slug": "kubernetes-website",
       "org": "kubernetes",
-      "stars": 5465,
+      "stars": 5466,
       "reach": "B",
       "level": "L3",
       "merged": 1,
@@ -2463,7 +2463,7 @@
       "name": "demoparser",
       "slug": "laihoe-demoparser",
       "org": "LaihoE",
-      "stars": 758,
+      "stars": 759,
       "reach": "D",
       "level": "L1",
       "merged": 1,
@@ -2592,7 +2592,7 @@
       "name": "cilium",
       "slug": "cilium-cilium",
       "org": "cilium",
-      "stars": 26069,
+      "stars": 26072,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2647,7 +2647,7 @@
       "name": "hickory-dns",
       "slug": "hickory-dns-hickory-dns",
       "org": "hickory-dns",
-      "stars": 5547,
+      "stars": 5548,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2751,7 +2751,7 @@
       "name": "pipecat",
       "slug": "pipecat-ai-pipecat",
       "org": "pipecat-ai",
-      "stars": 18213,
+      "stars": 18217,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2840,7 +2840,7 @@
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23728,
+      "stars": 23731,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2867,7 +2867,7 @@
       "name": "open_spiel",
       "slug": "google-deepmind-open-spiel",
       "org": "google-deepmind",
-      "stars": 5688,
+      "stars": 5689,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2939,6 +2939,33 @@
           "additions": 41,
           "deletions": 2,
           "mergedBy": "pfi79"
+        }
+      ]
+    },
+    {
+      "full": "igrigorik/videospeed",
+      "owner": "igrigorik",
+      "name": "videospeed",
+      "slug": "igrigorik-videospeed",
+      "org": "igrigorik",
+      "stars": 4510,
+      "reach": "D",
+      "level": "L1",
+      "merged": 1,
+      "open": 0,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 1703,
+          "title": "fix: run shortcuts while a slider has focus",
+          "url": "https://github.com/igrigorik/videospeed/pull/1703",
+          "state": "merged",
+          "created": "2026-12-27",
+          "closedAt": "2026-12-27",
+          "mergedAt": "2026-12-27T11:26:17Z",
+          "additions": 25,
+          "deletions": 2,
+          "mergedBy": "igrigorik"
         }
       ]
     },
@@ -3110,7 +3137,7 @@
       "name": "shap",
       "slug": "shap-shap",
       "org": "shap",
-      "stars": 25951,
+      "stars": 25953,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3324,7 +3351,7 @@
       "name": "sktime",
       "slug": "sktime-sktime",
       "org": "sktime",
-      "stars": 10165,
+      "stars": 10166,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3598,7 +3625,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19806,
+      "stars": 19819,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3798,7 +3825,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 30576,
+      "stars": 30594,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3965,7 +3992,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15388,
+      "stars": 15392,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4049,7 +4076,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19311,
+      "stars": 19319,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4099,38 +4126,12 @@
       ]
     },
     {
-      "full": "igrigorik/videospeed",
-      "owner": "igrigorik",
-      "name": "videospeed",
-      "slug": "igrigorik-videospeed",
-      "org": "igrigorik",
-      "stars": 4510,
-      "reach": "D",
-      "level": "",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 1703,
-          "title": "fix: run shortcuts while a slider has focus",
-          "url": "https://github.com/igrigorik/videospeed/pull/1703",
-          "state": "open",
-          "created": "2026-12-27",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 25,
-          "deletions": 2
-        }
-      ]
-    },
-    {
       "full": "lancedb/lancedb",
       "owner": "lancedb",
       "name": "lancedb",
       "slug": "lancedb-lancedb",
       "org": "lancedb",
-      "stars": 12154,
+      "stars": 12155,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4286,7 +4287,7 @@
       "name": "pyannote-audio",
       "slug": "pyannote-pyannote-audio",
       "org": "pyannote",
-      "stars": 10937,
+      "stars": 10938,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4315,7 +4316,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 110536,
+      "stars": 110550,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4393,7 +4394,7 @@
       "name": "Chainvoice",
       "slug": "stabilitynexus-chainvoice",
       "org": "StabilityNexus",
-      "stars": 15,
+      "stars": 14,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -4562,5 +4563,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-27T09:57:47.413Z"
+  "fetchedAt": "2026-12-27T14:52:49.520Z"
 }

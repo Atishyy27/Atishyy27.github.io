@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-27T09:57:47.413Z",
+ "generated": "2026-12-27T14:52:49.520Z",
  "level_note": "per repo from merged counts and author association; kind from the PR title and labels unless set by hand",
  "prs": [
+  {
+   "repo": "igrigorik/videospeed",
+   "number": 1703,
+   "title": "fix: run shortcuts while a slider has focus",
+   "url": "https://github.com/igrigorik/videospeed/pull/1703",
+   "merged_at": "2026-12-27T11:26:17Z",
+   "size": 27,
+   "kind": "Fix",
+   "level": "L1",
+   "reach": "D"
+  },
   {
    "repo": "traceroot-ai/traceroot",
    "number": 4288,
