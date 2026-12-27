@@ -21,7 +21,7 @@ export const dynamic = "force-static";
 // invisible to search engines.
 // /work is a static redirect stub kept so old links and the old sitemap entry
 // still land somewhere. A redirect has no business being indexed.
-export const SITEMAP_EXCLUDE = ["/admin/", "/work/", "/log/", "/archive/", "/journal/"];
+export const SITEMAP_EXCLUDE = ["/admin/", "/work/", "/log/", "/archive/", "/journal/", "/goodbye/leetcode-analytics/"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
