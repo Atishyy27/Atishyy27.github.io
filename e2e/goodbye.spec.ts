@@ -7,9 +7,11 @@ const URL_ = "/goodbye/leetcode-analytics/?v=2.1.0";
 test("one tap sends the reason and the version, then offers the issue form", async ({ page }) => {
   // PostHog drops automated browsers, so this one says it is an ordinary one.
   await page.addInitScript(() => {
-    Object.defineProperty(navigator, "webdriver", { get: () => false });
     const ua = navigator.userAgent.replace("Headless", "");
-    Object.defineProperty(navigator, "userAgent", { get: () => ua });
+    const say = (k: string, v: unknown) => Object.defineProperty(Navigator.prototype, k, { configurable: true, get: () => v });
+    say("webdriver", false);
+    say("userAgent", ua);
+    say("userAgentData", undefined);
   });
   await mockNetwork(page);
   const sent: string[] = [];
@@ -17,7 +19,10 @@ test("one tap sends the reason and the version, then offers the issue form", asy
     if (!r.url().includes("posthog.com")) return;
     const b = r.postDataBuffer();
     if (!b) return;
-    try { sent.push(gunzipSync(b).toString()); } catch { sent.push(b.toString()); }
+    const text = b.toString();
+    if (b[0] === 0x1f && b[1] === 0x8b) sent.push(gunzipSync(b).toString());
+    else if (text.startsWith("data=")) sent.push(Buffer.from(decodeURIComponent(text.slice(5)), "base64").toString());
+    else sent.push(text);
   });
   await page.goto(URL_);
   await page.getByRole("button", { name: "The ratings looked wrong" }).click();

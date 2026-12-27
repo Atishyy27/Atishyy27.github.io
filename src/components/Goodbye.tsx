@@ -22,7 +22,7 @@ export default function Goodbye({ slug, issues }: { slug: string; issues: string
 
   if (picked) {
     return (
-      <div ref={thanks} tabIndex={-1} role="status" className="mt-8 min-h-[17rem] outline-none">
+      <div ref={thanks} tabIndex={-1} role="status" className="mt-8 min-h-[19rem] outline-none">
         <p className="text-lg">Thanks. That tells me what to fix.</p>
         {picked.ask ? (
           <a
@@ -30,7 +30,7 @@ export default function Goodbye({ slug, issues }: { slug: string; issues: string
             data-track={`goodbye:issue:${picked.id}`}
             className="mt-2 inline-flex min-h-11 items-center text-base text-[var(--accent)]"
           >
-            <span className="link">{picked.ask} on GitHub</span>
+            <span className="underline underline-offset-4">{picked.ask} on GitHub</span>
           </a>
         ) : null}
       </div>
@@ -38,7 +38,7 @@ export default function Goodbye({ slug, issues }: { slug: string; issues: string
   }
 
   return (
-    <div className="mt-8 min-h-[17rem]">
+    <div className="mt-8 min-h-[19rem]">
       <h2 id="why" className="text-lg text-[var(--fg-muted)]">
         What went wrong? One tap is enough.
       </h2>

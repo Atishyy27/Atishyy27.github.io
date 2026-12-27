@@ -30,7 +30,7 @@ export default function Page() {
       />
       <p className="mt-10 text-base">
         Removed it by mistake?{" "}
-        <a href={listing.href} data-track="goodbye:add-back" className="link text-[var(--accent)]">
+        <a href={listing.href} data-track="goodbye:add-back" className="text-[var(--accent)] underline underline-offset-4">
           Add it back
         </a>
       </p>
