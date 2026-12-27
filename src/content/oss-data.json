@@ -2631,7 +2631,7 @@
       "name": "hickory-dns",
       "slug": "hickory-dns-hickory-dns",
       "org": "hickory-dns",
-      "stars": 5546,
+      "stars": 5547,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -3438,7 +3438,7 @@
       "name": "rattler",
       "slug": "conda-rattler",
       "org": "conda",
-      "stars": 484,
+      "stars": 486,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -3582,7 +3582,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19775,
+      "stars": 19781,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4273,7 +4273,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 110517,
+      "stars": 110518,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4520,5 +4520,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-27T01:03:22.394Z"
+  "fetchedAt": "2026-12-27T01:23:24.842Z"
 }
