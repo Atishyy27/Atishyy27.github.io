@@ -5,14 +5,14 @@
   "totals": {
     "contributions": 77,
     "merged": 68,
-    "open": 84,
+    "open": 85,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
-    "prs": 199,
-    "orgs": 59,
+    "prs": 200,
+    "orgs": 60,
     "orgsLanded": 33,
-    "repos": 69,
+    "repos": 70,
     "reposLanded": 35
   },
   "orgs": [
@@ -727,6 +727,22 @@
       "level": "",
       "repos": [
         "hibiken/asynq"
+      ]
+    },
+    {
+      "org": "igrigorik",
+      "slug": "igrigorik",
+      "avatar": "https://github.com/igrigorik.png",
+      "kind": "User",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 0,
+      "level": "",
+      "repos": [
+        "igrigorik/videospeed"
       ]
     },
     {
@@ -1604,7 +1620,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33623,
+      "stars": 33624,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1744,7 +1760,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12705,
+      "stars": 12706,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -1841,7 +1857,7 @@
       "name": "traceroot",
       "slug": "traceroot-ai-traceroot",
       "org": "traceroot-ai",
-      "stars": 1737,
+      "stars": 1738,
       "reach": "B",
       "level": "L2",
       "merged": 2,
@@ -2824,7 +2840,7 @@
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23726,
+      "stars": 23727,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3582,7 +3598,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19804,
+      "stars": 19805,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3782,7 +3798,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 30562,
+      "stars": 30569,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3949,7 +3965,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15386,
+      "stars": 15387,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4033,7 +4049,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19310,
+      "stars": 19311,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4079,6 +4095,32 @@
           "mergedAt": null,
           "additions": 410,
           "deletions": 0
+        }
+      ]
+    },
+    {
+      "full": "igrigorik/videospeed",
+      "owner": "igrigorik",
+      "name": "videospeed",
+      "slug": "igrigorik-videospeed",
+      "org": "igrigorik",
+      "stars": 4510,
+      "reach": "D",
+      "level": "",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 1703,
+          "title": "fix: run shortcuts while a slider has focus",
+          "url": "https://github.com/igrigorik/videospeed/pull/1703",
+          "state": "open",
+          "created": "2026-12-27",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 25,
+          "deletions": 2
         }
       ]
     },
@@ -4244,7 +4286,7 @@
       "name": "pyannote-audio",
       "slug": "pyannote-pyannote-audio",
       "org": "pyannote",
-      "stars": 10936,
+      "stars": 10937,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4273,7 +4315,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 110529,
+      "stars": 110535,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4325,7 +4367,7 @@
       "name": "skpro",
       "slug": "sktime-skpro",
       "org": "sktime",
-      "stars": 348,
+      "stars": 349,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -4520,5 +4562,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-27T07:11:55.625Z"
+  "fetchedAt": "2026-12-27T08:41:09.561Z"
 }
