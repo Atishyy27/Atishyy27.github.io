@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-28T17:43:59.609Z",
+ "generated": "2026-12-28T18:54:52.767Z",
  "level_note": "per repo from merged counts and author association; kind from the PR title and labels unless set by hand",
  "prs": [
+  {
+   "repo": "kellyjonbrazil/jc",
+   "number": 1087,
+   "title": "time: support the output of the Bash, Ksh and Zsh builtins",
+   "url": "https://github.com/kellyjonbrazil/jc/pull/1087",
+   "merged_at": "2026-12-28T18:48:03Z",
+   "size": 93,
+   "kind": "Fix",
+   "level": "L2",
+   "reach": "D"
+  },
   {
    "repo": "dbcli/mycli",
    "number": 2672,
