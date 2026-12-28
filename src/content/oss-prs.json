@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-28T16:01:02.000Z",
+ "generated": "2026-12-28T17:43:59.609Z",
  "level_note": "per repo from merged counts and author association; kind from the PR title and labels unless set by hand",
  "prs": [
+  {
+   "repo": "dbcli/mycli",
+   "number": 2672,
+   "title": "Name the bad line when a config file has several",
+   "url": "https://github.com/dbcli/mycli/pull/2672",
+   "merged_at": "2026-12-28T17:17:55Z",
+   "size": 22,
+   "kind": "Fix",
+   "level": "L1",
+   "reach": "A"
+  },
   {
    "repo": "nasa-gcn/gcn.nasa.gov",
    "number": 3934,

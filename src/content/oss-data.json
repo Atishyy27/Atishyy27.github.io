@@ -3,17 +3,17 @@
   "user": "Atishyy27",
   "definition": "A contribution is a merged pull request, a commit of mine that a maintainer carried through their own pull request, or a bug report of mine that was fixed upstream. Open pull requests are counted beside it, not inside it. Public repositories I do not own, counted from GitHub itself.",
   "totals": {
-    "contributions": 83,
-    "merged": 74,
-    "open": 85,
+    "contributions": 84,
+    "merged": 75,
+    "open": 84,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
     "prs": 206,
     "orgs": 62,
-    "orgsLanded": 36,
+    "orgsLanded": 37,
     "repos": 72,
-    "reposLanded": 38
+    "reposLanded": 39
   },
   "orgs": [
     {
@@ -440,6 +440,22 @@
       ]
     },
     {
+      "org": "dbcli",
+      "slug": "dbcli",
+      "avatar": "https://github.com/dbcli.png",
+      "kind": "Organization",
+      "merged": 1,
+      "open": 0,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 1,
+      "level": "L1",
+      "repos": [
+        "dbcli/mycli"
+      ]
+    },
+    {
       "org": "google-deepmind",
       "slug": "google-deepmind",
       "avatar": "https://github.com/google-deepmind.png",
@@ -711,22 +727,6 @@
       "level": "",
       "repos": [
         "ClickHouse/ClickStack"
-      ]
-    },
-    {
-      "org": "dbcli",
-      "slug": "dbcli",
-      "avatar": "https://github.com/dbcli.png",
-      "kind": "Organization",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 0,
-      "level": "",
-      "repos": [
-        "dbcli/mycli"
       ]
     },
     {
@@ -1664,7 +1664,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33640,
+      "stars": 33641,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1804,7 +1804,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12724,
+      "stars": 12734,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2239,7 +2239,7 @@
           "created": "2026-12-28",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 916,
+          "additions": 941,
           "deletions": 7
         },
         {
@@ -2413,7 +2413,7 @@
       "name": "opa",
       "slug": "open-policy-agent-opa",
       "org": "open-policy-agent",
-      "stars": 12655,
+      "stars": 12656,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2667,7 +2667,7 @@
       "name": "pixi",
       "slug": "prefix-dev-pixi",
       "org": "prefix-dev",
-      "stars": 8096,
+      "stars": 8097,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2736,7 +2736,7 @@
       "name": "cilium",
       "slug": "cilium-cilium",
       "org": "cilium",
-      "stars": 26078,
+      "stars": 26079,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2895,7 +2895,7 @@
       "name": "pipecat",
       "slug": "pipecat-ai-pipecat",
       "org": "pipecat-ai",
-      "stars": 18245,
+      "stars": 18247,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2984,7 +2984,7 @@
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23738,
+      "stars": 23737,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3002,6 +3002,33 @@
           "additions": 31,
           "deletions": 0,
           "mergedBy": "aadereiko"
+        }
+      ]
+    },
+    {
+      "full": "dbcli/mycli",
+      "owner": "dbcli",
+      "name": "mycli",
+      "slug": "dbcli-mycli",
+      "org": "dbcli",
+      "stars": 12012,
+      "reach": "A",
+      "level": "L1",
+      "merged": 1,
+      "open": 0,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 2672,
+          "title": "Name the bad line when a config file has several",
+          "url": "https://github.com/dbcli/mycli/pull/2672",
+          "state": "merged",
+          "created": "2026-12-28",
+          "closedAt": "2026-12-28",
+          "mergedAt": "2026-12-28T17:17:55Z",
+          "additions": 21,
+          "deletions": 1,
+          "mergedBy": "rolandwalker"
         }
       ]
     },
@@ -3092,7 +3119,7 @@
       "name": "videospeed",
       "slug": "igrigorik-videospeed",
       "org": "igrigorik",
-      "stars": 4511,
+      "stars": 4512,
       "reach": "D",
       "level": "L1",
       "merged": 1,
@@ -3769,7 +3796,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19871,
+      "stars": 19877,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3932,7 +3959,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 30723,
+      "stars": 30731,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4094,38 +4121,12 @@
       ]
     },
     {
-      "full": "dbcli/mycli",
-      "owner": "dbcli",
-      "name": "mycli",
-      "slug": "dbcli-mycli",
-      "org": "dbcli",
-      "stars": 12012,
-      "reach": "A",
-      "level": "",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 2672,
-          "title": "Name the bad line when a config file has several",
-          "url": "https://github.com/dbcli/mycli/pull/2672",
-          "state": "open",
-          "created": "2026-12-28",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 14,
-          "deletions": 1
-        }
-      ]
-    },
-    {
       "full": "e2b-dev/E2B",
       "owner": "e2b-dev",
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15405,
+      "stars": 15406,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4209,7 +4210,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19358,
+      "stars": 19359,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4238,7 +4239,7 @@
       "name": "asynq",
       "slug": "hibiken-asynq",
       "org": "hibiken",
-      "stars": 13911,
+      "stars": 13912,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4423,7 +4424,7 @@
       "name": "reflex",
       "slug": "reflex-dev-reflex",
       "org": "reflex-dev",
-      "stars": 29133,
+      "stars": 29132,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4438,7 +4439,7 @@
           "created": "2026-12-28",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 83,
+          "additions": 98,
           "deletions": 1
         }
       ]
@@ -4449,7 +4450,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 110690,
+      "stars": 110689,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4696,5 +4697,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-28T16:01:02.000Z"
+  "fetchedAt": "2026-12-28T17:43:59.609Z"
 }
