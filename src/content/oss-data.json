@@ -3,17 +3,17 @@
   "user": "Atishyy27",
   "definition": "A contribution is a merged pull request, a commit of mine that a maintainer carried through their own pull request, or a bug report of mine that was fixed upstream. Open pull requests are counted beside it, not inside it. Public repositories I do not own, counted from GitHub itself.",
   "totals": {
-    "contributions": 80,
-    "merged": 71,
+    "contributions": 83,
+    "merged": 74,
     "open": 85,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
-    "prs": 203,
-    "orgs": 61,
-    "orgsLanded": 35,
-    "repos": 71,
-    "reposLanded": 37
+    "prs": 206,
+    "orgs": 62,
+    "orgsLanded": 36,
+    "repos": 72,
+    "reposLanded": 38
   },
   "orgs": [
     {
@@ -22,7 +22,7 @@
       "avatar": "https://github.com/fedimint.png",
       "kind": "Organization",
       "merged": 8,
-      "open": 2,
+      "open": 3,
       "closed": 4,
       "carried": 1,
       "reportsFixed": 0,
@@ -64,6 +64,22 @@
       "repos": [
         "open-telemetry/opentelemetry-python-contrib",
         "open-telemetry/opentelemetry-collector-contrib"
+      ]
+    },
+    {
+      "org": "citadel-foss",
+      "slug": "citadel-foss",
+      "avatar": "https://github.com/citadel-foss.png",
+      "kind": "Organization",
+      "merged": 5,
+      "open": 3,
+      "closed": 4,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 5,
+      "level": "L3",
+      "repos": [
+        "citadel-foss/openswap"
       ]
     },
     {
@@ -118,22 +134,6 @@
       ]
     },
     {
-      "org": "citadel-foss",
-      "slug": "citadel-foss",
-      "avatar": "https://github.com/citadel-foss.png",
-      "kind": "Organization",
-      "merged": 4,
-      "open": 4,
-      "closed": 4,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 4,
-      "level": "L2",
-      "repos": [
-        "citadel-foss/openswap"
-      ]
-    },
-    {
       "org": "michaeldcanady",
       "slug": "michaeldcanady",
       "avatar": "https://github.com/michaeldcanady.png",
@@ -150,6 +150,23 @@
       ]
     },
     {
+      "org": "openMF",
+      "slug": "openmf",
+      "avatar": "https://github.com/openMF.png",
+      "kind": "Organization",
+      "merged": 3,
+      "open": 2,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 3,
+      "level": "L4",
+      "repos": [
+        "openMF/mifos-x-web-app-react",
+        "openMF/mifosx-platform"
+      ]
+    },
+    {
       "org": "kellyjonbrazil",
       "slug": "kellyjonbrazil",
       "avatar": "https://github.com/kellyjonbrazil.png",
@@ -163,23 +180,6 @@
       "level": "L2",
       "repos": [
         "kellyjonbrazil/jc"
-      ]
-    },
-    {
-      "org": "openMF",
-      "slug": "openmf",
-      "avatar": "https://github.com/openMF.png",
-      "kind": "Organization",
-      "merged": 3,
-      "open": 1,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 3,
-      "level": "L4",
-      "repos": [
-        "openMF/mifos-x-web-app-react",
-        "openMF/mifosx-platform"
       ]
     },
     {
@@ -244,6 +244,22 @@
       "level": "L2",
       "repos": [
         "conda-forge/conda-smithy"
+      ]
+    },
+    {
+      "org": "kiwix",
+      "slug": "kiwix",
+      "avatar": "https://github.com/kiwix.png",
+      "kind": "Organization",
+      "merged": 2,
+      "open": 0,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 2,
+      "level": "L2",
+      "repos": [
+        "kiwix/kiwix-js"
       ]
     },
     {
@@ -373,22 +389,6 @@
       "level": "L1",
       "repos": [
         "pipecat-ai/pipecat"
-      ]
-    },
-    {
-      "org": "kiwix",
-      "slug": "kiwix",
-      "avatar": "https://github.com/kiwix.png",
-      "kind": "Organization",
-      "merged": 1,
-      "open": 1,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 1,
-      "level": "L1",
-      "repos": [
-        "kiwix/kiwix-js"
       ]
     },
     {
@@ -532,6 +532,22 @@
       "level": "L1",
       "repos": [
         "lightningdevkit/rust-lightning"
+      ]
+    },
+    {
+      "org": "nasa-gcn",
+      "slug": "nasa-gcn",
+      "avatar": "https://github.com/nasa-gcn.png",
+      "kind": "Organization",
+      "merged": 1,
+      "open": 0,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 1,
+      "level": "L1",
+      "repos": [
+        "nasa-gcn/gcn.nasa.gov"
       ]
     },
     {
@@ -698,6 +714,22 @@
       ]
     },
     {
+      "org": "dbcli",
+      "slug": "dbcli",
+      "avatar": "https://github.com/dbcli.png",
+      "kind": "Organization",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 0,
+      "level": "",
+      "repos": [
+        "dbcli/mycli"
+      ]
+    },
+    {
       "org": "getsentry",
       "slug": "getsentry",
       "avatar": "https://github.com/getsentry.png",
@@ -775,22 +807,6 @@
       "level": "",
       "repos": [
         "langfuse/langfuse-python"
-      ]
-    },
-    {
-      "org": "nasa-gcn",
-      "slug": "nasa-gcn",
-      "avatar": "https://github.com/nasa-gcn.png",
-      "kind": "Organization",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 0,
-      "level": "",
-      "repos": [
-        "nasa-gcn/gcn.nasa.gov"
       ]
     },
     {
@@ -1013,9 +1029,20 @@
       "reach": "C",
       "level": "L3",
       "merged": 8,
-      "open": 2,
+      "open": 3,
       "closed": 3,
       "prs": [
+        {
+          "number": 9766,
+          "title": "fix(client): let a failed module recovery be retried without reopening",
+          "url": "https://github.com/fedimint/fedimint/pull/9766",
+          "state": "open",
+          "created": "2026-12-28",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 757,
+          "deletions": 137
+        },
         {
           "number": 9503,
           "title": "ci: measure the release closure size and fail when it cannot be read",
@@ -1388,23 +1415,24 @@
       "name": "openswap",
       "slug": "citadel-foss-openswap",
       "org": "citadel-foss",
-      "stars": 175,
+      "stars": 176,
       "reach": "C",
-      "level": "L2",
-      "merged": 4,
-      "open": 4,
+      "level": "L3",
+      "merged": 5,
+      "open": 3,
       "closed": 4,
       "prs": [
         {
           "number": 1306,
           "title": "fix(wallet): refuse an overflowing output sum in a multi-output spend",
           "url": "https://github.com/citadel-foss/openswap/pull/1306",
-          "state": "open",
+          "state": "merged",
           "created": "2026-12-23",
-          "closedAt": null,
-          "mergedAt": null,
+          "closedAt": "2026-12-28",
+          "mergedAt": "2026-12-28T14:18:47Z",
           "additions": 115,
-          "deletions": 9
+          "deletions": 9,
+          "mergedBy": "mojoX911"
         },
         {
           "number": 1307,
@@ -1636,7 +1664,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33637,
+      "stars": 33640,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1776,7 +1804,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12723,
+      "stars": 12724,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2191,6 +2219,67 @@
       ]
     },
     {
+      "full": "openMF/mifos-x-web-app-react",
+      "owner": "openMF",
+      "name": "mifos-x-web-app-react",
+      "slug": "openmf-mifos-x-web-app-react",
+      "org": "openMF",
+      "stars": 25,
+      "reach": "C",
+      "level": "L4",
+      "merged": 2,
+      "open": 2,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 449,
+          "title": "MXWAR-477: Add the Charges and Preview steps to Create Share Account",
+          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/449",
+          "state": "open",
+          "created": "2026-12-28",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 916,
+          "deletions": 7
+        },
+        {
+          "number": 358,
+          "title": "MXWAR-377: Open the page the user asked for after sign-in",
+          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/358",
+          "state": "merged",
+          "created": "2026-12-08",
+          "closedAt": "2026-12-25",
+          "mergedAt": "2026-12-25T13:15:36Z",
+          "additions": 804,
+          "deletions": 25,
+          "mergedBy": "devvaansh"
+        },
+        {
+          "number": 360,
+          "title": "MXWAR-379: Sign out the other open tabs when the user signs out",
+          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/360",
+          "state": "open",
+          "created": "2026-12-08",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 567,
+          "deletions": 9
+        },
+        {
+          "number": 345,
+          "title": "MXWAR-313: Show every Search Activity match and add the missing activities",
+          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/345",
+          "state": "merged",
+          "created": "2026-12-06",
+          "closedAt": "2026-12-25",
+          "mergedAt": "2026-12-25T13:05:18Z",
+          "additions": 178,
+          "deletions": 8,
+          "mergedBy": "devvaansh"
+        }
+      ]
+    },
+    {
       "full": "kellyjonbrazil/jc",
       "owner": "kellyjonbrazil",
       "name": "jc",
@@ -2241,52 +2330,41 @@
       ]
     },
     {
-      "full": "openMF/mifos-x-web-app-react",
-      "owner": "openMF",
-      "name": "mifos-x-web-app-react",
-      "slug": "openmf-mifos-x-web-app-react",
-      "org": "openMF",
-      "stars": 25,
+      "full": "kiwix/kiwix-js",
+      "owner": "kiwix",
+      "name": "kiwix-js",
+      "slug": "kiwix-kiwix-js",
+      "org": "kiwix",
+      "stars": 518,
       "reach": "C",
-      "level": "L4",
+      "level": "L2",
       "merged": 2,
-      "open": 1,
+      "open": 0,
       "closed": 0,
       "prs": [
         {
-          "number": 358,
-          "title": "MXWAR-377: Open the page the user asked for after sign-in",
-          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/358",
+          "number": 1602,
+          "title": "Encode ? and # in the ZIM paths of popover links and images #1595",
+          "url": "https://github.com/kiwix/kiwix-js/pull/1602",
           "state": "merged",
-          "created": "2026-12-08",
-          "closedAt": "2026-12-25",
-          "mergedAt": "2026-12-25T13:15:36Z",
-          "additions": 804,
-          "deletions": 25,
-          "mergedBy": "devvaansh"
+          "created": "2026-12-15",
+          "closedAt": "2026-12-28",
+          "mergedAt": "2026-12-28T07:12:29Z",
+          "additions": 105,
+          "deletions": 3,
+          "mergedBy": "Jaifroid"
         },
         {
-          "number": 360,
-          "title": "MXWAR-379: Sign out the other open tabs when the user signs out",
-          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/360",
-          "state": "open",
-          "created": "2026-12-08",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 567,
-          "deletions": 9
-        },
-        {
-          "number": 345,
-          "title": "MXWAR-313: Show every Search Activity match and add the missing activities",
-          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/345",
+          "number": 1604,
+          "title": "Return the File when a single archive is dropped via webkitGetAsEntry #1603",
+          "url": "https://github.com/kiwix/kiwix-js/pull/1604",
           "state": "merged",
-          "created": "2026-12-06",
-          "closedAt": "2026-12-25",
-          "mergedAt": "2026-12-25T13:05:18Z",
-          "additions": 178,
-          "deletions": 8,
-          "mergedBy": "devvaansh"
+          "created": "2026-12-15",
+          "closedAt": "2026-12-28",
+          "mergedAt": "2026-12-28T15:19:33Z",
+          "additions": 54,
+          "deletions": 2,
+          "mergedBy": "Jaifroid"
         }
       ]
     },
@@ -2817,7 +2895,7 @@
       "name": "pipecat",
       "slug": "pipecat-ai-pipecat",
       "org": "pipecat-ai",
-      "stars": 18244,
+      "stars": 18245,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2901,50 +2979,12 @@
       ]
     },
     {
-      "full": "kiwix/kiwix-js",
-      "owner": "kiwix",
-      "name": "kiwix-js",
-      "slug": "kiwix-kiwix-js",
-      "org": "kiwix",
-      "stars": 518,
-      "reach": "C",
-      "level": "L1",
-      "merged": 1,
-      "open": 1,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 1602,
-          "title": "Encode ? and # in the ZIM paths of popover links and images #1595",
-          "url": "https://github.com/kiwix/kiwix-js/pull/1602",
-          "state": "merged",
-          "created": "2026-12-15",
-          "closedAt": "2026-12-28",
-          "mergedAt": "2026-12-28T07:12:29Z",
-          "additions": 105,
-          "deletions": 3,
-          "mergedBy": "Jaifroid"
-        },
-        {
-          "number": 1604,
-          "title": "Return the File when a single archive is dropped via webkitGetAsEntry #1603",
-          "url": "https://github.com/kiwix/kiwix-js/pull/1604",
-          "state": "open",
-          "created": "2026-12-15",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 54,
-          "deletions": 2
-        }
-      ]
-    },
-    {
       "full": "comet-ml/opik",
       "owner": "comet-ml",
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23739,
+      "stars": 23738,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3025,7 +3065,7 @@
       "name": "fabric",
       "slug": "hyperledger-fabric",
       "org": "hyperledger",
-      "stars": 16798,
+      "stars": 16799,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3074,6 +3114,33 @@
       ]
     },
     {
+      "full": "nasa-gcn/gcn.nasa.gov",
+      "owner": "nasa-gcn",
+      "name": "gcn.nasa.gov",
+      "slug": "nasa-gcn-gcn-nasa-gov",
+      "org": "nasa-gcn",
+      "stars": 227,
+      "reach": "C",
+      "level": "L1",
+      "merged": 1,
+      "open": 0,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 3934,
+          "title": "circulars: bound subject length before event matching",
+          "url": "https://github.com/nasa-gcn/gcn.nasa.gov/pull/3934",
+          "state": "merged",
+          "created": "2026-12-26",
+          "closedAt": "2026-12-28",
+          "mergedAt": "2026-12-28T15:56:00Z",
+          "additions": 16,
+          "deletions": 0,
+          "mergedBy": "lpsinger"
+        }
+      ]
+    },
+    {
       "full": "open-telemetry/opentelemetry-collector-contrib",
       "owner": "open-telemetry",
       "name": "opentelemetry-collector-contrib",
@@ -3106,7 +3173,7 @@
       "name": "uiautomator2",
       "slug": "openatx-uiautomator2",
       "org": "openatx",
-      "stars": 8618,
+      "stars": 8620,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -3187,7 +3254,7 @@
       "name": "pypdf",
       "slug": "py-pdf-pypdf",
       "org": "py-pdf",
-      "stars": 10352,
+      "stars": 10351,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3214,7 +3281,7 @@
       "name": "shap",
       "slug": "shap-shap",
       "org": "shap",
-      "stars": 25957,
+      "stars": 25958,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3373,8 +3440,8 @@
           "created": "2026-08-15",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 51,
-          "deletions": 0
+          "additions": 48,
+          "deletions": 18
         },
         {
           "number": 1094,
@@ -3702,7 +3769,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19864,
+      "stars": 19871,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3865,7 +3932,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 30708,
+      "stars": 30723,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3977,7 +4044,7 @@
       "name": "sonar-cryptography",
       "slug": "cbomkit-sonar-cryptography",
       "org": "cbomkit",
-      "stars": 114,
+      "stars": 115,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -4023,6 +4090,32 @@
           "mergedAt": null,
           "additions": 63,
           "deletions": 31
+        }
+      ]
+    },
+    {
+      "full": "dbcli/mycli",
+      "owner": "dbcli",
+      "name": "mycli",
+      "slug": "dbcli-mycli",
+      "org": "dbcli",
+      "stars": 12012,
+      "reach": "A",
+      "level": "",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 2672,
+          "title": "Name the bad line when a config file has several",
+          "url": "https://github.com/dbcli/mycli/pull/2672",
+          "state": "open",
+          "created": "2026-12-28",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 14,
+          "deletions": 1
         }
       ]
     },
@@ -4116,7 +4209,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19353,
+      "stars": 19358,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4171,7 +4264,7 @@
       "name": "lancedb",
       "slug": "lancedb-lancedb",
       "org": "lancedb",
-      "stars": 12163,
+      "stars": 12164,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4244,32 +4337,6 @@
       ]
     },
     {
-      "full": "nasa-gcn/gcn.nasa.gov",
-      "owner": "nasa-gcn",
-      "name": "gcn.nasa.gov",
-      "slug": "nasa-gcn-gcn-nasa-gov",
-      "org": "nasa-gcn",
-      "stars": 227,
-      "reach": "C",
-      "level": "",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 3934,
-          "title": "circulars: bound subject length before event matching",
-          "url": "https://github.com/nasa-gcn/gcn.nasa.gov/pull/3934",
-          "state": "open",
-          "created": "2026-12-26",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 16,
-          "deletions": 0
-        }
-      ]
-    },
-    {
       "full": "patternfly/react-log-viewer",
       "owner": "patternfly",
       "name": "react-log-viewer",
@@ -4327,7 +4394,7 @@
       "name": "pyannote-audio",
       "slug": "pyannote-pyannote-audio",
       "org": "pyannote",
-      "stars": 10939,
+      "stars": 10940,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4356,7 +4423,7 @@
       "name": "reflex",
       "slug": "reflex-dev-reflex",
       "org": "reflex-dev",
-      "stars": 29132,
+      "stars": 29133,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4382,7 +4449,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 110676,
+      "stars": 110690,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4629,5 +4696,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-28T13:52:29.529Z"
+  "fetchedAt": "2026-12-28T16:01:02.000Z"
 }

@@ -1,7 +1,40 @@
 {
- "generated": "2026-12-28T13:52:29.529Z",
+ "generated": "2026-12-28T16:01:02.000Z",
  "level_note": "per repo from merged counts and author association; kind from the PR title and labels unless set by hand",
  "prs": [
+  {
+   "repo": "nasa-gcn/gcn.nasa.gov",
+   "number": 3934,
+   "title": "circulars: bound subject length before event matching",
+   "url": "https://github.com/nasa-gcn/gcn.nasa.gov/pull/3934",
+   "merged_at": "2026-12-28T15:56:00Z",
+   "size": 16,
+   "kind": "Fix",
+   "level": "L1",
+   "reach": "C"
+  },
+  {
+   "repo": "kiwix/kiwix-js",
+   "number": 1604,
+   "title": "Return the File when a single archive is dropped via webkitGetAsEntry #1603",
+   "url": "https://github.com/kiwix/kiwix-js/pull/1604",
+   "merged_at": "2026-12-28T15:19:33Z",
+   "size": 56,
+   "kind": "Fix",
+   "level": "L2",
+   "reach": "C"
+  },
+  {
+   "repo": "citadel-foss/openswap",
+   "number": 1306,
+   "title": "fix(wallet): refuse an overflowing output sum in a multi-output spend",
+   "url": "https://github.com/citadel-foss/openswap/pull/1306",
+   "merged_at": "2026-12-28T14:18:47Z",
+   "size": 124,
+   "kind": "Fix",
+   "level": "L3",
+   "reach": "C"
+  },
   {
    "repo": "kiwix/kiwix-js",
    "number": 1602,
@@ -10,7 +43,7 @@
    "merged_at": "2026-12-28T07:12:29Z",
    "size": 108,
    "kind": "Fix",
-   "level": "L1",
+   "level": "L2",
    "reach": "C"
   },
   {
@@ -296,7 +329,7 @@
    "merged_at": "2026-10-18T08:47:35Z",
    "size": 23,
    "kind": "Fix",
-   "level": "L2",
+   "level": "L3",
    "reach": "C"
   },
   {
@@ -307,7 +340,7 @@
    "merged_at": "2026-10-18T08:46:32Z",
    "size": 78,
    "kind": "Fix",
-   "level": "L2",
+   "level": "L3",
    "reach": "C"
   },
   {
@@ -373,7 +406,7 @@
    "merged_at": "2026-09-30T17:15:57Z",
    "size": 40,
    "kind": "Fix",
-   "level": "L2",
+   "level": "L3",
    "reach": "C"
   },
   {
@@ -395,7 +428,7 @@
    "merged_at": "2026-09-26T11:38:39Z",
    "size": 55,
    "kind": "Fix",
-   "level": "L2",
+   "level": "L3",
    "reach": "C"
   },
   {
