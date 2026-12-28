@@ -5,14 +5,14 @@
   "totals": {
     "contributions": 80,
     "merged": 71,
-    "open": 83,
+    "open": 85,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
-    "prs": 201,
-    "orgs": 60,
+    "prs": 203,
+    "orgs": 61,
     "orgsLanded": 35,
-    "repos": 70,
+    "repos": 71,
     "reposLanded": 37
   },
   "orgs": [
@@ -150,6 +150,22 @@
       ]
     },
     {
+      "org": "kellyjonbrazil",
+      "slug": "kellyjonbrazil",
+      "avatar": "https://github.com/kellyjonbrazil.png",
+      "kind": "User",
+      "merged": 2,
+      "open": 1,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 1,
+      "contributions": 3,
+      "level": "L2",
+      "repos": [
+        "kellyjonbrazil/jc"
+      ]
+    },
+    {
       "org": "openMF",
       "slug": "openmf",
       "avatar": "https://github.com/openMF.png",
@@ -164,22 +180,6 @@
       "repos": [
         "openMF/mifos-x-web-app-react",
         "openMF/mifosx-platform"
-      ]
-    },
-    {
-      "org": "kellyjonbrazil",
-      "slug": "kellyjonbrazil",
-      "avatar": "https://github.com/kellyjonbrazil.png",
-      "kind": "User",
-      "merged": 2,
-      "open": 0,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 1,
-      "contributions": 3,
-      "level": "L2",
-      "repos": [
-        "kellyjonbrazil/jc"
       ]
     },
     {
@@ -826,6 +826,22 @@
       ]
     },
     {
+      "org": "reflex-dev",
+      "slug": "reflex-dev",
+      "avatar": "https://github.com/reflex-dev.png",
+      "kind": "Organization",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 0,
+      "level": "",
+      "repos": [
+        "reflex-dev/reflex"
+      ]
+    },
+    {
       "org": "ruvnet",
       "slug": "ruvnet",
       "avatar": "https://github.com/ruvnet.png",
@@ -1020,8 +1036,8 @@
           "created": "2026-11-07",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 3129,
-          "deletions": 82
+          "additions": 362,
+          "deletions": 7
         },
         {
           "number": 9483,
@@ -1243,8 +1259,8 @@
           "created": "2026-09-16",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 267,
-          "deletions": 12
+          "additions": 502,
+          "deletions": 22
         },
         {
           "number": 548,
@@ -1620,7 +1636,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33635,
+      "stars": 33637,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1760,7 +1776,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12717,
+      "stars": 12723,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2175,6 +2191,56 @@
       ]
     },
     {
+      "full": "kellyjonbrazil/jc",
+      "owner": "kellyjonbrazil",
+      "name": "jc",
+      "slug": "kellyjonbrazil-jc",
+      "org": "kellyjonbrazil",
+      "stars": 8727,
+      "reach": "D",
+      "level": "L2",
+      "merged": 2,
+      "open": 1,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 1087,
+          "title": "time: support the output of the Bash, Ksh and Zsh builtins",
+          "url": "https://github.com/kellyjonbrazil/jc/pull/1087",
+          "state": "open",
+          "created": "2026-12-28",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 59,
+          "deletions": 3
+        },
+        {
+          "number": 1069,
+          "title": "hashsum: support openssl dgst and shasum --tag with SHA512/256",
+          "url": "https://github.com/kellyjonbrazil/jc/pull/1069",
+          "state": "merged",
+          "created": "2026-12-27",
+          "closedAt": "2026-12-27",
+          "mergedAt": "2026-12-27T22:00:26Z",
+          "additions": 33,
+          "deletions": 4,
+          "mergedBy": "kellyjonbrazil"
+        },
+        {
+          "number": 776,
+          "title": "Fix cksum/sum IndexError on stdin output without a filename",
+          "url": "https://github.com/kellyjonbrazil/jc/pull/776",
+          "state": "merged",
+          "created": "2026-09-24",
+          "closedAt": "2026-10-17",
+          "mergedAt": "2026-10-17T22:02:27Z",
+          "additions": 24,
+          "deletions": 5,
+          "mergedBy": "kellyjonbrazil"
+        }
+      ]
+    },
+    {
       "full": "openMF/mifos-x-web-app-react",
       "owner": "openMF",
       "name": "mifos-x-web-app-react",
@@ -2225,45 +2291,6 @@
       ]
     },
     {
-      "full": "kellyjonbrazil/jc",
-      "owner": "kellyjonbrazil",
-      "name": "jc",
-      "slug": "kellyjonbrazil-jc",
-      "org": "kellyjonbrazil",
-      "stars": 8727,
-      "reach": "D",
-      "level": "L2",
-      "merged": 2,
-      "open": 0,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 1069,
-          "title": "hashsum: support openssl dgst and shasum --tag with SHA512/256",
-          "url": "https://github.com/kellyjonbrazil/jc/pull/1069",
-          "state": "merged",
-          "created": "2026-12-27",
-          "closedAt": "2026-12-27",
-          "mergedAt": "2026-12-27T22:00:26Z",
-          "additions": 33,
-          "deletions": 4,
-          "mergedBy": "kellyjonbrazil"
-        },
-        {
-          "number": 776,
-          "title": "Fix cksum/sum IndexError on stdin output without a filename",
-          "url": "https://github.com/kellyjonbrazil/jc/pull/776",
-          "state": "merged",
-          "created": "2026-09-24",
-          "closedAt": "2026-10-17",
-          "mergedAt": "2026-10-17T22:02:27Z",
-          "additions": 24,
-          "deletions": 5,
-          "mergedBy": "kellyjonbrazil"
-        }
-      ]
-    },
-    {
       "full": "ManiMatter/decluttarr",
       "owner": "ManiMatter",
       "name": "decluttarr",
@@ -2308,7 +2335,7 @@
       "name": "opa",
       "slug": "open-policy-agent-opa",
       "org": "open-policy-agent",
-      "stars": 12652,
+      "stars": 12655,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2562,7 +2589,7 @@
       "name": "pixi",
       "slug": "prefix-dev-pixi",
       "org": "prefix-dev",
-      "stars": 8095,
+      "stars": 8096,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2631,7 +2658,7 @@
       "name": "cilium",
       "slug": "cilium-cilium",
       "org": "cilium",
-      "stars": 26076,
+      "stars": 26078,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2735,7 +2762,7 @@
       "name": "rust-lightning",
       "slug": "lightningdevkit-rust-lightning",
       "org": "lightningdevkit",
-      "stars": 1379,
+      "stars": 1380,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2790,7 +2817,7 @@
       "name": "pipecat",
       "slug": "pipecat-ai-pipecat",
       "org": "pipecat-ai",
-      "stars": 18237,
+      "stars": 18244,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2917,7 +2944,7 @@
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23738,
+      "stars": 23739,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2944,7 +2971,7 @@
       "name": "open_spiel",
       "slug": "google-deepmind-open-spiel",
       "org": "google-deepmind",
-      "stars": 5692,
+      "stars": 5695,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -3187,7 +3214,7 @@
       "name": "shap",
       "slug": "shap-shap",
       "org": "shap",
-      "stars": 25956,
+      "stars": 25957,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3401,7 +3428,7 @@
       "name": "sktime",
       "slug": "sktime-sktime",
       "org": "sktime",
-      "stars": 10169,
+      "stars": 10170,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3675,7 +3702,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19847,
+      "stars": 19864,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3758,7 +3785,7 @@
       "name": "pipelines",
       "slug": "kubeflow-pipelines",
       "org": "kubeflow",
-      "stars": 4303,
+      "stars": 4304,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3838,7 +3865,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 30675,
+      "stars": 30708,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3881,7 +3908,7 @@
       "name": "youki",
       "slug": "youki-dev-youki",
       "org": "youki-dev",
-      "stars": 7779,
+      "stars": 7780,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3979,7 +4006,7 @@
       "name": "ClickStack",
       "slug": "clickhouse-clickstack",
       "org": "ClickHouse",
-      "stars": 10187,
+      "stars": 10188,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4005,7 +4032,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15400,
+      "stars": 15405,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4089,7 +4116,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19342,
+      "stars": 19353,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4118,7 +4145,7 @@
       "name": "asynq",
       "slug": "hibiken-asynq",
       "org": "hibiken",
-      "stars": 13910,
+      "stars": 13911,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4144,7 +4171,7 @@
       "name": "lancedb",
       "slug": "lancedb-lancedb",
       "org": "lancedb",
-      "stars": 12162,
+      "stars": 12163,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4274,7 +4301,7 @@
       "name": "skore",
       "slug": "probabl-ai-skore",
       "org": "probabl-ai",
-      "stars": 691,
+      "stars": 692,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -4324,12 +4351,38 @@
       ]
     },
     {
+      "full": "reflex-dev/reflex",
+      "owner": "reflex-dev",
+      "name": "reflex",
+      "slug": "reflex-dev-reflex",
+      "org": "reflex-dev",
+      "stars": 29132,
+      "reach": "A",
+      "level": "",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 8566,
+          "title": "fix(proxy): track changes to items read through copy()",
+          "url": "https://github.com/reflex-dev/reflex/pull/8566",
+          "state": "open",
+          "created": "2026-12-28",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 83,
+          "deletions": 1
+        }
+      ]
+    },
+    {
       "full": "ruvnet/RuView",
       "owner": "ruvnet",
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 110642,
+      "stars": 110676,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4407,7 +4460,7 @@
       "name": "Chainvoice",
       "slug": "stabilitynexus-chainvoice",
       "org": "StabilityNexus",
-      "stars": 14,
+      "stars": 15,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -4576,5 +4629,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-28T07:58:16.628Z"
+  "fetchedAt": "2026-12-28T13:52:29.529Z"
 }
