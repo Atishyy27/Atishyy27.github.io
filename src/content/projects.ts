@@ -135,8 +135,10 @@ const POINTS: Record<string, string[]> = {
     "Published on the Chrome Web Store.",
   ],
   "leetcode-analytics": [
-    "Chrome extension that injects CP-focused metrics into LeetCode profiles: difficulty spread, topic breakdown and trends.",
-    "Reads the profile over LeetCode's GraphQL API, with no data collection.",
+    "Free Chrome extension that shows the contest rating of LeetCode problems, next to Easy, Medium or Hard, on problem pages and in the problem list.",
+    "On your own profile: what share of each rating band you have solved, your weak topics, and what to solve next.",
+    "Ratings come from the open source zerotrac/leetcode_problem_rating dataset. Only problems from rated contests have one.",
+    "Your LeetCode data stays in your browser. No account and no server.",
   ],
 };
 

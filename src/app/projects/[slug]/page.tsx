@@ -17,13 +17,18 @@ export function generateStaticParams() {
   return pagedProjects.map((p) => ({ slug: p.slug }));
 }
 
+// What people search for, where the project's own name does not say it.
+const TITLE: Record<string, string> = {
+  "leetcode-analytics": "LeetCode problem rating extension for Chrome: LeetCode Rating Analytics",
+};
+
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const p = getProject(slug);
   if (!p) return {};
-  return seo(`/projects/${slug}/`, `${p.name} · Atishay Jain`, p.story || p.blurb);
+  return seo(`/projects/${slug}/`, TITLE[slug] ?? `${p.name} · Atishay Jain`, TITLE[slug] ? p.blurb : p.story || p.blurb);
 }
 
 export default async function ProjectPage({ params }: Props) {

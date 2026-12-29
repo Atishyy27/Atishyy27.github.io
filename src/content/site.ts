@@ -378,7 +378,7 @@ export const extensions: Work[] = [
   },
   {
     name: "LeetCode Analytics",
-    blurb: "CP-focused metrics injected directly into LeetCode profiles: difficulty spread, topic breakdown, trends, over their GraphQL API with no data collection.",
+    blurb: "Free Chrome extension that shows LeetCode problem ratings, finds your weak topics and suggests what to solve next. Your data stays in your browser.",
     countsAsOf: "2026-10-24",
     stack: ["Chrome APIs", "GraphQL"],
     links: [
