@@ -95,7 +95,7 @@ export default function MeetWork() {
   return (
     <div className="mt-10 grid gap-10">
       <section data-w="meet-try">
-        <H>Try these on your phone</H>
+        <H>Try what I have made</H>
         <div className={`mt-4 divide-y divide-[var(--line)] ${CARD}`}>
           {OPEN_NOW.map((it) => <Row key={it.slug} it={it} />)}
         </div>
@@ -121,7 +121,7 @@ export default function MeetWork() {
       <section data-w="meet-contests">
         <H>Contests</H>
         <a href="/stats/" data-track="meet:icpc" className={`mt-4 block overflow-hidden active:bg-[var(--accent-soft)] ${CARD}`}>
-          <img src="/photos/icpc-2025-02.webp" alt="At the ICPC regional in Mysuru" width={1280} height={960} loading="lazy" decoding="async" className="aspect-[16/9] w-full object-cover" />
+          <img src="/photos/icpc-2025-01.webp" alt="My team at the ICPC regional in Mysuru" width={960} height={1280} loading="lazy" decoding="async" className="aspect-[4/3] w-full object-cover object-[50%_60%]" />
           <span className="block p-4">
             <span className="block text-2xl font-semibold tracking-tight">Rank 12 at ICPC</span>
             <span className="mt-1 block text-base leading-snug text-[var(--fg-muted)]">Asia Amritapuri regional 2025, Mysuru site. Four problems solved.</span>

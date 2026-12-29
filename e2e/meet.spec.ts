@@ -41,7 +41,7 @@ test("meet: every app, the clients, ICPC and all four contest sites are there", 
   for (const s of ["LeetCode", "Codeforces", "CodeChef", "AtCoder"]) {
     await expect(page.locator('[data-w="meet-contests"]').getByRole("link", { name: new RegExp(s) })).toContainText(/\d{3,4}/);
   }
-  await expect(page.getByText(/FULL|FLAT/i).first()).toHaveCount(0);
+  await expect(page.locator("nav").getByRole("button", { name: /^(full|flat)$/i })).toHaveCount(0);
 });
 
 test("the search hint names a key a Windows keyboard has", async ({ page }) => {

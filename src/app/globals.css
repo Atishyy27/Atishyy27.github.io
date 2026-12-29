@@ -285,7 +285,7 @@ html[data-lights="flat"] *::after {
   padding: 2.5rem 1.5rem;
   text-align: center;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--fg-muted);

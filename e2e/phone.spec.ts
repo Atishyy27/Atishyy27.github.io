@@ -9,6 +9,8 @@ for (const width of [320, 390]) {
       await page.setViewportSize({ width, height: 844 });
       await page.goto(path);
       await page.waitForTimeout(800);
+      // Lazy pictures load as they come near, so the photo of the page needs one pass down it.
+      await page.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 600) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 40)); } scrollTo(0, 0); });
       const found = await page.evaluate(() => {
         const W = document.documentElement.clientWidth;
         const clipped = (el: Element | null): boolean => {

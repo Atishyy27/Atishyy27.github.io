@@ -103,17 +103,10 @@ export function Reveal({
     if (belowFold) setArmed(true);
   }, []);
 
-  // data-reveal is what the flat-mode rule in globals.css targets. It has to
-  // be CSS and not only this branch: the branch cannot run until hydration.
-  if (lights === "flat") {
-    return (
-      <div ref={ref} data-reveal className={className}>
-        {children}
-      </div>
-    );
-  }
-
-  const hidden = armed && !inView;
+  // data-reveal is what the flat-mode rule in globals.css targets. The element
+  // is the same in both modes: returning a plain div for flat threw away and
+  // rebuilt everything inside it just after the page appeared.
+  const hidden = lights !== "flat" && armed && !inView;
 
   return (
     <motion.div
