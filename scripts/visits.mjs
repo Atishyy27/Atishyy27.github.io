@@ -117,7 +117,7 @@ for (const v of shown) {
     if (event === "page_open" && /^\/oss\/.+/.test(p.page)) add(oss, `${p.page} (page)`);
     if (event === "tab_back") { away++; awaySecs += p.away_secs; }
     // an ad blocker stopping PostHog's own add-on scripts is not the site breaking
-    if (event === "site_error" && !/dead-clicks-autocapture|web-vitals|posthog/i.test(p.at)) add(broke, `${p.msg} ${p.at} (release ${p.release})`);
+    if (event === "site_error" && !/dead-clicks-autocapture|web-vitals|surveys|posthog/i.test(p.at)) add(broke, `${p.msg} ${p.at} (release ${p.release})`);
   }
   const end = v.evs.filter((e) => e.event === "page_left" || e.event === "page_hidden").at(-1);
   if (end) add(last, `${end.p.page} ${end.p.last_widget}`);
