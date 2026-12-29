@@ -3,9 +3,9 @@
 // own API (CodeChef has none, so its public profile page is parsed). Hardcoded
 // versions of these four lines had all drifted; see the script for the diff.
 //
-// Generated 2026-12-29T05:58:19.773Z
+// Generated 2026-12-29T13:00:00.974Z
 export const CP = {
- "generated": "2026-12-29T05:58:19.773Z",
+ "generated": "2026-12-29T13:00:00.974Z",
  "handles": {
   "leetcode": "atishayjain78001",
   "codeforces": "sethatishayjain",
@@ -15,19 +15,19 @@ export const CP = {
  "meta": {
   "leetcode": {
    "ok": true,
-   "at": "2026-12-29T05:58:18.805Z"
+   "at": "2026-12-29T13:00:00.423Z"
   },
   "codeforces": {
    "ok": true,
-   "at": "2026-12-29T05:58:19.068Z"
+   "at": "2026-12-29T13:00:00.629Z"
   },
   "codechef": {
    "ok": true,
-   "at": "2026-12-29T05:58:19.636Z"
+   "at": "2026-12-29T13:00:00.809Z"
   },
   "atcoder": {
    "ok": true,
-   "at": "2026-12-29T05:58:19.773Z"
+   "at": "2026-12-29T13:00:00.974Z"
   }
  },
  "profiles": [
@@ -35,17 +35,17 @@ export const CP = {
    "site": "LeetCode",
    "handle": "atishayjain78001",
    "rank": "Knight",
-   "detail": "1048 solved, contest rating 1786",
+   "detail": "1049 solved, contest rating 1786",
    "href": "https://leetcode.com/u/atishayjain78001/",
    "raw": {
-    "solved": 1048,
+    "solved": 1049,
     "easy": 360,
     "medium": 545,
-    "hard": 143,
+    "hard": 144,
     "rating": 1786,
     "topPercentage": 9.11,
     "contests": 84,
-    "globalRanking": 31850
+    "globalRanking": 31869
    }
   },
   {
