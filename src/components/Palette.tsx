@@ -21,7 +21,6 @@ import {
 } from "@/content/site";
 import { allProjects, pagedProjects } from "@/content/projects";
 import { oss } from "@/content/oss";
-import { setLights } from "@/lib/lights";
 import { capture } from "@/lib/posthog";
 
 type Item = {
@@ -88,6 +87,9 @@ export default function Palette({
   const [sel, setSel] = useState(0);
   const [copied, setCopied] = useState(false);
   const listRef = useRef<HTMLDivElement>(null);
+  // Windows and Linux have no command key, and most visitors are on them.
+  const [mac, setMac] = useState(false);
+  useEffect(() => setMac(/Mac|iPhone|iPad/.test(navigator.platform)), []);
 
   const router = useRouter();
   // Routing is a stable callback, so the item list can still be memoised once.
@@ -154,14 +156,6 @@ export default function Palette({
       { id: "a:feed", label: "Subscribe to the journal (RSS)", hint: "/feed.xml", group: "Actions", run: open("/feed.xml") },
       { id: "a:ask", label: "Ask a question about my work", hint: "searches this site", group: "Actions", run: route("/writing/") },
       { id: "a:src", label: "View the source of this site", hint: "github ↗", group: "Actions", run: open("https://github.com/Atishyy27/Atishyy27.github.io") },
-      {
-        id: "a:flat", label: "Turn the lights flat", hint: "shift+L · no 3D, no motion",
-        group: "Actions", run: () => setLights("flat"),
-      },
-      {
-        id: "a:full", label: "Turn the lights on", hint: "shift+L · 3D, blur, motion",
-        group: "Actions", run: () => setLights("full"),
-      },
     );
 
     return out;
@@ -224,7 +218,7 @@ export default function Palette({
         className="fixed bottom-5 right-5 z-40 hidden items-center gap-2 rounded-full border border-[var(--line)] bg-[#0b0f16cc] px-4 py-2.5 font-mono text-[10px] tracking-[0.15em] text-[var(--fg-muted)] backdrop-blur transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)] md:flex"
         data-cursor
       >
-        <kbd className="rounded border border-[var(--line)] px-1.5 py-0.5">⌘K</kbd>
+        <kbd className="rounded border border-[var(--line)] px-1.5 py-0.5">{mac ? "⌘K" : "Ctrl K"}</kbd>
         SEARCH EVERYTHING
       </button>
 

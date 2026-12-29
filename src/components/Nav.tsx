@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
-import LightsToggle from "./LightsToggle";
 import { NAV_LINKS, activeNav } from "@/lib/nav";
 
 const LINKS = NAV_LINKS;
@@ -57,11 +56,6 @@ export default function Nav() {
           ))}
                             </div>
         <div className="flex items-center gap-3">
-          {/* Sits next to Contact rather than with the links, because it acts
-              on the page you are already on, not on where you go next. Shown
-              at every width on purpose: the phones that need it most are the
-              ones the nav links are hidden on. */}
-          <LightsToggle />
           <a
             href="/about/#contact"
             className="hidden rounded-full border border-[var(--line)] px-4 py-1.5 text-xs sm:inline-block transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"

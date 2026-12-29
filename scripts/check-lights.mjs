@@ -1,11 +1,10 @@
 // scripts/check-lights.mjs
-// The lights switch, asserted against the built output.
+// The flat mode, asserted against the built output.
 //
 // This one is worth a guard because every part of it is invisible in the
-// source review that would normally catch a break. The switch is a boot script
-// inlined into every page, a set of CSS rules keyed off an attribute that is
-// never present at build time, and a control that must appear in static HTML.
-// Any of the three can be dropped by a refactor and the site still builds,
+// source review that would normally catch a break. It is a boot script inlined
+// into every page and a set of CSS rules keyed off an attribute that is never
+// present at build time. Either can be dropped by a refactor and the site still builds,
 // still passes every other check, and silently loses the feature for the
 // people it exists for.
 //
@@ -41,13 +40,6 @@ const real = pages.filter((p) => !isStub(fs.readFileSync(p, "utf8")));
 const missingBoot = real.filter((p) => !fs.readFileSync(p, "utf8").includes("aj-lights"));
 if (missingBoot.length) bad(`${missingBoot.length} of ${real.length} pages ship no boot script: ${missingBoot.slice(0, 3).join(", ")}`);
 else ok(`all ${real.length} real pages inline the pre-paint boot script`);
-
-const missingToggle = real.filter((p) => {
-  const h = fs.readFileSync(p, "utf8");
-  return !(h.includes('data-mode="full"') && h.includes('data-mode="flat"'));
-});
-if (missingToggle.length) bad(`${missingToggle.length} pages render no lights toggle: ${missingToggle.slice(0, 3).join(", ")}`);
-else ok("every real page renders both segments of the toggle");
 
 // The attribute must be absent from the shipped HTML. If a build ever bakes it
 // in, one of the two modes becomes unreachable for anyone with JavaScript off

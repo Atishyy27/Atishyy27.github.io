@@ -29,3 +29,23 @@ test("meet: with no event it says nothing about one", async ({ page }) => {
   await expect(page.getByRole("button", { name: "Save my contact" })).toBeVisible();
   await expect(page.getByText(/We met at/)).toHaveCount(0);
 });
+
+test("meet: every app, the clients, ICPC and all four contest sites are there", async ({ page }) => {
+  await mockNetwork(page);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/meet/");
+  await expect(page.locator('[data-w="meet-try"] a')).toHaveCount(8);
+  for (const a of await page.locator('[data-w="meet-try"] a').all()) expect(await a.getAttribute("href")).toMatch(/^https:/);
+  await expect(page.locator('[data-w="meet-built-for"] a')).toHaveCount(7);
+  await expect(page.getByText("Rank 12 at ICPC")).toBeVisible();
+  for (const s of ["LeetCode", "Codeforces", "CodeChef", "AtCoder"]) {
+    await expect(page.locator('[data-w="meet-contests"]').getByRole("link", { name: new RegExp(s) })).toContainText(/\d{3,4}/);
+  }
+  await expect(page.getByText(/FULL|FLAT/i).first()).toHaveCount(0);
+});
+
+test("the search hint names a key a Windows keyboard has", async ({ page }) => {
+  await mockNetwork(page);
+  await page.goto("/");
+  await expect(page.getByRole("button", { name: "Open command palette" })).toContainText("Ctrl K");
+});

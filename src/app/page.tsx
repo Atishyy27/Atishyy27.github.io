@@ -148,7 +148,7 @@ export default function Home() {
                   <span className="text-[#3fb950] font-medium">94.2% (NON-IID FL)</span>
                 </div>
                 <div className="flex items-baseline justify-between border-b border-[var(--line)]/50 pb-2.5">
-                  <span className="text-[var(--fg-muted)]">ACM ICPC FINALS</span>
+                  <span className="text-[var(--fg-muted)]">ICPC REGIONAL 2025</span>
                   <span className="text-[var(--fg)] font-medium">RANK 12 (AMRITAPURI)</span>
                 </div>
                 <div className="flex items-baseline justify-between pb-1">

@@ -234,7 +234,7 @@ body {
 
 /* ---------- lights ---------- */
 
-/* One switch (components/LightsToggle) turns the site between the full WebGL
+/* lib/lights.ts turns the site between the full WebGL
    version and a flat reading version of the same pages. This is not a light
    theme: the palette above is unchanged, and the comment at the top of this
    file still holds. What goes away is everything that costs frames — the
@@ -244,13 +244,6 @@ body {
 
    The state lives on <html data-lights> and is applied by an inline script
    before first paint, so none of this flashes. */
-
-.lights-seg { color: var(--fg-muted); }
-.lights-seg:hover { color: var(--fg); }
-.lights-seg[data-mode="full"] { background: var(--accent-soft); color: var(--accent); }
-html[data-lights="flat"] .lights-seg[data-mode="full"] { background: transparent; color: var(--fg-muted); }
-html[data-lights="flat"] .lights-seg[data-mode="full"]:hover { color: var(--fg); }
-html[data-lights="flat"] .lights-seg[data-mode="flat"] { background: var(--accent-soft); color: var(--accent); }
 
 html[data-lights="flat"] {
   /* With no canvas behind them, raised surfaces need an edge of their own or
