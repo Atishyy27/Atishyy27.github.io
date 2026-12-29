@@ -11,17 +11,22 @@ import { listings } from "@/content/store";
  * and ratings come from the generated files; only the plain one-liners are typed.
  */
 
-type Item = { slug: string; name?: string; line: string; go: string };
+type Item = { slug: string; name?: string; line: string; go: string; icon?: string; href?: string };
 
+/** Best first, in his order. */
 const OPEN_NOW: Item[] = [
-  { slug: "ek-awaaz", line: "Speak once, be heard in 10 Indian languages", go: "Open" },
-  { slug: "tripkit", name: "Tripkit", line: "Type a town and see what is open right now", go: "Open" },
-  { slug: "baithak", name: "Baithak", line: "Meeting notes, with who has to do what", go: "Open" },
   { slug: "yes-wellness-platform", name: "YES", line: "Wellness app for the Ministry of Ayush, MP", go: "Get" },
-  { slug: "sram", line: "App for the Ministry of Labour, MP", go: "Get" },
   { slug: "leetcode-analytics", line: "The real rating of every LeetCode problem", go: "Add" },
+  { slug: "sram", line: "App for the Ministry of Labour, MP", go: "Get" },
   { slug: "sync-lis-and-the-mehfil-jukebox", name: "sync-lis", line: "The same song, at the same moment, with friends", go: "Add" },
+  { slug: "ek-awaaz", line: "Speak once, be heard in 24 Indian languages", go: "Open", icon: "/ext/ek-awaaz.svg" },
+  { slug: "voice-khata", name: "Voice Khata", line: "Say who owes you, and it keeps the shop’s book", go: "Open", icon: "/ext/voice-khata.svg", href: "https://khata-bolo.vercel.app" },
+  { slug: "tripkit", name: "Tripkit", line: "Type a town and see what is open right now", go: "Open", icon: "/ext/tripkit.svg" },
+];
+
+const ALSO: Item[] = [
   { slug: "prd-verification-tool", line: "Gets placement PDFs and forms right", go: "Add" },
+  { slug: "baithak", name: "Baithak", line: "Meeting notes, with who has to do what", go: "Open" },
 ];
 
 const BUILT_FOR: Item[] = [
@@ -37,8 +42,8 @@ const bySlug = new Map(allProjects.map((p) => [p.slug, p]));
 const paged = new Set(pagedProjects.map((p) => p.slug));
 const LIVE = /Live|Store/;
 
-function Icon({ slug, name }: { slug: string; name: string }) {
-  const src = listings.find((l) => l.slug === slug)?.icon;
+function Icon({ slug, name, icon }: { slug: string; name: string; icon?: string }) {
+  const src = icon ?? listings.find((l) => l.slug === slug)?.icon;
   const box = "h-14 w-14 shrink-0 rounded-2xl border border-[var(--line)]";
   return src ? (
     <img src={src} alt="" width={56} height={56} loading="lazy" decoding="async" className={`${box} bg-[var(--bg)] object-contain`} />
@@ -54,9 +59,9 @@ const MORE = "mt-3 inline-flex min-h-11 items-center text-base text-[var(--accen
 const CARD = "rounded-2xl border border-[var(--line)] bg-[var(--bg-raised)]";
 
 function Row({ it, inside }: { it: Item; inside?: boolean }) {
-  const p = bySlug.get(it.slug)!;
-  const name = it.name ?? p.name;
-  const live = p.links.find((l) => LIVE.test(l.label))?.href;
+  const p = bySlug.get(it.slug);
+  const name = it.name ?? p?.name ?? it.slug;
+  const live = it.href ?? p?.links.find((l) => LIVE.test(l.label))?.href;
   const href = inside && paged.has(it.slug) ? `/projects/${it.slug}/` : live ?? `/projects/${it.slug}/`;
   const users = listings.find((l) => l.slug === it.slug)?.users;
   return (
@@ -66,7 +71,7 @@ function Row({ it, inside }: { it: Item; inside?: boolean }) {
       {...(href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
       className="flex items-center gap-3 p-3 active:bg-[var(--accent-soft)]"
     >
-      {inside ? null : <Icon slug={it.slug} name={name} />}
+      {inside ? null : <Icon slug={it.slug} name={name} icon={it.icon} />}
       <span className="min-w-0 flex-1">
         <span className="block text-base font-medium leading-snug">{name}</span>
         <span className="block text-[0.9375rem] leading-snug text-[var(--fg-muted)]">{it.line}</span>
@@ -99,6 +104,12 @@ export default function MeetWork() {
         <div className={`mt-4 divide-y divide-[var(--line)] ${CARD}`}>
           {OPEN_NOW.map((it) => <Row key={it.slug} it={it} />)}
         </div>
+        <details className="mt-2">
+          <summary className="inline-flex min-h-11 cursor-pointer items-center text-base text-[var(--accent)] underline underline-offset-4">Show {ALSO.length} more</summary>
+          <div className={`mt-2 divide-y divide-[var(--line)] ${CARD}`}>
+            {ALSO.map((it) => <Row key={it.slug} it={it} />)}
+          </div>
+        </details>
         <p className="mt-2 text-sm text-[var(--fg-muted)]">&ldquo;Add&rdquo; is for Chrome on a computer.</p>
       </section>
 

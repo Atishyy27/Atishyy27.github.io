@@ -223,14 +223,14 @@ export const featuredProjects: Project[] = allProjects.filter((p) => p.featured)
 // not derivable from the data: a store app that works and a half-finished repo both
 // "have a link", so the difference has to be stated, not inferred.
 export const SHOWCASE_SLUGS: string[] = [
-  "ek-awaaz",
-  "baithak",
-  "tripkit",
   "yes-wellness-platform",
-  "sram",
   "leetcode-analytics",
-  "prd-verification-tool",
+  "sram",
   "sync-lis-and-the-mehfil-jukebox",
+  "ek-awaaz",
+  "tripkit",
+  "prd-verification-tool",
+  "baithak",
 ];
 
 export const CATEGORY_LABEL: Record<ProjectCategory, string> = {

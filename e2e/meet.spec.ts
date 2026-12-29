@@ -34,8 +34,13 @@ test("meet: every app, the clients, ICPC and all four contest sites are there", 
   await mockNetwork(page);
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/meet/");
-  await expect(page.locator('[data-w="meet-try"] a')).toHaveCount(8);
-  for (const a of await page.locator('[data-w="meet-try"] a').all()) expect(await a.getAttribute("href")).toMatch(/^https:/);
+  const shown = page.locator('[data-w="meet-try"] a:visible');
+  await expect(shown).toHaveCount(7);
+  await expect(shown.first()).toContainText("YES");
+  await expect(shown.nth(1)).toContainText("LeetCode Analytics");
+  await page.getByText("Show 2 more").click();
+  await expect(shown).toHaveCount(9);
+  for (const a of await shown.all()) expect(await a.getAttribute("href")).toMatch(/^https:/);
   await expect(page.locator('[data-w="meet-built-for"] a')).toHaveCount(7);
   await expect(page.getByText("Rank 12 at ICPC")).toBeVisible();
   for (const s of ["LeetCode", "Codeforces", "CodeChef", "AtCoder"]) {
