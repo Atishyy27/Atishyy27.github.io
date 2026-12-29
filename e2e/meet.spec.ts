@@ -12,6 +12,7 @@ test("meet: contact, mail and first screen all carry the event", async ({ page }
   for (const name of ["Email me who you are", "LinkedIn", "GitHub"]) {
     await expect(page.locator("main").getByRole("link", { name, exact: true }).first()).toBeInViewport({ ratio: 1 });
   }
+  await expect(page.getByRole("link", { name: /Book a call with me/ })).toHaveAttribute("href", "https://cal.boardy.ai/atishyy27");
   const mail = await page.getByRole("link", { name: "Email me who you are" }).getAttribute("href");
   expect(decodeURIComponent(mail!)).toContain("We met at Codex Community Meetup");
   const [file] = await Promise.all([page.waitForEvent("download"), save.click()]);

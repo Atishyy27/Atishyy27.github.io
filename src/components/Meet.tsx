@@ -17,6 +17,9 @@ const CONTACTS = [
   { id: "resume", label: "Résumé", href: person.resumeHref },
 ];
 
+// The public booking link. The direct one is for people he gives it to himself.
+const CALL = "https://cal.boardy.ai/atishyy27";
+
 const WORK = [
   { id: "now", title: `${job.role}, ${job.org}`, line: "Testing how well speech-to-text hears real Indian speech.", href: "/about/" },
   { id: "govt", title: "Two government apps", line: "YES and SRAM, for Madhya Pradesh, on the Play Store.", href: "/projects/" },
@@ -101,6 +104,17 @@ export default function Meet() {
             </a>
           ))}
         </div>
+        <a
+          href={CALL}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-track="meet:call"
+          onClick={() => tapped("call")}
+          className={`block px-4 py-3 text-center active:bg-[var(--accent-soft)] ${CARD}`}
+        >
+          <span className="block text-base font-medium">Book a call with me</span>
+          <span className="mt-0.5 block text-sm text-[var(--fg-muted)]">Boardy, an AI, sets it up by text and asks for your number.</span>
+        </a>
       </div>
 
       <div data-w="meet-work" className="mt-10">
