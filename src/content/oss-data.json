@@ -1664,7 +1664,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33637,
+      "stars": 33635,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1855,7 +1855,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12776,
+      "stars": 12779,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -1952,7 +1952,7 @@
       "name": "traceroot",
       "slug": "traceroot-ai-traceroot",
       "org": "traceroot-ai",
-      "stars": 1752,
+      "stars": 1753,
       "reach": "B",
       "level": "L2",
       "merged": 2,
@@ -2313,7 +2313,7 @@
           "created": "2026-12-08",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 567,
+          "additions": 684,
           "deletions": 9
         },
         {
@@ -2414,7 +2414,7 @@
       "name": "opa",
       "slug": "open-policy-agent-opa",
       "org": "open-policy-agent",
-      "stars": 12661,
+      "stars": 12662,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2608,7 +2608,7 @@
       "name": "demoparser",
       "slug": "laihoe-demoparser",
       "org": "LaihoE",
-      "stars": 760,
+      "stars": 761,
       "reach": "D",
       "level": "L1",
       "merged": 1,
@@ -2737,7 +2737,7 @@
       "name": "cilium",
       "slug": "cilium-cilium",
       "org": "cilium",
-      "stars": 26084,
+      "stars": 26085,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2896,7 +2896,7 @@
       "name": "pipecat",
       "slug": "pipecat-ai-pipecat",
       "org": "pipecat-ai",
-      "stars": 18275,
+      "stars": 18277,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3501,8 +3501,8 @@
           "created": "2026-07-28",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 8,
-          "deletions": 1
+          "additions": 34,
+          "deletions": 0
         },
         {
           "number": 1065,
@@ -3797,7 +3797,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19910,
+      "stars": 19913,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3960,7 +3960,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 30849,
+      "stars": 30851,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4003,7 +4003,7 @@
       "name": "youki",
       "slug": "youki-dev-youki",
       "org": "youki-dev",
-      "stars": 7781,
+      "stars": 7782,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -4211,7 +4211,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19416,
+      "stars": 19417,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4333,8 +4333,8 @@
           "created": "2026-07-26",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 56,
-          "deletions": 19
+          "additions": 548,
+          "deletions": 53
         }
       ]
     },
@@ -4451,7 +4451,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 110804,
+      "stars": 110812,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4698,5 +4698,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-29T20:11:27.745Z"
+  "fetchedAt": "2026-12-29T21:58:23.913Z"
 }
