@@ -9,6 +9,9 @@
 /** No tap, key or scroll for this long, and the time counts as idle. */
 export const IDLE_AFTER_MS = 60_000;
 
+/** Not crypto.randomUUID: a page opened over plain http has none, and the call took the whole page down. */
+export const newVisitId = () => "v" + Array.from({ length: 12 }, () => Math.floor(Math.random() * 36).toString(36)).join("");
+
 export type Box = { name: string; top: number; bottom: number };
 
 /** The widget filling most of the window, or "page" when none of them does. */

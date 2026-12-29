@@ -141,3 +141,13 @@ test("his own marked browser sends nothing", async ({ page }) => {
   await page.waitForTimeout(5000);
   expect(evs).toEqual([]);
 });
+
+test("over plain http, as some in-app browsers open it, the page stands and the visit is logged", async ({ page }) => {
+  // localhost counts as secure, so what plain http takes away is taken away by hand.
+  await page.addInitScript(() => Object.defineProperty(Crypto.prototype, "randomUUID", { configurable: true, value: undefined }));
+  const evs = await listen(page);
+  await page.goto("/oss/?utm_source=x&utm_campaign=14prs");
+  await expect.poll(() => names(evs), { timeout: 15_000 }).toContain("page_open");
+  await expect(page.locator("h1")).toHaveText("Open source");
+  expect(first(evs, "visit_start")).toMatchObject({ from: "x-14prs" });
+});

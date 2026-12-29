@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { IDLE_AFTER_MS, RageTaps, Stopwatch, cleanError, mainWidget, refTag, withSource } from "../../src/lib/visit.ts";
+import { IDLE_AFTER_MS, RageTaps, Stopwatch, cleanError, mainWidget, newVisitId, refTag, withSource } from "../../src/lib/visit.ts";
 
 test("the widget filling most of the window gets the second", () => {
   const boxes = [{ name: "a", top: -500, bottom: 200 }, { name: "b", top: 200, bottom: 900 }];
@@ -65,4 +65,15 @@ test("his own projects are told the visit came from here, and nobody else's link
   assert.equal(play.searchParams.get("referrer"), "utm_source=atishay.tech&utm_medium=portfolio&utm_campaign=yes");
   for (const same of ["https://github.com/nasa-gcn/gcn.nasa.gov/pull/3934", "https://linkedin.com/in/atishyy27", "https://evilvercel.app/", "mailto:a@b.co", "/projects/"]) assert.equal(withSource(same, "x"), same);
   assert.equal(withSource("https://a.vercel.app/?utm_source=mine", "x"), "https://a.vercel.app/?utm_source=mine");
+});
+
+test("a visit gets an id even where the browser has no crypto.randomUUID", () => {
+  const real = globalThis.crypto.randomUUID;
+  Object.defineProperty(globalThis.crypto, "randomUUID", { configurable: true, value: undefined });
+  try {
+    assert.match(newVisitId(), /^v[a-z0-9]{12}$/);
+    assert.notEqual(newVisitId(), newVisitId());
+  } finally {
+    Object.defineProperty(globalThis.crypto, "randomUUID", { configurable: true, value: real });
+  }
 });

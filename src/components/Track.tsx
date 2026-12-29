@@ -4,7 +4,7 @@ import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { track as toSupabase } from "@/lib/analytics";
 import { capture, posthogEnabled, visitInfo } from "@/lib/posthog";
-import { RageTaps, Stopwatch, cleanError, mainWidget, refTag, withSource, type Box } from "@/lib/visit";
+import { RageTaps, Stopwatch, cleanError, mainWidget, newVisitId, refTag, withSource, type Box } from "@/lib/visit";
 
 /**
  * The visit log: where a visitor came from, how long each widget held them,
@@ -101,7 +101,7 @@ export default function Track() {
   useEffect(() => {
     if (!posthogEnabled) return;
     const fresh = !store("sessionStorage", "aj-visit");
-    visit = store("sessionStorage", "aj-visit") || store("sessionStorage", "aj-visit", `v${crypto.randomUUID().replace(/-/g, "").slice(0, 12)}`);
+    visit = store("sessionStorage", "aj-visit") || store("sessionStorage", "aj-visit", newVisitId());
     step = Number(store("sessionStorage", "aj-step")) || 0;
     const tag = refTag(location.search);
     from = tag || store("localStorage", "aj-from");
