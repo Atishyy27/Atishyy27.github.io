@@ -62,6 +62,7 @@ export default function Writing() {
       {/* The keyboard earns its place here: the lit caps are the shortcuts
           Palette.tsx actually listens for, and this is the page with a shell
           on it. */}
+      <div className="hidden sm:block">
       <Wrap id="keyboard">
         <Head
           n="03"
@@ -70,6 +71,7 @@ export default function Writing() {
         />
         <Keyboard3DMount />
       </Wrap>
+      </div>
     </main>
   );
 }

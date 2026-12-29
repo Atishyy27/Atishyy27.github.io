@@ -60,10 +60,11 @@ export class Stopwatch {
   }
 }
 
-/** The tag on a link he shared, ?ref=acme, or the event on /meet?e=codex. Anything that is not a plain word is dropped. */
+/** The tag on a link he shared, ?ref=acme, the event on /meet?e=codex, or a post's utm tags. Anything that is not a plain word is dropped. */
 export function refTag(search: string): string {
   const q = new URLSearchParams(search);
-  const tag = q.get("ref") ?? q.get("e") ?? "";
+  const utm = [q.get("utm_source"), q.get("utm_campaign")].filter(Boolean).join("-");
+  const tag = q.get("ref") ?? q.get("e") ?? utm;
   return /^[a-z0-9-]{1,32}$/i.test(tag) ? tag.toLowerCase() : "";
 }
 

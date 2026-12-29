@@ -37,6 +37,8 @@ test("only a plain word is taken from a shared link", () => {
   assert.equal(refTag("?ref=<script>"), "");
   assert.equal(refTag("?ref=" + "a".repeat(40)), "");
   assert.equal(refTag(""), "");
+  assert.equal(refTag("?utm_source=x&utm_campaign=14prs"), "x-14prs");
+  assert.equal(refTag("?ref=acme&utm_source=x"), "acme");
 });
 
 test("an error loses links, mails and long numbers, and other people's errors are dropped", () => {
