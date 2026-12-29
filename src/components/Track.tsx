@@ -179,7 +179,7 @@ export default function Track() {
     const onVisible = () => {
       if (document.hidden) {
         awayAt = performance.now();
-        closePage("page_hidden", true);
+        if (!closed) closePage("page_hidden", true);
         closed = true;
       } else if (awayAt) {
         log("tab_back", { away_secs: Math.round((performance.now() - awayAt) / 1000), widget: watch.last });

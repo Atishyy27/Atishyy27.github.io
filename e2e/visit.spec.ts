@@ -68,7 +68,7 @@ test("a visit is one story: who, which widget, how long, what was pressed", asyn
   await page.locator('[data-w="writing-feed"], [data-w="research-papers"]').first().scrollIntoViewIfNeeded();
   await page.waitForTimeout(2500);
   await page.goto("/about/");
-  await expect.poll(async () => { await beacons(page); return names(evs).filter((n) => n === "page_open").length; }, { timeout: 15_000 }).toBeGreaterThanOrEqual(3);
+  await expect.poll(async () => { await beacons(page); return evs.some((e) => e.event === "page_open" && e.properties.page === "/about/"); }, { timeout: 15_000 }).toBe(true);
 
   const start = first(evs, "visit_start");
   expect(start).toMatchObject({ from: "acme", nth: 1, page: "/" });
@@ -87,7 +87,7 @@ test("a visit is one story: who, which widget, how long, what was pressed", asyn
   expect(new Set(steps).size, "no step number is used twice").toBe(steps.length);
   // Leaving by a full page load, with the beacon lost on the way: the next page must still tell.
   const resent = evs.filter((e) => e.properties.resent && e.properties.page === "/writing/").map((e) => e.event);
-  expect(resent).toContain("page_hidden");
+  expect(resent, JSON.stringify(evs.map((e) => [e.event, e.properties.step, e.properties.page, e.properties.resent]))).toContain("page_hidden");
   expect(resent).toContain("widget_time");
 });
 
