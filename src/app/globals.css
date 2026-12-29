@@ -347,9 +347,9 @@ html[data-lights="flat"] *::after {
   .deck {
     display: flex;
     gap: 0.75rem;
-    margin-inline: -1.5rem;
-    padding-inline: 1.5rem;
-    scroll-padding-inline: 1.5rem;
+    margin-inline: calc(-1 * var(--edge, 1.5rem));
+    padding-inline: var(--edge, 1.5rem);
+    scroll-padding-inline: var(--edge, 1.5rem);
     overflow-x: auto;
     overscroll-behavior-x: contain;
     scroll-snap-type: x mandatory;

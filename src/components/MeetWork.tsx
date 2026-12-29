@@ -1,9 +1,9 @@
 import { CP } from "@/content/cp";
-import { allOrgs } from "@/content/oss";
 import { OSS_STATS } from "@/content/oss-stats";
-import { allProjects, pagedProjects } from "@/content/projects";
+import { allProjects } from "@/content/projects";
 import { experience } from "@/content/site";
 import { listings } from "@/content/store";
+import RepoLogo from "./RepoLogo";
 
 /**
  * What he does, for somebody he has just met: things they can open on their own
@@ -29,17 +29,23 @@ const ALSO: Item[] = [
   { slug: "baithak", name: "Baithak", line: "Meeting notes, with who has to do what", go: "Open" },
 ];
 
-const BUILT_FOR: Item[] = [
-  { slug: "4moral", name: "MoralOne", line: "Community app, client work", go: "" },
-  { slug: "genius-solar-services", line: "Company website", go: "" },
-  { slug: "davv-incubation-centre", line: "University startup centre", go: "" },
-  { slug: "sgsits-incubation-forum", line: "College startup forum", go: "" },
-  { slug: "sgsits-techfest-2025", line: "Festival website", go: "" },
-  { slug: "gs27", line: "Study material for my college", go: "" },
+const BUILT_FOR = [
+  { slug: "sgsits-techfest-2025", name: "Aarohan, SGSITS Techfest", line: "In Hindi and English, for a launch day that could not move.", cover: true },
+  { slug: "genius-solar-services", name: "Genius Solar", line: "A solar company’s site, built to get people to ask for a quote.", cover: true },
+  { slug: "davv-incubation-centre", name: "DAVV Incubation Centre", line: "The university’s startup centre, which its staff edit themselves.", cover: true },
+  { slug: "sgsits-incubation-forum", name: "SGSITS Incubation Forum", line: "Where my college’s startups apply for space and support.", cover: true },
+  { slug: "4moral", name: "MoralOne", line: "A community app with live chat and orders. I also ran its security check before launch.", cover: false },
+  { slug: "pf-management-system", name: "Provident fund books", line: "For my college’s finance office, with a record of every change.", cover: false },
+];
+
+/** Merged, and picked because a person who does not code can see the point. */
+const FIXED = [
+  { owner: "nasa-gcn", name: "NASA’s space alerts", line: "One giant subject line can no longer slow it down", href: "https://github.com/nasa-gcn/gcn.nasa.gov/pull/3934" },
+  { owner: "kiwix", name: "Kiwix, offline Wikipedia", line: "Previews open for titles with a question mark", href: "https://github.com/kiwix/kiwix-js/pull/1602" },
+  { owner: "igrigorik", name: "Video Speed Controller", line: "Shortcuts keep working after you touch the slider", href: "https://github.com/igrigorik/videospeed/pull/1703" },
 ];
 
 const bySlug = new Map(allProjects.map((p) => [p.slug, p]));
-const paged = new Set(pagedProjects.map((p) => p.slug));
 const LIVE = /Live|Store/;
 
 function Icon({ slug, name, icon }: { slug: string; name: string; icon?: string }) {
@@ -58,11 +64,11 @@ const H = ({ children }: { children: React.ReactNode }) => <h2 className="text-x
 const MORE = "mt-3 inline-flex min-h-11 items-center text-base text-[var(--accent)] underline underline-offset-4";
 const CARD = "rounded-2xl border border-[var(--line)] bg-[var(--bg-raised)]";
 
-function Row({ it, inside }: { it: Item; inside?: boolean }) {
+function Row({ it }: { it: Item }) {
   const p = bySlug.get(it.slug);
   const name = it.name ?? p?.name ?? it.slug;
   const live = it.href ?? p?.links.find((l) => LIVE.test(l.label))?.href;
-  const href = inside && paged.has(it.slug) ? `/projects/${it.slug}/` : live ?? `/projects/${it.slug}/`;
+  const href = live ?? `/projects/${it.slug}/`;
   const users = listings.find((l) => l.slug === it.slug)?.users;
   return (
     <a
@@ -71,11 +77,11 @@ function Row({ it, inside }: { it: Item; inside?: boolean }) {
       {...(href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
       className="flex items-center gap-3 p-3 active:bg-[var(--accent-soft)]"
     >
-      {inside ? null : <Icon slug={it.slug} name={name} icon={it.icon} />}
+      <Icon slug={it.slug} name={name} icon={it.icon} />
       <span className="min-w-0 flex-1">
         <span className="block text-base font-medium leading-snug">{name}</span>
         <span className="block text-[0.9375rem] leading-snug text-[var(--fg-muted)]">{it.line}</span>
-        {users && !inside ? <span className="block text-sm text-[var(--fg-muted)]">{users}</span> : null}
+        {users ? <span className="block text-sm text-[var(--fg-muted)]">{users}</span> : null}
       </span>
       {it.go ? <span className="shrink-0 rounded-full bg-[var(--accent-soft)] px-4 py-2 text-sm font-medium text-[var(--accent)]">{it.go}</span> : null}
     </a>
@@ -95,7 +101,6 @@ export default function MeetWork() {
     { site: "CodeChef", big: "maxRating" in cc ? cc.maxRating : "", small: `best, ${cp.CodeChef.rank}` },
     { site: "AtCoder", big: "maxRating" in ac ? ac.maxRating : "", small: "best rating" },
   ];
-  const orgs = allOrgs.filter((o) => o.merged > 0).slice(0, 5).map((o) => o.org);
 
   return (
     <div className="mt-10 grid gap-10">
@@ -123,10 +128,39 @@ export default function MeetWork() {
 
       <section data-w="meet-built-for">
         <H>Who I have built for</H>
-        <div className={`mt-4 divide-y divide-[var(--line)] ${CARD}`}>
-          {BUILT_FOR.map((it) => <Row key={it.slug} it={it} inside />)}
+        <div className="deck mt-4 grid gap-3 [--edge:1.25rem]">
+          {BUILT_FOR.map((b) => (
+            <a key={b.slug} href={`/projects/${b.slug}/`} data-track={`meet:${b.slug}`} className={`block overflow-hidden active:bg-[var(--accent-soft)] ${CARD}`}>
+              {b.cover ? (
+                <img src={`/covers/${b.slug}.webp`} alt={`${b.name}, home page`} width={900} height={675} loading="lazy" decoding="async" className="aspect-[16/10] w-full object-cover object-top" />
+              ) : (
+                <span aria-hidden className="grid aspect-[16/10] w-full place-items-center bg-[var(--accent-soft)] px-6 text-center text-2xl font-semibold leading-tight tracking-tight text-[var(--accent)]">{b.name}</span>
+              )}
+              <span className="block p-4">
+                <span className="block text-lg font-medium leading-snug">{b.name}</span>
+                <span className="mt-1 block text-base leading-snug text-[var(--fg-muted)]">{b.line}</span>
+              </span>
+            </a>
+          ))}
         </div>
         <a href="/projects/" data-track="meet:all-projects" className={MORE}>See all {allProjects.length} projects</a>
+      </section>
+
+      <section data-w="meet-oss">
+        <H>Open source</H>
+        <p className="mt-2 text-base leading-snug text-[var(--fg-muted)]">{OSS_STATS.merged} of my fixes are merged in software other people run. Three you can picture:</p>
+        <div className={`mt-4 divide-y divide-[var(--line)] ${CARD}`}>
+          {FIXED.map((f) => (
+            <a key={f.owner} href={f.href} target="_blank" rel="noopener noreferrer" data-track={`meet:fix:${f.owner}`} className="flex items-center gap-3 p-3 active:bg-[var(--accent-soft)]">
+              <RepoLogo owner={f.owner} size={48} />
+              <span className="min-w-0 flex-1">
+                <span className="block text-base font-medium leading-snug">{f.name}</span>
+                <span className="block text-[0.9375rem] leading-snug text-[var(--fg-muted)]">{f.line}</span>
+              </span>
+            </a>
+          ))}
+        </div>
+        <a href="/oss/" data-track="meet:oss" className={MORE}>See all {OSS_STATS.merged}</a>
       </section>
 
       <section data-w="meet-contests">
@@ -149,14 +183,7 @@ export default function MeetWork() {
         </div>
       </section>
 
-      <section data-w="meet-oss">
-        <H>Open source</H>
-        <a href="/oss/" data-track="meet:oss" className={`mt-4 block p-4 active:bg-[var(--accent-soft)] ${CARD}`}>
-          <span className="block text-2xl font-semibold tabular-nums tracking-tight">{OSS_STATS.merged} fixes merged</span>
-          <span className="mt-1 block text-base leading-snug text-[var(--fg-muted)]">In projects other people run: {orgs.join(", ")} and more.</span>
-        </a>
-        <a href="/" data-track="meet:portfolio" className={MORE}>See the full portfolio</a>
-      </section>
+      <a href="/" data-track="meet:portfolio" className={MORE.replace("mt-3 ", "")}>See the full portfolio</a>
     </div>
   );
 }

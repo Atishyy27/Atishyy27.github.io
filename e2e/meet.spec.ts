@@ -42,6 +42,8 @@ test("meet: every app, the clients, ICPC and all four contest sites are there", 
   await expect(shown).toHaveCount(9);
   for (const a of await shown.all()) expect(await a.getAttribute("href")).toMatch(/^https:/);
   await expect(page.locator('[data-w="meet-built-for"] a')).toHaveCount(7);
+  const order = await page.locator("main section[data-w]").evaluateAll((l) => l.map((e) => e.getAttribute("data-w")));
+  expect(order.indexOf("meet-oss")).toBeLessThan(order.indexOf("meet-contests"));
   await expect(page.getByText("Rank 12 at ICPC")).toBeVisible();
   for (const s of ["LeetCode", "Codeforces", "CodeChef", "AtCoder"]) {
     await expect(page.locator('[data-w="meet-contests"]').getByRole("link", { name: new RegExp(s) })).toContainText(/\d{3,4}/);
