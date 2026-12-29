@@ -45,7 +45,7 @@ export default function EngineeringPhilosophy() {
         </div>
       </div>
 
-      <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="deck mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {PRINCIPLES.map((p, i) => (
           <Reveal key={p.num} delay={i * 0.05}>
             <Tilt className="flex h-full flex-col justify-between rounded-2xl border border-[var(--line)] bg-[var(--bg-raised)] p-6 transition-all hover:border-[var(--accent)]/40">

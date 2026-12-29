@@ -106,7 +106,7 @@ export default function ProjectExplorer({
           <p className="mt-1 text-sm text-[var(--fg-muted)]">
             Shipped products you can open right now.
           </p>
-          <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-5 grid gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
             {showcase.map((p) => (
               <ProjectCard key={p.slug} p={p} hasPage={hasPage.has(p.slug)} />
             ))}
@@ -118,7 +118,7 @@ export default function ProjectExplorer({
         Code and case studies
       </h2>
       <div className="mt-6 space-y-2.5">
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="chip-row flex flex-wrap items-center gap-2">
           <span className="mr-1 w-14 font-mono text-[10px] tracking-[0.2em] text-[var(--fg-muted)]">
             TYPE
           </span>
@@ -135,7 +135,7 @@ export default function ProjectExplorer({
             </Chip>
           ))}
         </div>
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="chip-row flex flex-wrap items-center gap-2">
           <span className="mr-1 w-14 font-mono text-[10px] tracking-[0.2em] text-[var(--fg-muted)]">
             DOMAIN
           </span>
@@ -174,7 +174,7 @@ export default function ProjectExplorer({
           Nothing is both of those.
         </p>
       ) : (
-        <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-5 grid gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
           {shown.map((p) => (
             <ProjectCard key={p.slug} p={p} hasPage={hasPage.has(p.slug)} />
           ))}

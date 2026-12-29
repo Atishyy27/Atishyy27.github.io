@@ -339,3 +339,79 @@ html[data-lights="flat"] *::after {
   .link::after { bottom: calc(0.6rem - 2px); }
   .scene-off button { min-height: 44px; padding-inline: 1.25rem; }
 }
+
+/* ---------- phones ----------
+   The desktop blocks used to be stacked at full size, in 10 to 12 px type.
+   On a phone a row of cards is swiped sideways, with the next card showing at
+   the edge, and no text is smaller than 13 px. */
+@media (max-width: 639px) {
+  main :is(.text-xs, [class*="text-[10px]"], [class*="text-[11px]"], [class*="text-[9px]"]) {
+    font-size: 0.8125rem;
+    letter-spacing: 0;
+  }
+  main p:is(.text-xs, .text-sm) { font-size: 0.9375rem; }
+
+  .deck {
+    display: flex;
+    gap: 0.75rem;
+    margin-inline: -1.5rem;
+    padding-inline: 1.5rem;
+    scroll-padding-inline: 1.5rem;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+  .deck::-webkit-scrollbar { display: none; }
+  .deck > * {
+    flex: 0 0 86%;
+    min-width: 0;
+    scroll-snap-align: start;
+    /* The reveal waits until a card is on screen, which would leave the card
+       at the edge invisible. */
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .deck > :only-child { flex-basis: 100%; }
+
+  main .pt-16 { padding-top: 2.5rem; }
+  main .grid > * { min-width: 0; }
+
+  /* No fade-in on phones: a fast scroll outran it and showed empty gaps. */
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  /* A project is one compact row: small picture, name, two lines. */
+  .project-card > :first-child { flex-direction: row; }
+  .project-cover {
+    width: 6.5rem;
+    flex-shrink: 0;
+    aspect-ratio: auto;
+  }
+  .project-cover .absolute.flex { padding: 0.75rem; justify-content: center; }
+  .project-cover .absolute.flex > :first-child { display: none; }
+  .project-cover .display { font-size: 1.75rem; }
+  .project-cover + div { padding: 0.875rem 1rem; min-width: 0; }
+  .project-blurb {
+    margin-top: 0.25rem;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    line-height: 1.45;
+  }
+  .project-card > :last-child:not(:first-child) { padding-block: 0; }
+  .project-card > :last-child:not(:first-child) a { padding-block: 0.75rem; }
+
+  .chip-row { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -1.5rem; padding-inline: 1.5rem; }
+  .chip-row > * { flex-shrink: 0; }
+  .chip-row > span { display: none; }
+
+  .hero-actions > * {
+    flex: 1 1 100%;
+    justify-content: center;
+    font-size: 1rem;
+  }
+}

@@ -47,7 +47,7 @@ export default function CitationsSection({
         </div>
       </div>
 
-      <div className="mt-8 space-y-5">
+      <div className="deck mt-8 sm:space-y-5">
         {visibleCitations.map((rel) => {
           const [owner] = rel.repo.split("/");
           return (

@@ -61,7 +61,7 @@ export default function SelectedImpact() {
         </Link>
       </div>
 
-      <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="deck mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {IMPACT_ITEMS.map((item, i) => (
           <Reveal key={item.label} delay={i * 0.06}>
             <Link href={item.href} className="group block h-full">

@@ -2,6 +2,7 @@ import { gunzipSync } from "node:zlib";
 import { test, expect, type Page } from "@playwright/test";
 import { mockNetwork } from "./helpers";
 
+const read = new WeakMap<Page, (b: Buffer) => void>();
 type Ev = { event: string; properties: Record<string, unknown> };
 
 /** Every event the page sent, whatever way PostHog packed it. */
@@ -12,14 +13,24 @@ async function listen(page: Page): Promise<Ev[]> {
     say("webdriver", false);
     say("userAgent", ua);
     say("userAgentData", undefined);
-    // Beacon bodies are not visible to the test, so they go the ordinary way here.
-    say("sendBeacon", undefined);
+    // The test cannot see what a beacon carries, so what is sent that way is also kept here.
+    const Plain = window.Blob;
+    const parts = new WeakMap<Blob, BlobPart[]>();
+    window.Blob = class extends Plain {
+      constructor(p: BlobPart[] = [], o?: BlobPropertyBag) { super(p, o); parts.set(this, p); }
+    } as typeof Blob;
+    const real = navigator.sendBeacon.bind(navigator);
+    say("sendBeacon", (url: string, body: BodyInit) => {
+      const p = body instanceof Plain ? parts.get(body)?.[0] : body;
+      const b64 = typeof p === "string" ? btoa(unescape(encodeURIComponent(p)))
+        : p ? btoa(String.fromCharCode(...new Uint8Array(p as ArrayBuffer))) : "";
+      localStorage.setItem("test-beacons", (localStorage.getItem("test-beacons") ?? "") + b64 + "\n");
+      return real(url, body);
+    });
   });
   await mockNetwork(page);
   const out: Ev[] = [];
-  page.on("request", (r) => {
-    const b = r.url().includes("posthog.com") ? r.postDataBuffer() : null;
-    if (!b) return;
+  read.set(page, (b) => {
     let t = b.toString();
     if (b[0] === 0x1f && b[1] === 0x8b) t = gunzipSync(b).toString();
     else if (t.startsWith("data=")) t = Buffer.from(decodeURIComponent(t.slice(5)), "base64").toString();
@@ -28,7 +39,16 @@ async function listen(page: Page): Promise<Ev[]> {
       out.push(...[j.batch ?? j].flat().filter((e: Ev) => e?.event));
     } catch { /* not events */ }
   });
+  page.on("request", (r) => {
+    const b = r.url().includes("posthog.com") ? r.postDataBuffer() : null;
+    if (b) read.get(page)!(b);
+  });
   return out;
+}
+/** Adds what left by beacon, as a page does when it closes. */
+async function beacons(page: Page) {
+  const all = await page.evaluate(() => { const v = localStorage.getItem("test-beacons") ?? ""; localStorage.removeItem("test-beacons"); return v; });
+  for (const line of all.split("\n")) if (line) read.get(page)!(Buffer.from(line, "base64"));
 }
 const names = (evs: Ev[]) => evs.map((e) => e.event);
 const first = (evs: Ev[], n: string) => evs.find((e) => e.event === n)?.properties ?? {};
@@ -36,18 +56,19 @@ const first = (evs: Ev[], n: string) => evs.find((e) => e.event === n)?.properti
 test("a visit is one story: who, which widget, how long, what was pressed", async ({ page }) => {
   const evs = await listen(page);
   await page.goto("/?ref=acme");
+  await page.waitForTimeout(1000);
   await page.mouse.wheel(0, 10);
   await page.locator('[data-w="year-heatmap"]').scrollIntoViewIfNeeded();
   await page.waitForTimeout(3500);
   await page.locator('[data-w="year-heatmap"] button[aria-pressed="false"]').first().click();
   // A page opened without a reload must be timed too.
-  await page.locator("nav").getByRole("link", { name: "Writing" }).click();
+  await page.getByRole("link", { name: /View full research section/ }).click();
   await expect(page).toHaveURL(/\/writing\//);
   await page.waitForTimeout(2500);
   await page.locator('[data-w="writing-feed"], [data-w="research-papers"]').first().scrollIntoViewIfNeeded();
   await page.waitForTimeout(2500);
   await page.goto("/about/");
-  await expect.poll(() => names(evs).filter((n) => n === "page_open").length, { timeout: 15_000 }).toBeGreaterThanOrEqual(3);
+  await expect.poll(async () => { await beacons(page); return names(evs).filter((n) => n === "page_open").length; }, { timeout: 15_000 }).toBeGreaterThanOrEqual(3);
 
   const start = first(evs, "visit_start");
   expect(start).toMatchObject({ from: "acme", nth: 1, page: "/" });
@@ -61,8 +82,10 @@ test("a visit is one story: who, which widget, how long, what was pressed", asyn
   }
   expect(secs["year-heatmap"], JSON.stringify(secs)).toBeGreaterThan(1.5);
   expect((secs["research-papers"] ?? 0) + (secs["writing-feed"] ?? 0), JSON.stringify(secs)).toBeGreaterThan(1.5);
-  const steps = evs.filter((e) => e.properties.step).map((e) => Number(e.properties.step));
+  const seen = new Map(evs.filter((e) => e.properties.step).map((e) => [JSON.stringify([e.event, e.properties.step]), Number(e.properties.step)]));
+  const steps = [...seen.values()];
   expect(new Set(steps).size, "no step number is used twice").toBe(steps.length);
+  expect(names(evs)).toContain("page_left");
 });
 
 test("going to another browser tab and back is logged with the time away", async ({ page }) => {
@@ -77,7 +100,7 @@ test("going to another browser tab and back is logged with the time away", async
   await hide(true);
   await page.waitForTimeout(2200);
   await hide(false);
-  await expect.poll(() => names(evs), { timeout: 15_000 }).toContain("tab_back");
+  await expect.poll(async () => { await beacons(page); return names(evs); }, { timeout: 15_000 }).toContain("tab_back");
   expect(names(evs)).toContain("tab_away");
   expect(Number(first(evs, "tab_back").away_secs)).toBeGreaterThanOrEqual(2);
 });

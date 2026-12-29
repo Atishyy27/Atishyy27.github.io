@@ -42,7 +42,7 @@ export default function ProjectsIndex() {
       </p>
 
       {/* Interactive in-browser live window replacing the duplicate store shelf */}
-      <section data-w="app-preview" className="mt-12">
+      <section data-w="app-preview" className="mt-12 hidden sm:block">
         <InBrowserPreview />
       </section>
 

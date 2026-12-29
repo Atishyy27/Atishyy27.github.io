@@ -88,7 +88,7 @@ export default function HomeResearchCards() {
         </Link>
       </div>
 
-      <div className="mt-8 grid gap-6 md:grid-cols-3">
+      <div className="deck mt-8 grid gap-6 md:grid-cols-3">
         {RESEARCH_PAPERS.map((paper, i) => (
           <Reveal key={paper.id} delay={i * 0.08}>
             <Tilt className="flex h-full flex-col justify-between rounded-2xl border border-[var(--line)] bg-[var(--bg-raised)] p-6 transition-all hover:border-[var(--accent)]/50">
@@ -134,7 +134,7 @@ export default function HomeResearchCards() {
                 </p>
 
                 {/* Technical Bullet Highlights */}
-                <ul className="mt-3 space-y-1.5 border-t border-[var(--line)]/50 pt-3 text-[11px] text-[var(--fg-muted)]">
+                <ul className="mt-3 hidden space-y-1.5 sm:block border-t border-[var(--line)]/50 pt-3 text-[11px] text-[var(--fg-muted)]">
                   {paper.architecturePoints.map((pt, idx) => (
                     <li key={idx} className="flex items-start gap-1.5">
                       <span className="text-[var(--accent)] select-none shrink-0">›</span>

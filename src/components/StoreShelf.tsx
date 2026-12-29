@@ -136,7 +136,7 @@ export default function StoreShelf() {
           </p>
         </div>
 
-        <div className="mt-6 grid gap-4 sm:grid-cols-2">
+        <div className="deck mt-6 grid gap-4 sm:grid-cols-2">
           {listings.map((l) => (
             <Card key={l.slug} listing={l} />
           ))}

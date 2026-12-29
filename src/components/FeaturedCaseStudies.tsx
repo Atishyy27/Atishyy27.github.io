@@ -86,7 +86,7 @@ export default function FeaturedCaseStudies() {
         </Link>
       </div>
 
-      <div className="mt-8 space-y-6">
+      <div className="deck mt-8 sm:space-y-6">
         {CASE_STUDIES.map((study, i) => (
           <Reveal key={study.id} delay={i * 0.08}>
             <Link href={study.href} className="group block">
@@ -127,7 +127,7 @@ export default function FeaturedCaseStudies() {
                     </div>
                   </div>
 
-                  <div className="grid gap-4 sm:grid-cols-3 text-xs text-[var(--fg-muted)] border-t border-[var(--line)]/50 pt-4 lg:border-t-0 lg:border-l lg:border-[var(--line)] lg:pl-6 lg:pt-0">
+                  <div className="hidden gap-4 sm:grid sm:grid-cols-3 text-xs text-[var(--fg-muted)] border-t border-[var(--line)]/50 pt-4 lg:border-t-0 lg:border-l lg:border-[var(--line)] lg:pl-6 lg:pt-0">
                     <div>
                       <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--fg)] font-semibold block mb-1">
                         The Problem

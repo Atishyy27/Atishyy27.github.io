@@ -50,7 +50,7 @@ function Cover({ p }: { p: Project }) {
   // frame, a capture is whatever the site happened to render.
   if (!shot && cover) {
     return (
-      <div className="relative aspect-[4/3] overflow-hidden bg-black">
+      <div className="project-cover relative aspect-[4/3] overflow-hidden bg-black">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={cover.src}
@@ -67,7 +67,7 @@ function Cover({ p }: { p: Project }) {
 
   if (shot) {
     return (
-      <div className="relative aspect-[4/3] overflow-hidden bg-black">
+      <div className="project-cover relative aspect-[4/3] overflow-hidden bg-black">
         {/* Phone screenshots are tall. Anchored to the top so the card shows the
             top of the app screen, which is where the app says what it is. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -90,7 +90,7 @@ function Cover({ p }: { p: Project }) {
 
   return (
     <div
-      className="relative aspect-[4/3] overflow-hidden"
+      className="project-cover relative aspect-[4/3] overflow-hidden"
       style={{ background: `linear-gradient(${angle}deg, ${color}1f, transparent 70%), var(--bg-raised)` }}
     >
       <svg className="absolute inset-0 h-full w-full" viewBox="0 0 120 90" aria-hidden="true">
@@ -164,10 +164,10 @@ export default function ProjectCard({ p, hasPage }: { p: Project; hasPage: boole
         {p.org ? (
           <p className="mt-1 text-[length:var(--step-small)] text-[var(--fg-muted)]">{p.org}</p>
         ) : null}
-        <p className="mt-3 flex-1 text-[length:var(--step-small)] leading-relaxed text-[var(--fg-muted)]">
+        <p className="project-blurb mt-3 flex-1 text-[length:var(--step-small)] leading-relaxed text-[var(--fg-muted)]">
           {p.story || p.blurb}
         </p>
-        <p className="mt-4 font-mono text-[10px] tracking-[0.1em] text-[var(--fg-muted)]">
+        <p className="mt-4 hidden font-mono text-[10px] tracking-[0.1em] text-[var(--fg-muted)] sm:block">
           {p.stack.slice(0, 4).join("  ·  ")}
         </p>
       </div>
@@ -175,7 +175,7 @@ export default function ProjectCard({ p, hasPage }: { p: Project; hasPage: boole
   );
 
   const shell =
-    "group flex flex-col overflow-hidden rounded-xl border border-[var(--line)] bg-[var(--bg-raised)] transition-colors hover:border-[var(--accent)]";
+    "project-card group flex flex-col overflow-hidden rounded-xl border border-[var(--line)] bg-[var(--bg-raised)] transition-colors hover:border-[var(--accent)]";
 
   return (
     <div className={shell}>

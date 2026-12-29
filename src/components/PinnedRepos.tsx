@@ -25,7 +25,7 @@ export default function PinnedRepos() {
         </p>
       </div>
 
-      <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="deck mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {pinned.map((o) => {
           const latest = reposOfOrg(o)
             .flatMap((r) => mergedPrs(r.prs))

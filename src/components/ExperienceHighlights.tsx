@@ -25,7 +25,7 @@ export default function ExperienceHighlights() {
         </Link>
       </div>
 
-      <div className="mt-8 grid gap-4 sm:grid-cols-2">
+      <div className="deck mt-8 grid gap-4 sm:grid-cols-2">
         {featured.map((exp, i) => (
           <Reveal key={exp.org} delay={i * 0.06}>
             <Tilt className="flex h-full flex-col justify-between rounded-2xl border border-[var(--line)] bg-[var(--bg-raised)] p-6 transition-all hover:border-[var(--accent)]/40">
@@ -49,7 +49,7 @@ export default function ExperienceHighlights() {
                 </div>
 
                 {exp.points && exp.points.length > 0 && (
-                  <ul className="mt-3.5 space-y-2 text-xs text-[var(--fg-muted)]">
+                  <ul className="mt-3.5 space-y-2 text-xs max-sm:[&>li:nth-child(n+2)]:hidden text-[var(--fg-muted)]">
                     {exp.points.slice(0, 2).map((pt, idx) => (
                       <li key={idx} className="flex items-start gap-1.5 leading-relaxed">
                         <span className="text-[var(--accent)] select-none shrink-0">›</span>

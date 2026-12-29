@@ -33,10 +33,10 @@ const PRIMARY_SOCIALS = new Set(["GitHub", "LinkedIn", "X"]);
 
 export default function Home() {
   return (
-    <main className="w-full pt-28 sm:pt-36">
+    <main className="w-full pt-24 sm:pt-36">
       {/* ---------------- 1. HERO — IDENTITY & POSITIONING ---------------- */}
       <div className="mx-auto w-full max-w-6xl px-6 sm:px-8">
-        <div className="grid gap-12 lg:grid-cols-[1.3fr_1fr] lg:items-center">
+        <div className="grid gap-8 sm:gap-12 lg:grid-cols-[1.3fr_1fr] lg:items-center">
           {/* Left Column: Core Positioning */}
           <div data-w="intro">
             <div className="inline-flex items-center gap-2 rounded-full border border-[var(--accent)]/30 bg-[var(--accent-soft)] px-3 py-1 font-mono text-xs text-[var(--accent)] font-medium">
@@ -56,7 +56,7 @@ export default function Home() {
               I build software that survives contact with production. From backend systems handling thousands of concurrent users to developer tools used beyond my own team, I enjoy taking difficult engineering problems from first principles to shipped products.
             </p>
 
-            <p className="mt-3 text-xs sm:text-sm leading-relaxed text-[var(--fg-muted)]">
+            <p className="mt-3 hidden text-sm leading-relaxed sm:block text-[var(--fg-muted)]">
               Built government platforms, contributed fixes to major open-source infrastructure (Cilium, rust-lightning, SHAP, Pixi), published distributed systems research, and shipped products used by real people. Currently pursuing Mechanical Engineering at SGSITS Indore.
             </p>
 
@@ -74,7 +74,7 @@ export default function Home() {
             </div>
 
             {/* CTAs */}
-            <div className="mt-8 flex flex-wrap items-center gap-4 text-xs sm:text-sm">
+            <div className="hero-actions mt-6 flex flex-wrap items-center gap-3 text-sm sm:mt-8 sm:gap-4">
               <button
                 type="button"
                 onClick={() => {
@@ -118,7 +118,7 @@ export default function Home() {
 
           {/* Right Column: Restrained Engineering Telemetry Visual */}
           <Reveal delay={0.1}>
-            <div data-w="telemetry-card">
+            <div data-w="telemetry-card" className="hidden sm:block">
             <Tilt className="rounded-2xl border border-[var(--line)] bg-[var(--bg-raised)] p-6 sm:p-7 shadow-2xl">
               <div className="flex items-center justify-between border-b border-[var(--line)] pb-4">
                 <div className="flex items-center gap-2 font-mono text-xs text-[var(--accent)] font-semibold">
@@ -170,12 +170,12 @@ export default function Home() {
       </div>
 
       {/* ---------------- 2. PROOF OF WORK TICKER ---------------- */}
-      <div data-w="proof-ticker" className="mt-16 w-full">
+      <div data-w="proof-ticker" className="mt-10 w-full sm:mt-16">
         <ProofMarquee />
       </div>
 
       {/* ---------------- MAIN CURATED BODY ---------------- */}
-      <div className="mx-auto w-full max-w-6xl px-6 sm:px-8 space-y-20 mt-16">
+      <div className="mx-auto w-full max-w-6xl px-6 sm:px-8 space-y-12 mt-10 sm:space-y-20 sm:mt-16">
         {/* ---------------- 3. SELECTED IMPACT ---------------- */}
         <div data-w="selected-impact">
           <SelectedImpact />

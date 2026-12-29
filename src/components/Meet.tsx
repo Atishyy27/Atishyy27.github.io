@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { experience, person } from "@/content/site";
-import { ossHeadlineText } from "@/content/oss-headline";
+import { OSS_STATS } from "@/content/oss-stats";
 import events from "@/content/meet-events.json";
 import { capture } from "@/lib/posthog";
 import { dayText, eventFor, mailTo, vcard, type MeetEvent } from "@/lib/meet";
@@ -20,7 +20,7 @@ const CONTACTS = [
 const WORK = [
   { id: "now", title: `${job.role}, ${job.org}`, line: "Testing how well speech-to-text hears real Indian speech.", href: "/about/" },
   { id: "govt", title: "Two government apps", line: "YES and SRAM, for Madhya Pradesh, on the Play Store.", href: "/projects/" },
-  { id: "oss", title: "Open source", line: `${ossHeadlineText()}.`, href: "/oss/" },
+  { id: "oss", title: "Open source", line: `${OSS_STATS.merged} merged pull requests in projects I do not own.`, href: "/oss/" },
   { id: "tools", title: "Things you can use today", line: "Chrome extensions for LeetCode and shared music, and a travel guide.", href: "/projects/" },
 ];
 
