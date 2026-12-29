@@ -89,7 +89,7 @@ export default function CitationsSection({
                 </a>
               </div>
 
-              <div className="mt-4 divide-y divide-[var(--line)]/50">
+              <div className="mt-4 divide-y divide-[var(--line)]/50 max-sm:[&>div:nth-child(n+3)]:hidden">
                 {rel.prs.map((pr) => (
                   <div key={pr.number} className="py-3 first:pt-1 last:pb-1">
                     <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1.5">

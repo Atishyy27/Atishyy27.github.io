@@ -28,6 +28,8 @@ for (const width of [320, 390]) {
       });
       console.log(`PHONE ${width} ${path} screens=${found.tall} tinyText=${found.tiny} wide=${JSON.stringify(found.wide)}`);
       if (width === 390) await page.screenshot({ path: `shots/phone${path.replace(/\//g, "-")}.jpg`, type: "jpeg", quality: 60, fullPage: true });
+      const cards = await page.locator(".project-card:visible").evaluateAll((c) => c.map((e) => Math.round(e.getBoundingClientRect().height)));
+      if (cards.length) expect(Math.max(...cards), "tallest project card").toBeLessThanOrEqual(220);
       expect(found.wide).toEqual([]);
       expect(found.tiny, "text under 12 px").toBe(0);
       if (path === "/" && width === 390) expect(found.tall, "screens to scroll on the home page").toBeLessThanOrEqual(12);

@@ -362,6 +362,7 @@ html[data-lights="flat"] *::after {
     scroll-snap-type: x mandatory;
     scrollbar-width: none;
   }
+  .deck { align-items: flex-start; }
   .deck::-webkit-scrollbar { display: none; }
   .deck > * {
     flex: 0 0 86%;
@@ -390,11 +391,13 @@ html[data-lights="flat"] *::after {
     flex-shrink: 0;
     aspect-ratio: auto;
   }
+  .project-cover img { position: absolute; inset: 0; }
   .project-cover .absolute.flex { padding: 0.75rem; justify-content: center; }
   .project-cover .absolute.flex > :first-child { display: none; }
   .project-cover .display { font-size: 1.75rem; }
   .project-cover + div { padding: 0.875rem 1rem; min-width: 0; }
   .project-blurb {
+    flex: none;
     margin-top: 0.25rem;
     display: -webkit-box;
     -webkit-box-orient: vertical;
