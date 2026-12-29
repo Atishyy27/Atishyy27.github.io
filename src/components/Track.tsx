@@ -1,91 +1,216 @@
 "use client";
 
 import { useEffect } from "react";
-import { track, analyticsEnabled } from "@/lib/analytics";
+import { usePathname } from "next/navigation";
+import { track as toSupabase } from "@/lib/analytics";
 import { capture, posthogEnabled } from "@/lib/posthog";
+import { RageTaps, Stopwatch, cleanError, mainWidget, refTag, type Box } from "@/lib/visit";
 
 /**
- * Mounts once. Measures how long each <section id> is on screen (dwell),
- * and logs link/button clicks. Sends to Supabase via the analytics lib.
+ * The visit log: where a visitor came from, how long each widget held them,
+ * what they pressed, when they went to another browser tab and came back, and
+ * what broke. scripts/visits.mjs prints it.
+ *
+ * Until 29 Dec 2026 this watched only the sections of the first page opened,
+ * and a section taller than two windows never counted. It now looks at the
+ * whole screen once a second, on every page.
+ *
+ * Never what somebody types.
  */
+const watch = new Stopwatch();
+const rage = new RageTaps();
+let page = "";
+let pageAt = 0;
+let deepest = 0;
+let step = 0;
+let lastInput = 0;
+
+const store = (kind: "localStorage" | "sessionStorage", key: string, value?: string) => {
+  try {
+    if (value !== undefined) window[kind].setItem(key, value);
+    return window[kind].getItem(key) ?? "";
+  } catch {
+    return value ?? "";
+  }
+};
+
+let visit = "";
+let from = "";
+function log(event: string, props: Record<string, unknown> = {}, now = false) {
+  capture(event, { visit, step: ++step, from, page, ...props }, now);
+}
+
+const SELECTOR = "[data-w], section[id], footer";
+const nameOf = (el: Element) => el.getAttribute("data-w") || el.id || el.tagName.toLowerCase();
+
+function boxes(): Box[] {
+  return [...document.querySelectorAll(SELECTOR)]
+    .filter((el) => !el.querySelector(SELECTOR)) // the inner one is the widget
+    .map((el) => {
+      const r = el.getBoundingClientRect();
+      return { name: nameOf(el), top: r.top, bottom: r.bottom };
+    });
+}
+
+function flush(now = false) {
+  const t = watch.take();
+  if (!t) return;
+  log("widget_time", { widgets: JSON.stringify(t.widgets), secs: t.secs, idle: t.idle }, now);
+  for (const [w, s] of Object.entries(t.widgets)) toSupabase({ type: "dwell", target: w, ms: Math.round(s * 1000) });
+}
+
+function closePage(now = false) {
+  if (!page) return;
+  flush(now);
+  log("page_left", {
+    secs: Math.round((performance.now() - pageAt) / 1000),
+    scroll_pct: deepest,
+    last_widget: watch.last,
+    order: watch.order.join(" > ").slice(0, 300),
+  }, now);
+}
+
+/** What was pressed: its own label for a control, where it goes for a link. */
+function pressed(el: HTMLElement) {
+  const box = el.closest(SELECTOR);
+  const label = el.getAttribute("data-track") || el.getAttribute("aria-label") || el.textContent?.trim().replace(/\s+/g, " ") || el.tagName;
+  return { widget: box ? nameOf(box) : "page", what: label.slice(0, 60) };
+}
+
 export default function Track() {
+  const path = usePathname() ?? "";
+
+  // Runs once for the whole visit.
   useEffect(() => {
-    // Was gated entirely on the Supabase keys, which have never been set, so
-    // this whole component did nothing. PostHog is the thing that is actually
-    // running, so each sink is now checked on its own.
-    if (!analyticsEnabled && !posthogEnabled) return;
+    if (!posthogEnabled) return;
+    const fresh = !store("sessionStorage", "aj-visit");
+    visit = store("sessionStorage", "aj-visit") || store("sessionStorage", "aj-visit", `v${crypto.randomUUID().replace(/-/g, "").slice(0, 12)}`);
+    step = Number(store("sessionStorage", "aj-step")) || 0;
+    const tag = refTag(location.search);
+    from = tag || store("localStorage", "aj-from");
+    if (tag) store("localStorage", "aj-from", tag);
+    lastInput = performance.now();
 
-    track({ type: "view", target: location.pathname });
-
-    // dwell per section
-    const enter = new Map<string, number>();
-    const dwell = new Map<string, number>();
-    const secs = Array.from(document.querySelectorAll<HTMLElement>("section[id], footer[id]"));
-
-    const io = new IntersectionObserver(
-      (entries) => {
-        const now = performance.now();
-        for (const e of entries) {
-          const id = e.target.id;
-          if (e.isIntersecting) {
-            if (!enter.has(id)) enter.set(id, now);
-          } else if (enter.has(id)) {
-            dwell.set(id, (dwell.get(id) ?? 0) + (now - enter.get(id)!));
-            enter.delete(id);
-          }
-        }
-      },
-      { threshold: 0.5 }
-    );
-    secs.forEach((s) => io.observe(s));
-
-    const flush = () => {
-      const now = performance.now();
-      for (const [id, t] of enter) {
-        dwell.set(id, (dwell.get(id) ?? 0) + (now - t));
-        enter.set(id, now);
-      }
-      for (const [id, ms] of dwell) {
-        if (ms > 800) {
-          track({ type: "dwell", target: id, ms: Math.round(ms) });
-          capture("section_dwell", { section: id, ms: Math.round(ms), page: location.pathname });
-        }
-      }
-      dwell.clear();
-    };
-
-    // clicks on links / tracked buttons
-    const onClick = (e: MouseEvent) => {
-      const el = (e.target as HTMLElement).closest("a, [data-track]") as HTMLElement | null;
-      if (!el) return;
-      const target = el.getAttribute("href") || el.getAttribute("data-track") || el.textContent?.slice(0, 40) || "?";
-      track({ type: "click", target });
-      // Mirrored into PostHog as a named event as well as autocapture, because
-      // an autocaptured click is identified by a CSS selector and this one is
-      // identified by where it goes, which is the question worth asking.
-      capture("link_click", {
-        target,
-        outbound: target.startsWith("http"),
-        page: location.pathname,
+    if (fresh) {
+      const nth = (Number(store("localStorage", "aj-visits")) || 0) + 1;
+      store("localStorage", "aj-visits", String(nth));
+      let site = "";
+      try { site = new URL(document.referrer).host; } catch { /* typed in, or hidden by the other site */ }
+      page = location.pathname;
+      log("visit_start", {
+        nth,
+        site: site === location.host ? "" : site,
+        touch: matchMedia("(pointer: coarse)").matches,
+        w: innerWidth,
+        h: innerHeight,
       });
+      page = "";
+    }
+
+    let real = Boolean(store("sessionStorage", "aj-real"));
+    const input = () => {
+      lastInput = performance.now();
+      if (real) return;
+      real = true;
+      store("sessionStorage", "aj-real", "1");
+      log("visit_real"); // a hand on it: what separates people from crawlers
+    };
+    const inputs = ["pointerdown", "keydown", "wheel", "touchmove"] as const;
+    inputs.forEach((e) => addEventListener(e, input, { passive: true, capture: true }));
+
+    let at = performance.now();
+    const second = setInterval(() => {
+      const now = performance.now();
+      const dt = Math.min((now - at) / 1000, 2); // a sleeping laptop is not a reader
+      at = now;
+      if (document.hidden) return;
+      watch.tick(mainWidget(boxes(), innerHeight), now - lastInput, dt);
+      const tall = document.documentElement.scrollHeight;
+      deepest = Math.max(deepest, Math.min(100, Math.round((100 * (scrollY + innerHeight)) / tall)));
+    }, 1000);
+    const half = setInterval(() => flush(), 30_000);
+
+    const onClick = (e: MouseEvent) => {
+      const el = (e.target as HTMLElement).closest?.("a, button, summary, [data-track], [role=button]") as HTMLElement | null;
+      if (!el) return;
+      const p = pressed(el);
+      if (rage.tap(p.widget + p.what, performance.now())) log("rage_tap", p);
+      const href = el.getAttribute("href");
+      if (!href) {
+        log("control_click", { ...p, on: el.getAttribute("aria-pressed") });
+        return;
+      }
+      const outbound = /^https?:/.test(href) && !href.startsWith(location.origin);
+      toSupabase({ type: "click", target: href });
+      log("link_click", { ...p, target: href.slice(0, 200), outbound }, outbound || href.endsWith(".pdf") || href.startsWith("mailto:"));
     };
     document.addEventListener("click", onClick, { capture: true });
 
-    const onHide = () => document.visibilityState === "hidden" && flush();
-    document.addEventListener("visibilitychange", onHide);
-    window.addEventListener("pagehide", flush);
+    let awayAt = 0;
+    let closed = false;
+    const onVisible = () => {
+      if (document.hidden) {
+        awayAt = performance.now();
+        flush(true);
+        log("tab_away", { widget: watch.last }, true);
+      } else if (awayAt) {
+        log("tab_back", { away_secs: Math.round((performance.now() - awayAt) / 1000), widget: watch.last });
+        awayAt = 0;
+        lastInput = performance.now();
+      }
+      store("sessionStorage", "aj-step", String(step));
+    };
+    const onHide = () => {
+      if (!closed) closePage(true);
+      closed = true;
+      store("sessionStorage", "aj-step", String(step));
+    };
+    const onShow = () => { closed = false; };
+    document.addEventListener("visibilitychange", onVisible);
+    addEventListener("pagehide", onHide);
+    addEventListener("pageshow", onShow);
 
-    const interval = setInterval(flush, 20000); // periodic flush for long sessions
+    const seen = new Set<string>();
+    const broke = (kind: string, message: string, source?: string, line?: number) => {
+      const c = cleanError(message, source, line);
+      if (!c || seen.has(c.msg + c.at) || seen.size >= 8) return;
+      seen.add(c.msg + c.at);
+      log("site_error", { kind, ...c, widget: watch.last });
+    };
+    const onError = (e: ErrorEvent) => {
+      const el = e.target as HTMLElement | null;
+      if (el && el !== (window as unknown) && el.tagName) broke("file", `${el.tagName.toLowerCase()} did not load`, el.getAttribute("src") ?? el.getAttribute("href") ?? "");
+      else broke("error", e.message, e.filename, e.lineno);
+    };
+    const onReject = (e: PromiseRejectionEvent) => broke("promise", String((e.reason as Error)?.message ?? e.reason));
+    addEventListener("error", onError, true);
+    addEventListener("unhandledrejection", onReject);
 
     return () => {
-      flush();
-      io.disconnect();
-      document.removeEventListener("click", onClick, { capture: true } as EventListenerOptions);
-      document.removeEventListener("visibilitychange", onHide);
-      window.removeEventListener("pagehide", flush);
-      clearInterval(interval);
+      clearInterval(second);
+      clearInterval(half);
+      inputs.forEach((e) => removeEventListener(e, input, { capture: true }));
+      document.removeEventListener("click", onClick, { capture: true });
+      document.removeEventListener("visibilitychange", onVisible);
+      removeEventListener("pagehide", onHide);
+      removeEventListener("pageshow", onShow);
+      removeEventListener("error", onError, true);
+      removeEventListener("unhandledrejection", onReject);
     };
   }, []);
+
+  // Runs again on every page, including the ones opened without a reload.
+  useEffect(() => {
+    if (!posthogEnabled || !path || path === page) return;
+    const prev = page;
+    closePage();
+    page = path;
+    pageAt = performance.now();
+    deepest = 0;
+    watch.newPage();
+    log("page_open", { prev });
+    toSupabase({ type: "view", target: path });
+  }, [path]);
 
   return null;
 }

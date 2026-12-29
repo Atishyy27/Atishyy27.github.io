@@ -13,6 +13,7 @@ export default function Colophon() {
     <footer className="mx-auto w-full max-w-[var(--measure)] px-6 pb-16 pt-20 sm:px-8">
       <div className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 border-t border-[var(--line)] pt-6 text-[length:var(--step-small)] text-[var(--fg-muted)]">
         <span>Built {BUILT}</span>
+        <span>This site counts visits, time on each part and clicks, never what you type.</span>
         <span>
           Next.js, static export, GitHub Pages ·{" "}
           <a

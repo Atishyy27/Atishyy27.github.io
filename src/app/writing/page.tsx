@@ -42,8 +42,10 @@ export default function Writing() {
           title="Writing & Research"
           kicker={`${journal.length} essays, research investigations, and ${log.length} build-log notes. Each one explores architectural design, failure points, and systems verification.`}
         />
-        <ResearchPapersSection />
-        <div className="mt-14">
+        <div data-w="research-papers">
+          <ResearchPapersSection />
+        </div>
+        <div data-w="writing-feed" className="mt-14">
           <WritingFeed journal={journal} />
         </div>
       </Wrap>

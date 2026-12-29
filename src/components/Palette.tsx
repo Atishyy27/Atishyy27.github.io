@@ -22,6 +22,7 @@ import {
 import { allProjects, pagedProjects } from "@/content/projects";
 import { oss } from "@/content/oss";
 import { setLights } from "@/lib/lights";
+import { capture } from "@/lib/posthog";
 
 type Item = {
   id: string;
@@ -180,6 +181,14 @@ export default function Palette({
 
   const close = useCallback(() => { setShow(false); setQ(""); }, []);
 
+  useEffect(() => { if (show) capture("search_open"); }, [show]);
+  const pick = useCallback((it: Item) => {
+    // What was opened, not what was typed.
+    capture("search_pick", { group: it.group, item: it.label.slice(0, 60), typed: q.trim().length });
+    close();
+    it.run();
+  }, [close, q]);
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
@@ -194,12 +203,12 @@ export default function Palette({
       else if (e.key === "Enter") {
         e.preventDefault();
         const hit = results[sel];
-        if (hit) { close(); hit.run(); }
+        if (hit) pick(hit);
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [show, results, sel, close]);
+  }, [show, results, sel, close, pick]);
 
   // keep the highlighted row in view when arrowing past the fold
   useEffect(() => {
@@ -253,7 +262,7 @@ export default function Palette({
                   key={it.id}
                   data-i={i}
                   onMouseEnter={() => setSel(i)}
-                  onClick={() => { close(); it.run(); }}
+                  onClick={() => pick(it)}
                   className={`flex w-full items-center gap-3 px-5 py-2.5 text-left text-sm transition-colors ${
                     i === sel ? "bg-[var(--accent-soft)] text-[var(--accent)]" : "text-[var(--fg)]"
                   }`}

@@ -1,5 +1,6 @@
 "use client";
 
+import { capture } from "@/lib/posthog";
 import { useEffect, useRef, useState } from "react";
 import { proof } from "@/content/site";
 import {
@@ -32,6 +33,8 @@ const SUGGESTIONS = [
   "ls",
 ];
 
+const COMMANDS = new Set(["help", "whoami", "about", "ls", "projects", "open", "oss", "stats", "resume", "contact", "email", "social", "sudo", "clear", "hi", "hello"]);
+
 export default function Terminal() {
   const [lines, setLines] = useState<Line[]>(BANNER.map((text) => ({ t: "sys", text })));
   const [val, setVal] = useState("");
@@ -63,12 +66,23 @@ export default function Terminal() {
   async function runAsk(arg: string) {
     if (!arg) { push({ t: "out", text: "usage: ask <question>, e.g. ask have you worked in java" }); return; }
     setBusy(true);
+    const began = performance.now();
     push({ t: "think", text: "booting model…" });
     try {
       const { text, sources } = await ragAnswer(arg, (s) => replaceLast({ t: "think", text: `${s}…` }));
       replaceLast({ t: "out", text });
+      // Whether it answered and how fast. The question itself only if it is one of our own buttons.
+      capture("ask", {
+        id: `q${Math.random().toString(36).slice(2, 10)}`,
+        found: sources.length,
+        ms: Math.round(performance.now() - began),
+        words: arg.split(/\s+/).length,
+        answer: sources[0]?.label ?? "",
+        button: SUGGESTIONS.includes(`ask ${arg}`) ? arg : "",
+      });
       sources.forEach((s) => s.href && push({ t: "link", text: `↳ ${s.label}`, href: s.href }));
     } catch {
+      capture("ask", { found: 0, failed: true });
       replaceLast({ t: "out", text: "the model couldn't load here. try `ls` or ask me by email." });
     } finally {
       setBusy(false);
@@ -85,6 +99,7 @@ export default function Terminal() {
     const [name, ...rest] = cmd.split(/\s+/);
     const arg = rest.join(" ");
 
+    if (name.toLowerCase() !== "ask") capture("terminal_command", { name: COMMANDS.has(name.toLowerCase()) ? name.toLowerCase() : "unknown" });
     switch (name.toLowerCase()) {
       case "help":
         push({ t: "out", text: "help  whoami  about  ls  open <name>  oss  stats  resume  contact  social  ask <q>  clear" });
@@ -163,7 +178,7 @@ export default function Terminal() {
         <span className="h-3 w-3 rounded-full bg-[#27c93f]" />
         <span className="ml-2 text-xs text-[var(--fg-muted)]">atishay@portfolio ~ %</span>
       </div>
-      <div ref={scroller} className="h-72 space-y-1 overflow-y-auto px-4 py-4">
+      <div ref={scroller} className="ph-no-capture h-72 space-y-1 overflow-y-auto px-4 py-4">
         {lines.map((l, i) =>
           l.t === "in" ? (
             <div key={i} className="flex gap-2">

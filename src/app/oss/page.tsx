@@ -31,7 +31,7 @@ export default function Oss() {
         Every row links to GitHub.
       </p>
 
-      <div className="mt-12 border-t border-[var(--line)] pt-6">
+      <div data-w="oss-totals" className="mt-12 border-t border-[var(--line)] pt-6">
         <p className="flex items-baseline gap-3">
           <span data-oss-count="contributions" className="text-5xl font-medium tabular-nums tracking-tight sm:text-6xl">
             {OSS_STATS.contributions}
@@ -62,16 +62,22 @@ export default function Oss() {
       </p>
 
       {/* 1. Scorecard with dynamic metrics & monthly chart */}
-      <OssScorecard />
+      <div data-w="oss-scorecard">
+        <OssScorecard />
+      </div>
 
       {/* 2. Top Pinned Highlights */}
-      <PinnedRepos />
+      <div data-w="pinned-repos">
+        <PinnedRepos />
+      </div>
 
       {/* 3. Citations in Production Releases */}
-      <CitationsSection />
+      <div data-w="release-citations">
+        <CitationsSection />
+      </div>
 
       {/* 4. Contribution Tiers (Prominent, above repo tables) */}
-      <section className="mt-20 border-t border-[var(--line)] pt-12">
+      <section data-w="oss-tiers" className="mt-20 border-t border-[var(--line)] pt-12">
         <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
           <h2 className="text-[length:var(--step-h2)] font-medium">Contribution tiers</h2>
           <Link href="/oss/tier-game/" className="text-xs font-mono text-[var(--accent)] hover:underline">
@@ -88,7 +94,7 @@ export default function Oss() {
       </section>
 
       {/* 5. Merged Over Time Timeline */}
-      <section className="mt-20 border-t border-[var(--line)] pt-12">
+      <section data-w="oss-timeline" className="mt-20 border-t border-[var(--line)] pt-12">
         <h2 className="text-[length:var(--step-h2)] font-medium">Merged over time</h2>
         <p className="mt-3 max-w-prose text-[length:var(--step-small)] leading-relaxed text-[var(--fg-muted)]">
           Each dot is one merged pull request on the day it landed, grouped by organisation.
@@ -99,7 +105,7 @@ export default function Oss() {
       </section>
 
       {/* 6. Current Work / Grant */}
-      <section className="mt-20 border-t border-[var(--line)] pt-12">
+      <section data-w="oss-current-work" className="mt-20 border-t border-[var(--line)] pt-12">
         <div className="flex flex-wrap items-baseline gap-x-4 gap-y-2">
           <h2 className="text-[length:var(--step-h2)] font-medium">{currentWork.title}</h2>
           <span className="font-mono text-[10px] tracking-[0.12em] text-[var(--fg-muted)] uppercase">
@@ -116,10 +122,12 @@ export default function Oss() {
       </section>
 
       {/* 8. Every organisation, with search, filters and pagination */}
-      <UnifiedOssOrgs orgs={orgRows()} />
+      <div data-w="oss-orgs">
+        <UnifiedOssOrgs orgs={orgRows()} />
+      </div>
 
       {/* 9. Repository 3D Sphere */}
-      <div className="mt-24 border-t border-[var(--line)] pt-12">
+      <div data-w="repo-sphere" className="mt-24 border-t border-[var(--line)] pt-12">
         <h2 className="text-[length:var(--step-h2)] font-medium">Repository Sphere</h2>
         <p className="mt-2 max-w-prose text-[length:var(--step-small)] text-[var(--fg-muted)]">
           Interactive WebGL sphere mapping every repository with a merged or open pull request.

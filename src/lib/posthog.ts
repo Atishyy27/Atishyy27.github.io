@@ -26,18 +26,22 @@
 const KEY = process.env.NEXT_PUBLIC_POSTHOG_KEY;
 const HOST = process.env.NEXT_PUBLIC_POSTHOG_HOST || "https://us.i.posthog.com";
 
+/** Which build a visitor had, so a new error can be tied to a change. */
+const RELEASE = (process.env.NEXT_PUBLIC_COMMIT ?? "dev").slice(0, 7);
+
 export const posthogEnabled = Boolean(KEY);
 
 type Client = {
   init: (key: string, opts: Record<string, unknown>) => void;
-  capture: (event: string, props?: Record<string, unknown>) => void;
+  capture: (event: string, props?: Record<string, unknown>, opts?: Record<string, unknown>) => void;
+  register: (props: Record<string, unknown>) => void;
 };
 
 let client: Client | null = null;
 let starting: Promise<Client | null> | null = null;
 
 /** Queued until the chunk arrives, so a click in the first second is not lost. */
-const pending: [string, Record<string, unknown> | undefined][] = [];
+const pending: [string, Record<string, unknown>][] = [];
 
 export function startPosthog(): Promise<Client | null> {
   if (!KEY || isMe()) return Promise.resolve(null);
@@ -65,6 +69,7 @@ export function startPosthog(): Promise<Client | null> {
         persistence: "localStorage",
       });
       client = posthog as unknown as Client;
+      client.register({ release: RELEASE });
       for (const [event, props] of pending.splice(0)) client.capture(event, props);
       return client;
     })
@@ -85,11 +90,13 @@ function isMe(): boolean {
 }
 
 /** Safe everywhere: a no-op when there is no key, queued before the chunk lands. */
-export function capture(event: string, props?: Record<string, unknown>) {
+export function capture(event: string, props?: Record<string, unknown>, now = false) {
   if (!KEY || isMe()) return;
-  if (client) client.capture(event, props);
+  const all = { ...props, release: RELEASE };
+  // `now` is for the last moments of a page: the browser itself delivers it.
+  if (client) client.capture(event, all, now ? { send_instantly: true, transport: "sendBeacon" } : undefined);
   else {
-    pending.push([event, props]);
+    pending.push([event, all]);
     void startPosthog();
   }
 }

@@ -42,17 +42,21 @@ export default function ProjectsIndex() {
       </p>
 
       {/* Interactive in-browser live window replacing the duplicate store shelf */}
-      <section className="mt-12">
+      <section data-w="app-preview" className="mt-12">
         <InBrowserPreview />
       </section>
 
-      <LiveDemos demos={demos} />
+      <div data-w="live-demos">
+        <LiveDemos demos={demos} />
+      </div>
 
-      <ProjectExplorer
-        projects={allProjects}
-        paged={pagedProjects.map((p) => p.slug)}
-        otherHackathons={otherHackathons}
-      />
+      <div data-w="project-list">
+        <ProjectExplorer
+          projects={allProjects}
+          paged={pagedProjects.map((p) => p.slug)}
+          otherHackathons={otherHackathons}
+        />
+      </div>
 
       <p className="mt-12 text-[length:var(--step-small)] text-[var(--fg-muted)]">
         Every card links to the artifact itself where one exists. Nothing here is a

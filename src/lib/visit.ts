@@ -1,0 +1,91 @@
+/**
+ * The rules of the visit log. No browser in here, so they can be tested.
+ *
+ * One visit is one browser tab. Each second on screen goes to the one widget
+ * that fills most of the window, so the widget times add up to the time spent
+ * on the page.
+ */
+
+/** No tap, key or scroll for this long, and the time counts as idle. */
+export const IDLE_AFTER_MS = 60_000;
+
+export type Box = { name: string; top: number; bottom: number };
+
+/** The widget filling most of the window, or "page" when none of them does. */
+export function mainWidget(boxes: Box[], viewport: number): string {
+  let best = "page";
+  let most = 0;
+  for (const b of boxes) {
+    const seen = Math.min(b.bottom, viewport) - Math.max(b.top, 0);
+    const height = b.bottom - b.top;
+    if (height <= 0 || seen <= most) continue;
+    if (seen < viewport * 0.2 && seen < height * 0.6) continue;
+    most = seen;
+    best = b.name;
+  }
+  return best;
+}
+
+/** Seconds per widget since the last take(). */
+export class Stopwatch {
+  private secs: Record<string, number> = {};
+  private idle = 0;
+  last = "page";
+  /** Widgets in the order they were first looked at on this page. */
+  order: string[] = [];
+
+  tick(widget: string, sinceInputMs: number, dt = 1) {
+    if (sinceInputMs > IDLE_AFTER_MS) {
+      this.idle += dt;
+      return;
+    }
+    this.last = widget;
+    if (!this.order.includes(widget)) this.order.push(widget);
+    this.secs[widget] = (this.secs[widget] ?? 0) + dt;
+  }
+
+  take(): { widgets: Record<string, number>; secs: number; idle: number } | null {
+    const round = (n: number) => Math.round(n * 10) / 10;
+    const widgets = Object.fromEntries(Object.entries(this.secs).map(([k, v]) => [k, round(v)]));
+    const secs = round(Object.values(this.secs).reduce((a, b) => a + b, 0));
+    const idle = round(this.idle);
+    this.secs = {};
+    this.idle = 0;
+    return secs || idle ? { widgets, secs, idle } : null;
+  }
+
+  newPage() {
+    this.last = "page";
+    this.order = [];
+  }
+}
+
+/** The tag on a link he shared, ?ref=acme. Anything that is not a plain word is dropped. */
+export function refTag(search: string): string {
+  const tag = new URLSearchParams(search).get("ref") ?? "";
+  return /^[a-z0-9-]{1,32}$/i.test(tag) ? tag.toLowerCase() : "";
+}
+
+/** An error without the parts that could carry someone's data, or null when it is not ours. */
+export function cleanError(message: string, source = "", line = 0): { msg: string; at: string } | null {
+  if (!message || message === "Script error." || /(chrome|moz|safari-web)-extension:/.test(message + source)) return null;
+  const msg = message
+    .replace(/https?:\/\/[^\s"')]+/g, "[link]")
+    .replace(/\S+@\S+\.\S+/g, "[mail]")
+    .replace(/\d{3,}/g, "#")
+    .slice(0, 160);
+  const file = source.split(/[?#]/)[0].split("/").pop() ?? "";
+  return { msg, at: file ? `${file}:${line}` : "" };
+}
+
+/** True on the fourth quick tap in a row on the same thing: it is not answering. */
+export class RageTaps {
+  private name = "";
+  private times: number[] = [];
+  tap(name: string, at: number): boolean {
+    if (name !== this.name) this.times = [];
+    this.name = name;
+    this.times = [...this.times.filter((t) => at - t < 2000), at];
+    return this.times.length === 4;
+  }
+}

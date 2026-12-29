@@ -38,7 +38,7 @@ export default function Home() {
       <div className="mx-auto w-full max-w-6xl px-6 sm:px-8">
         <div className="grid gap-12 lg:grid-cols-[1.3fr_1fr] lg:items-center">
           {/* Left Column: Core Positioning */}
-          <div>
+          <div data-w="intro">
             <div className="inline-flex items-center gap-2 rounded-full border border-[var(--accent)]/30 bg-[var(--accent-soft)] px-3 py-1 font-mono text-xs text-[var(--accent)] font-medium">
               <span className="h-1.5 w-1.5 rounded-full bg-[var(--accent)] animate-pulse" />
               Systems Engineer · Product Builder · Open Source
@@ -118,6 +118,7 @@ export default function Home() {
 
           {/* Right Column: Restrained Engineering Telemetry Visual */}
           <Reveal delay={0.1}>
+            <div data-w="telemetry-card">
             <Tilt className="rounded-2xl border border-[var(--line)] bg-[var(--bg-raised)] p-6 sm:p-7 shadow-2xl">
               <div className="flex items-center justify-between border-b border-[var(--line)] pb-4">
                 <div className="flex items-center gap-2 font-mono text-xs text-[var(--accent)] font-semibold">
@@ -163,36 +164,47 @@ export default function Home() {
                 <span className="text-[#3fb950]">● LIVE</span>
               </div>
             </Tilt>
+            </div>
           </Reveal>
         </div>
       </div>
 
       {/* ---------------- 2. PROOF OF WORK TICKER ---------------- */}
-      <div className="mt-16 w-full">
+      <div data-w="proof-ticker" className="mt-16 w-full">
         <ProofMarquee />
       </div>
 
       {/* ---------------- MAIN CURATED BODY ---------------- */}
       <div className="mx-auto w-full max-w-6xl px-6 sm:px-8 space-y-20 mt-16">
         {/* ---------------- 3. SELECTED IMPACT ---------------- */}
-        <SelectedImpact />
+        <div data-w="selected-impact">
+          <SelectedImpact />
+        </div>
 
         {/* ---------------- 4. FEATURED CASE STUDIES ---------------- */}
-        <div id="case-studies">
+        <div id="case-studies" data-w="case-studies">
           <FeaturedCaseStudies />
         </div>
 
         {/* ---------------- 5. ENGINEERING IN THE OPEN ---------------- */}
-        <CitationsSection initialLimit={4} className="border-t border-[var(--line)] pt-16" />
+        <div data-w="release-citations">
+          <CitationsSection initialLimit={4} className="border-t border-[var(--line)] pt-16" />
+        </div>
 
         {/* ---------------- 6. SYSTEMS RESEARCH ---------------- */}
-        <HomeResearchCards />
+        <div data-w="research">
+          <HomeResearchCards />
+        </div>
 
         {/* ---------------- 7. PROFESSIONAL EXPERIENCE ---------------- */}
-        <ExperienceHighlights />
+        <div data-w="experience">
+          <ExperienceHighlights />
+        </div>
 
         {/* ---------------- 8. ENGINEERING PHILOSOPHY ---------------- */}
-        <EngineeringPhilosophy />
+        <div data-w="philosophy">
+          <EngineeringPhilosophy />
+        </div>
 
         {/* ---------------- 9. THE 5 INSTALLABLES RIGHT NOW ---------------- */}
         <div className="border-t border-[var(--line)] pt-16">
@@ -216,10 +228,10 @@ export default function Home() {
             </Link>
           </div>
 
-          <div className="mt-8">
+          <div data-w="live-counts" className="mt-8">
             <LiveCounts />
           </div>
-          <div className="mt-6">
+          <div data-w="year-heatmap" className="mt-6">
             <UnifiedHeatmap />
           </div>
         </section>
@@ -240,7 +252,7 @@ export default function Home() {
               </p>
             </div>
           </div>
-          <div className="mt-6">
+          <div data-w="project-graph" className="mt-6">
             <ProjectGraphMount />
           </div>
         </div>
@@ -252,7 +264,7 @@ export default function Home() {
           </span>
           <h2 className="mt-2 text-2xl sm:text-3xl font-medium tracking-tight">Explore the full archive</h2>
           
-          <div className="mt-8 grid gap-2">
+          <div data-w="directory" className="mt-8 grid gap-2">
             {INDEX.map(([label, href, desc]) => (
               <Link key={href} href={href} className="row group">
                 <span className="row-kind" />
@@ -266,7 +278,7 @@ export default function Home() {
           </div>
 
           {/* Strong Closing Contact Banner */}
-          <div className="mt-16 rounded-2xl border border-[var(--accent)]/40 bg-[var(--accent-soft)] p-8 sm:p-12 text-center">
+          <div data-w="contact-banner" className="mt-16 rounded-2xl border border-[var(--accent)]/40 bg-[var(--accent-soft)] p-8 sm:p-12 text-center">
             <span className="font-mono text-xs uppercase tracking-widest text-[var(--accent)] font-semibold">
               HAVE AN INTERESTING ENGINEERING PROBLEM?
             </span>
