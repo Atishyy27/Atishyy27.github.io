@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { experience, person } from "@/content/site";
 import { OSS_STATS } from "@/content/oss-stats";
 import events from "@/content/meet-events.json";
+import { BOOKING_URL } from "@/lib/booking";
 import { capture } from "@/lib/posthog";
 import { dayText, eventFor, mailTo, vcard, type MeetEvent } from "@/lib/meet";
 
@@ -16,9 +17,6 @@ const CONTACTS = [
   { id: "x", label: "X", href: social("X") },
   { id: "resume", label: "Résumé", href: person.resumeHref },
 ];
-
-// The public booking link. The direct one is for people he gives it to himself.
-const CALL = "https://cal.boardy.ai/atishyy27";
 
 const WORK = [
   { id: "now", title: `${job.role}, ${job.org}`, line: "Testing how well speech-to-text hears real Indian speech.", href: "/about/" },
@@ -104,17 +102,16 @@ export default function Meet() {
             </a>
           ))}
         </div>
-        <a
-          href={CALL}
-          target="_blank"
-          rel="noopener noreferrer"
-          data-track="meet:call"
-          onClick={() => tapped("call")}
-          className={`block px-4 py-3 text-center active:bg-[var(--accent-soft)] ${CARD}`}
-        >
-          <span className="block text-base font-medium">Book a call with me</span>
-          <span className="mt-0.5 block text-sm text-[var(--fg-muted)]">Boardy, an AI, sets it up by text and asks for your number.</span>
-        </a>
+        {BOOKING_URL ? (
+          <a
+            href={`/meet/book/${ev ? `?e=${ev.slug}` : ""}`}
+            data-track="meet:book"
+            onClick={() => tapped("book")}
+            className={`flex min-h-14 items-center justify-center text-base font-medium active:bg-[var(--accent-soft)] ${CARD}`}
+          >
+            Book a call with me
+          </a>
+        ) : null}
       </div>
 
       <div data-w="meet-work" className="mt-10">

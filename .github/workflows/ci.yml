@@ -73,6 +73,7 @@ jobs:
           NEXT_PUBLIC_WEB3FORMS_KEY: ci-test-key
           # Not a real project: the test answers PostHog itself.
           NEXT_PUBLIC_POSTHOG_KEY: phc_ci_test_key
+          NEXT_PUBLIC_BOOKING_URL: https://booking.test/exec
       - run: npx playwright install --with-deps chromium
       - run: npx playwright test
       - uses: actions/upload-artifact@v4

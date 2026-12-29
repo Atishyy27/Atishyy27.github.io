@@ -92,6 +92,7 @@ const SITEMAP_EXCLUDE = [
   "/log/",              // redirect stubs: /journal, /log and /archive became
   "/archive/",          // one /writing feed on 22 Oct 2026
   "/journal/",
+  "/meet/book/",        // reached from /meet once booking is on
   "/goodbye/leetcode-analytics/", // opened by Chrome after an uninstall, noindex
 ];
 
