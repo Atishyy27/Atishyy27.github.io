@@ -41,7 +41,7 @@ let client: Client | null = null;
 let starting: Promise<Client | null> | null = null;
 
 /** Queued until the chunk arrives, so a click in the first second is not lost. */
-const pending: [string, Record<string, unknown>][] = [];
+const pending: [string, Record<string, unknown>, Record<string, unknown>][] = [];
 
 export function startPosthog(): Promise<Client | null> {
   if (!KEY || isMe()) return Promise.resolve(null);
@@ -70,7 +70,7 @@ export function startPosthog(): Promise<Client | null> {
       });
       client = posthog as unknown as Client;
       client.register({ release: RELEASE });
-      for (const [event, props] of pending.splice(0)) client.capture(event, props);
+      for (const [event, props, opts] of pending.splice(0)) client.capture(event, props, opts);
       return client;
     })
     .catch(() => null);
@@ -90,13 +90,17 @@ function isMe(): boolean {
 }
 
 /** Safe everywhere: a no-op when there is no key, queued before the chunk lands. */
-export function capture(event: string, props?: Record<string, unknown>, now = false) {
+/** Which visit this is. Track.tsx fills it, so the ask box and search land in the same story. */
+export const visitInfo: Record<string, unknown> = {};
+
+export function capture(event: string, props?: Record<string, unknown>, now = false, at?: Date) {
   if (!KEY || isMe()) return;
-  const all = { ...props, release: RELEASE };
+  const all = { ...visitInfo, release: RELEASE, ...props };
   // `now` is for the last moments of a page: the browser itself delivers it.
-  if (client) client.capture(event, all, now ? { send_instantly: true, transport: "sendBeacon" } : undefined);
+  const opts = { ...(now ? { send_instantly: true, transport: "sendBeacon" } : {}), ...(at ? { timestamp: at } : {}) };
+  if (client) client.capture(event, all, opts);
   else {
-    pending.push([event, all]);
+    pending.push([event, all, opts]);
     void startPosthog();
   }
 }

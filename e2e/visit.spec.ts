@@ -85,7 +85,10 @@ test("a visit is one story: who, which widget, how long, what was pressed", asyn
   const seen = new Map(evs.filter((e) => e.properties.step).map((e) => [JSON.stringify([e.event, e.properties.step]), Number(e.properties.step)]));
   const steps = [...seen.values()];
   expect(new Set(steps).size, "no step number is used twice").toBe(steps.length);
-  expect(names(evs)).toContain("page_left");
+  // Leaving by a full page load, with the beacon lost on the way: the next page must still tell.
+  const resent = evs.filter((e) => e.properties.resent && e.properties.page === "/writing/").map((e) => e.event);
+  expect(resent).toContain("page_hidden");
+  expect(resent).toContain("widget_time");
 });
 
 test("going to another browser tab and back is logged with the time away", async ({ page }) => {
@@ -101,7 +104,7 @@ test("going to another browser tab and back is logged with the time away", async
   await page.waitForTimeout(2200);
   await hide(false);
   await expect.poll(async () => { await beacons(page); return names(evs); }, { timeout: 15_000 }).toContain("tab_back");
-  expect(names(evs)).toContain("tab_away");
+  expect(names(evs)).toContain("page_hidden");
   expect(Number(first(evs, "tab_back").away_secs)).toBeGreaterThanOrEqual(2);
 });
 
@@ -116,6 +119,7 @@ test("the ask box logs whether it answered, never the question", async ({ page }
   await page.locator("#terminal").getByText("mypasswordcommand").first().click();
   await expect.poll(() => names(evs), { timeout: 15_000 }).toContain("terminal_command");
   expect(first(evs, "ask")).toMatchObject({ words: 6, button: "" });
+  expect(first(evs, "ask").visit).toBe(first(evs, "visit_start").visit);
   expect(first(evs, "terminal_command")).toMatchObject({ name: "unknown" });
   await page.waitForTimeout(3500);
   expect(JSON.stringify(evs)).not.toMatch(/zebrasecret|mypasswordcommand/);

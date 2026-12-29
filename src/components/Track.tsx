@@ -3,12 +3,12 @@
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { track as toSupabase } from "@/lib/analytics";
-import { capture, posthogEnabled } from "@/lib/posthog";
+import { capture, posthogEnabled, visitInfo } from "@/lib/posthog";
 import { RageTaps, Stopwatch, cleanError, mainWidget, refTag, withSource, type Box } from "@/lib/visit";
 
 /**
  * The visit log: where a visitor came from, how long each widget held them,
- * what they pressed, when they went to another browser tab and came back, and
+ * what they pressed, when they left the tab and came back, and
  * what broke. scripts/visits.mjs prints it.
  *
  * Until 29 Dec 2026 this watched only the sections of the first page opened,
@@ -37,7 +37,23 @@ const store = (kind: "localStorage" | "sessionStorage", key: string, value?: str
 let visit = "";
 let from = "";
 function log(event: string, props: Record<string, unknown> = {}, now = false) {
-  capture(event, { visit, step: ++step, from, page, ...props }, now);
+  const all = { visit, step: ++step, from, page, ...props };
+  capture(event, all, now);
+  if (!now) return;
+  // What is sent while a page closes does not always arrive (measured on the live site, 29 Dec 2026).
+  // It is kept here too and sent again by the next page. scripts/visits.mjs drops the second copy by its step.
+  try {
+    const kept = JSON.parse(store("localStorage", "aj-outbox") || "[]") as unknown[];
+    store("localStorage", "aj-outbox", JSON.stringify([...kept.slice(-19), [event, all, Date.now()]]));
+  } catch { /* storage is off or full */ }
+}
+
+function sendKept() {
+  try {
+    const kept = JSON.parse(store("localStorage", "aj-outbox") || "[]") as [string, Record<string, unknown>, number][];
+    store("localStorage", "aj-outbox", "[]");
+    for (const [event, props, at] of kept) capture(event, { ...props, resent: true }, false, new Date(at));
+  } catch { /* nothing kept */ }
 }
 
 const SELECTOR = "[data-w], section[id], footer";
@@ -59,10 +75,11 @@ function flush(now = false) {
   for (const [w, s] of Object.entries(t.widgets)) toSupabase({ type: "dwell", target: w, ms: Math.round(s * 1000) });
 }
 
-function closePage(now = false) {
+/** "page_left" for a move inside the site, "page_hidden" when it may be the last we hear. */
+function closePage(event: "page_left" | "page_hidden", now = false) {
   if (!page) return;
   flush(now);
-  log("page_left", {
+  log(event, {
     secs: Math.round((performance.now() - pageAt) / 1000),
     scroll_pct: deepest,
     last_widget: watch.last,
@@ -90,6 +107,8 @@ export default function Track() {
     from = tag || store("localStorage", "aj-from");
     if (tag) store("localStorage", "aj-from", tag);
     lastInput = performance.now();
+    Object.assign(visitInfo, { visit, from });
+    sendKept();
 
     if (fresh) {
       const nth = (Number(store("localStorage", "aj-visits")) || 0) + 1;
@@ -128,7 +147,7 @@ export default function Track() {
       const tall = document.documentElement.scrollHeight;
       deepest = Math.max(deepest, Math.min(100, Math.round((100 * (scrollY + innerHeight)) / tall)));
     }, 1000);
-    const half = setInterval(() => flush(), 30_000);
+    const half = setInterval(() => flush(), 10_000);
 
     const onClick = (e: MouseEvent) => {
       const el = (e.target as HTMLElement).closest?.("a, button, summary, [data-track], [role=button]") as HTMLElement | null;
@@ -160,17 +179,18 @@ export default function Track() {
     const onVisible = () => {
       if (document.hidden) {
         awayAt = performance.now();
-        flush(true);
-        log("tab_away", { widget: watch.last }, true);
+        closePage("page_hidden", true);
+        closed = true;
       } else if (awayAt) {
         log("tab_back", { away_secs: Math.round((performance.now() - awayAt) / 1000), widget: watch.last });
         awayAt = 0;
+        closed = false;
         lastInput = performance.now();
       }
       store("sessionStorage", "aj-step", String(step));
     };
     const onHide = () => {
-      if (!closed) closePage(true);
+      if (!closed) closePage("page_hidden", true);
       closed = true;
       store("sessionStorage", "aj-step", String(step));
     };
@@ -213,7 +233,7 @@ export default function Track() {
   useEffect(() => {
     if (!posthogEnabled || !path || path === page) return;
     const prev = page;
-    closePage();
+    closePage("page_left");
     page = path;
     pageAt = performance.now();
     deepest = 0;

@@ -4,6 +4,9 @@ import Link from "next/link";
 import { ACTIVITY } from "@/content/activity";
 import { ossHeadline } from "@/content/oss-headline";
 import issues from "@/content/oss-issues.json";
+import { listings } from "@/content/store";
+
+const leetcodeUsers = parseInt(listings[0].users ?? "0", 10);
 
 interface ProofItem {
   label: string;
@@ -22,7 +25,7 @@ const PROOF_ITEMS: ProofItem[] = [
     href: "https://play.google.com/store/apps/details?id=in.gov.mp.shree.yes",
   },
   {
-    label: "223 Active Users",
+    label: `${leetcodeUsers} active users`,
     detail: "LeetCode Analytics",
     tag: "Chrome Store",
     color: "#ffa116",
@@ -100,7 +103,7 @@ export default function ProofMarquee() {
     <div className="relative w-full overflow-hidden border-y border-[var(--line)] bg-[var(--bg-raised)]/60 py-3 backdrop-blur-sm">
       {/* Screen-reader-only accessible summary to avoid duplicate auditory content */}
       <div className="sr-only">
-        Key engineering highlights: 500+ Android installs, 223 Chrome users, {ossHeadline.contributions} open-source {ossHeadline.noun}, {ossHeadline.counts}, {ossHeadline.orgs}, 
+        Key engineering highlights: 500+ Android installs, {leetcodeUsers} Chrome users, {ossHeadline.contributions} open-source {ossHeadline.noun}, {ossHeadline.counts}, {ossHeadline.orgs}, 
         production citations in Cilium, SHAP, and Pixi, 94.2% AUC federated learning research, and Rank 12 ICPC regional finalist.
       </div>
 

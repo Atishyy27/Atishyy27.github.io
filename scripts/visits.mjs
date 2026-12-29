@@ -21,7 +21,7 @@ async function ask(sql) {
     method: "POST",
     signal: AbortSignal.timeout(60_000),
     headers: { Authorization: `Bearer ${env.POSTHOG_PERSONAL_API_KEY}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ query: { kind: "HogQLQuery", query: sql } }),
+    body: JSON.stringify({ query: { kind: "HogQLQuery", query: sql }, refresh: "force_blocking" }), // PostHog hands out old answers otherwise
   });
   const j = await r.json();
   if (!j.results) throw new Error("query failed: " + JSON.stringify(j).slice(0, 300));
@@ -33,18 +33,24 @@ const rows = (await ask(
   (one ? `= '${one}'` : `!= '' and timestamp > now() - interval ${days} day`) + ` order by timestamp limit 50000`
 )).map(([t, event, p]) => ({ t: Date.parse(/Z|[+-]\d\d:?\d\d$/.test(t) ? t : t.replace(" ", "T") + "Z"), event, p: typeof p === "string" ? JSON.parse(p) : p }));
 
+// PostHog gives this back as text or already read, depending on the value.
+const widgets = (p) => (typeof p.widgets === "string" ? JSON.parse(p.widgets) : p.widgets ?? {});
 const ist = (t) => new Date(t + 5.5 * 3600e3).toISOString().slice(5, 16).replace("T", " ");
 const dur = (s) => (s >= 60 ? `${Math.floor(s / 60)}m ${Math.round(s % 60)}s` : `${Math.round(s)}s`);
 const add = (o, k, n = 1) => (o[k] = (o[k] ?? 0) + n);
 const top = (o, n) => Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, n);
 
-const visits = new Map();
+const visits = new Map(), had = new Set();
 for (const r of rows) {
+  // The last events of a page are sent twice on purpose.
+  const once = `${r.p.visit} ${r.p.step} ${r.event}`;
+  if (r.p.step && had.has(once)) continue;
+  had.add(once);
   if (!visits.has(r.p.visit)) visits.set(r.p.visit, { id: r.p.visit, at: r.t, evs: [], secs: {}, pages: [], idle: 0 });
   const v = visits.get(r.p.visit);
   v.evs.push(r);
   if (r.event === "widget_time") {
-    for (const [k, s] of Object.entries(JSON.parse(r.p.widgets))) add(v.secs, `${r.p.page} ${k}`, s);
+    for (const [k, s] of Object.entries(widgets(r.p))) add(v.secs, `${r.p.page} ${k}`, s);
     v.idle += r.p.idle || 0;
   }
   if (r.event === "page_open") v.pages.push(r.p.page);
@@ -66,16 +72,21 @@ if (one) {
     visit_start: (p) => `arrived on ${p.page}`,
     visit_real: () => "first touch, key or scroll",
     page_open: (p) => `opened ${p.page}`,
-    widget_time: (p) => `looked at ${Object.entries(JSON.parse(p.widgets)).map(([k, s]) => `${k} ${dur(s)}`).join(", ") || "nothing"}${p.idle ? `, idle ${dur(p.idle)}` : ""}`,
+    widget_time: (p) => `looked at ${Object.entries(widgets(p)).map(([k, s]) => `${k} ${dur(s)}`).join(", ") || "nothing"}${p.idle ? `, idle ${dur(p.idle)}` : ""}`,
     control_click: (p) => `pressed "${p.what}" in ${p.widget}`,
     link_click: (p) => `clicked "${p.what}" in ${p.widget}, to ${p.target}`,
     rage_tap: (p) => `RAGE TAP on "${p.what}" in ${p.widget}`,
-    tab_away: (p) => `went to another tab or app, was on ${p.widget}`,
-    tab_back: (p) => `came back after ${dur(p.away_secs)}`,
+    page_hidden: (p) => `closed or left the tab on ${p.page} after ${dur(p.secs)}, scrolled ${p.scroll_pct}%, last on ${p.last_widget}`,
+    tab_back: (p) => `came back after ${dur(p.away_secs)} in another tab or app`,
+    ask: (p) => `asked the ask box (${p.words} words), ${p.found ? `it answered with ${p.answer}` : "it had no answer"}`,
+    search_pick: (p) => `searched and opened ${p.item}`,
+    terminal_command: (p) => `typed ${p.name} in the terminal`,
+    meet_tap: (p) => `on the meet page tapped ${p.what}${p.event ? ` (${p.event})` : ""}`,
+    meet_booking: (p) => (p.ok ? "BOOKED A CALL" : `tried to book, ${p.why}`),
     page_left: (p) => `left ${p.page} after ${dur(p.secs)}, scrolled ${p.scroll_pct}%, last on ${p.last_widget}`,
     site_error: (p) => `BROKE: ${p.msg} ${p.at}`,
   };
-  for (const e of v.evs.sort((a, b) => (a.p.step ?? 0) - (b.p.step ?? 0))) if (line[e.event]) console.log(`  ${new Date(e.t + 5.5 * 3600e3).toISOString().slice(11, 19)}  ${line[e.event](e.p)}`);
+  for (const e of v.evs.sort((a, b) => a.t - b.t || (a.p.step ?? 0) - (b.p.step ?? 0))) if (line[e.event]) console.log(`  ${new Date(e.t + 5.5 * 3600e3).toISOString().slice(11, 19)}  ${line[e.event](e.p)}`);
   process.exit(0);
 }
 
@@ -103,11 +114,10 @@ for (const v of shown) {
     if (event === "link_click" && p.outbound && !/github\.com\/.+\/(pull|issues|commit|releases)|github\.com\/search/.test(p.target) && /^\/(projects)?/.test(p.page)) add(projects, `${new URL(p.target).host.replace("www.", "")} (went to it, ${p.widget})`);
     if (event === "link_click" && /github\.com\/.+\/(pull|issues|commit|releases)/.test(p.target)) add(oss, p.target.replace("https://github.com/", ""));
     if (event === "page_open" && /^\/oss\/.+/.test(p.page)) add(oss, `${p.page} (page)`);
-    if (event === "tab_away") away++;
-    if (event === "tab_back") awaySecs += p.away_secs;
+    if (event === "tab_back") { away++; awaySecs += p.away_secs; }
     if (event === "site_error") add(broke, `${p.msg} ${p.at} (release ${p.release})`);
   }
-  const end = v.evs.filter((e) => e.event === "page_left").at(-1);
+  const end = v.evs.filter((e) => e.event === "page_left" || e.event === "page_hidden").at(-1);
   if (end) add(last, `${end.p.page} ${end.p.last_widget}`);
 }
 const list = (title, o, show) => { console.log(`\n${title}`); const t = top(o, 15); if (!t.length) console.log("  nothing yet"); for (const [k, n] of t) console.log(`  ${show(k, n)}`); };
@@ -117,5 +127,5 @@ list("WHICH OPEN SOURCE WORK THEY OPENED", oss, (k, n) => `${String(n).padStart(
 list("WHAT THEY PRESSED", pressed, (k, n) => `${String(n).padStart(4)}x  ${k}`);
 list("WHERE THEY LEFT", last, (k, n) => `${String(n).padStart(4)}  ${k}`);
 list("WHAT BROKE", broke, (k, n) => `${String(n).padStart(4)}x  ${k}`);
-console.log(`\nOther tabs or apps: left ${away} times, away ${dur(awaySecs)} in all.`);
+console.log(`\nOther tabs or apps: left and came back ${away} times, away ${dur(awaySecs)} in all.`);
 console.log("One visit: node scripts/visits.mjs <visit id>");

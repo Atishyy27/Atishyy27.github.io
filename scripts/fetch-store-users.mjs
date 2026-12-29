@@ -31,7 +31,8 @@ async function fetchUserCount(url) {
   });
   if (!res.ok) throw new Error(`${res.status} fetching ${url}`);
   const html = await res.text();
-  const match = html.match(/(\d[\d,]*)\s+users/i);
+  // The number and the word sit in separate tags since mid December 2026.
+  const match = html.replace(/<[^>]*>/g, " ").match(/(\d[\d,]*)\s+users/i);
   if (!match) throw new Error(`Could not find user count on ${url}`);
   return match[1].replace(/,/g, "");
 }
@@ -51,6 +52,8 @@ async function main() {
       );
       content = content.replace(regex, `$1${users} users$2${TODAY}$3`);
     } catch (err) {
+      // Red in the workflow: this failed quietly for 19 days and the counts went stale.
+      process.exitCode = 1;
       console.warn(`  ${ext.slug}: FAILED (${err.message})`);
     }
   }

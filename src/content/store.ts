@@ -46,7 +46,7 @@ export const listings: Listing[] = [
     cta: "Add to Chrome",
     href: "https://chromewebstore.google.com/detail/leetcode-analytics/pcgnpclciloahjpjhhmjbalpcdmlkpba",
     users: "222 users",
-    countedOn: "2026-12-10",
+    countedOn: "2026-12-29",
     icon: "/ext/leetcode-analytics.webp",
   },
   {
@@ -55,8 +55,8 @@ export const listings: Listing[] = [
     store: "Chrome Web Store",
     cta: "Add to Chrome",
     href: "https://chromewebstore.google.com/detail/sync-lis/hcpjipoofgpnenpfjddkkodbobehonlb",
-    users: "14 users",
-    countedOn: "2026-12-10",
+    users: "17 users",
+    countedOn: "2026-12-29",
     icon: "/ext/sync-lis.webp",
   },
   {
@@ -67,8 +67,8 @@ export const listings: Listing[] = [
     store: "Chrome Web Store",
     cta: "Add to Chrome",
     href: "https://chromewebstore.google.com/detail/prd-verification-tool/lhebknliliiigghklkdkljobkkmbhaoj",
-    users: "127 users",
-    countedOn: "2026-12-10",
+    users: "117 users",
+    countedOn: "2026-12-29",
   },
   {
     slug: "yes-wellness-platform",
