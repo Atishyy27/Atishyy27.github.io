@@ -1,0 +1,31 @@
+import { readFileSync } from "node:fs";
+import { test, expect } from "@playwright/test";
+import { mockNetwork } from "./helpers";
+
+test("meet: contact, mail and first screen all carry the event", async ({ page }) => {
+  await mockNetwork(page);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/meet/?e=codex");
+  await expect(page.getByText("We met at Codex Community Meetup, 27 Dec 2026")).toBeVisible();
+  const save = page.getByRole("button", { name: "Save my contact" });
+  await expect(save).toBeInViewport({ ratio: 1 });
+  for (const name of ["Email me who you are", "LinkedIn", "GitHub"]) {
+    await expect(page.locator("main").getByRole("link", { name, exact: true }).first()).toBeInViewport({ ratio: 1 });
+  }
+  const mail = await page.getByRole("link", { name: "Email me who you are" }).getAttribute("href");
+  expect(decodeURIComponent(mail!)).toContain("We met at Codex Community Meetup");
+  const [file] = await Promise.all([page.waitForEvent("download"), save.click()]);
+  expect(file.suggestedFilename()).toBe("Atishay-Jain.vcf");
+  expect(readFileSync((await file.path())!, "utf8")).toContain("NOTE:Met at Codex Community Meetup");
+  await page.getByRole("button", { name: "Show a QR code" }).click();
+  await expect(page.getByAltText("QR code for atishay.tech/meet")).toBeVisible();
+  await page.screenshot({ path: "shots/meet-codex.jpg", type: "jpeg", quality: 70, fullPage: true });
+});
+
+test("meet: with no event it says nothing about one", async ({ page }) => {
+  await mockNetwork(page);
+  await page.clock.setFixedTime(new Date("2027-02-10T10:00:00Z"));
+  await page.goto("/meet/");
+  await expect(page.getByRole("button", { name: "Save my contact" })).toBeVisible();
+  await expect(page.getByText(/We met at/)).toHaveCount(0);
+});
