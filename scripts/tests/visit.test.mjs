@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { IDLE_AFTER_MS, RageTaps, Stopwatch, cleanError, mainWidget, refTag } from "../../src/lib/visit.ts";
+import { IDLE_AFTER_MS, RageTaps, Stopwatch, cleanError, mainWidget, refTag, withSource } from "../../src/lib/visit.ts";
 
 test("the widget filling most of the window gets the second", () => {
   const boxes = [{ name: "a", top: -500, bottom: 200 }, { name: "b", top: 200, bottom: 900 }];
@@ -54,4 +54,15 @@ test("the fourth quick tap on one thing is a rage tap, once", () => {
   assert.deepEqual([0, 200, 400, 600, 800].map((t) => r.tap("x", t)), [false, false, false, true, false]);
   assert.equal(r.tap("y", 900), false);
   assert.deepEqual([0, 3000, 6000, 9000].map((t) => r.tap("slow", 10_000 + t)), [false, false, false, false]);
+});
+
+test("his own projects are told the visit came from here, and nobody else's link changes", () => {
+  assert.equal(withSource("https://baithak-teal.vercel.app/", "baithak"), "https://baithak-teal.vercel.app/?utm_source=atishay.tech&utm_medium=portfolio&utm_campaign=baithak");
+  assert.match(withSource("https://chromewebstore.google.com/detail/x/abc", "LeetCode Analytics"), /utm_campaign=leetcode-analytics$/);
+  assert.match(withSource("https://atishay.tech/tripkit/", "tripkit"), /utm_campaign=tripkit$/);
+  const play = new URL(withSource("https://play.google.com/store/apps/details?id=in.gov.mp.shree.yes", "YES"));
+  assert.equal(play.searchParams.get("id"), "in.gov.mp.shree.yes");
+  assert.equal(play.searchParams.get("referrer"), "utm_source=atishay.tech&utm_medium=portfolio&utm_campaign=yes");
+  for (const same of ["https://github.com/nasa-gcn/gcn.nasa.gov/pull/3934", "https://linkedin.com/in/atishyy27", "https://evilvercel.app/", "mailto:a@b.co", "/projects/"]) assert.equal(withSource(same, "x"), same);
+  assert.equal(withSource("https://a.vercel.app/?utm_source=mine", "x"), "https://a.vercel.app/?utm_source=mine");
 });

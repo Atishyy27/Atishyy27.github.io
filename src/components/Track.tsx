@@ -4,7 +4,7 @@ import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { track as toSupabase } from "@/lib/analytics";
 import { capture, posthogEnabled } from "@/lib/posthog";
-import { RageTaps, Stopwatch, cleanError, mainWidget, refTag, type Box } from "@/lib/visit";
+import { RageTaps, Stopwatch, cleanError, mainWidget, refTag, withSource, type Box } from "@/lib/visit";
 
 /**
  * The visit log: where a visitor came from, how long each widget held them,
@@ -136,6 +136,13 @@ export default function Track() {
       const p = pressed(el);
       if (rage.tap(p.widget + p.what, performance.now())) log("rage_tap", p);
       const href = el.getAttribute("href");
+      if (href && el instanceof HTMLAnchorElement) {
+        // Tagged at the click, so every link on the site is covered and the page itself stays clean.
+        const own = location.pathname.match(/^\/projects\/([^/]+)/)?.[1];
+        const card = el.closest(".project-card")?.querySelector("h2")?.textContent;
+        const tagged = withSource(el.href, own ?? card ?? p.widget);
+        if (tagged !== el.href) el.href = tagged;
+      }
       if (!href) {
         log("control_click", { ...p, on: el.getAttribute("aria-pressed") });
         return;
@@ -145,6 +152,8 @@ export default function Track() {
       log("link_click", { ...p, target: href.slice(0, 200), outbound }, outbound || href.endsWith(".pdf") || href.startsWith("mailto:"));
     };
     document.addEventListener("click", onClick, { capture: true });
+    const onMiddle = (e: MouseEvent) => { if (e.button === 1) onClick(e); };
+    document.addEventListener("auxclick", onMiddle, { capture: true });
 
     let awayAt = 0;
     let closed = false;
@@ -191,6 +200,7 @@ export default function Track() {
       clearInterval(half);
       inputs.forEach((e) => removeEventListener(e, input, { capture: true }));
       document.removeEventListener("click", onClick, { capture: true });
+      document.removeEventListener("auxclick", onMiddle, { capture: true });
       document.removeEventListener("visibilitychange", onVisible);
       removeEventListener("pagehide", onHide);
       removeEventListener("pageshow", onShow);

@@ -2,7 +2,7 @@
 // Runs on GitHub (.github/workflows/live-walk.yml). Then: node scripts/visits.mjs <visit id>, and compare.
 import { chromium } from "playwright";
 const SITE = process.env.SITE ?? "https://atishay.tech";
-const browser = await chromium.launch({ channel: "chromium" });
+const browser = await chromium.launch();
 const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, userAgent: "Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36" });
 await ctx.addInitScript(() => {
   // PostHog drops automated browsers.

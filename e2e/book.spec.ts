@@ -26,7 +26,13 @@ test("from the meet page to a booked call, with the event on it", async ({ page 
   const sent = await script(page, () => ({ ok: true, meet: "https://meet.google.com/abc" }));
   await page.goto("/meet/?e=codex");
   await page.getByRole("link", { name: "Book a call with me" }).click();
-  await expect(page.locator('[data-w="book-day"] button')).toHaveCount(2);
+  const month = page.locator('[data-w="book-day"]');
+  await expect(month.getByRole("heading", { name: "January 2027" })).toBeVisible();
+  await expect(month.locator("button[aria-pressed]:not([disabled])")).toHaveCount(2);
+  await expect(month.getByRole("button", { name: /Next month/ })).toBeDisabled();
+  await month.getByRole("button", { name: /7 January, 1 free/ }).click();
+  await expect(page.locator('[data-w="book-time"] button')).toHaveCount(1);
+  await month.getByRole("button", { name: /6 January, 2 free/ }).click();
   await expect(page.getByRole("button", { name: "Pick a time first" })).toBeDisabled();
   await fill(page);
   await page.screenshot({ path: "shots/book.jpg", type: "jpeg", quality: 70, fullPage: true });
@@ -50,7 +56,7 @@ test("a time that was just taken is said so, dropped, and what was typed stays",
 test("a calendar that does not answer, or has no time, offers mail", async ({ page }) => {
   await script(page, () => ({}), () => []);
   await page.goto("/meet/book/");
-  await expect(page.getByText("No free times in the next two weeks.")).toBeVisible();
+  await expect(page.getByText("No free times in the next month.")).toBeVisible();
   await page.route("https://booking.test/exec", (r) => r.abort());
   await page.reload();
   await expect(page.locator("main").getByRole("alert")).toHaveText(/not answering/);

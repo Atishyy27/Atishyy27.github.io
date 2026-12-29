@@ -91,13 +91,18 @@ for (const v of shown.sort((a, b) => b.at - a.at).slice(0, 25)) {
   console.log(`      ${dur(total(v))} on ${v.pages.length} page(s): ${v.pages.join(" > ").slice(0, 120)}`);
   if (total(v)) console.log(`      longest: ${top(v.secs, 3).map(([k, s]) => `${k} ${dur(s)}`).join(", ")}`);
 }
-const held = {}, by = {}, pressed = {}, last = {};
+const held = {}, by = {}, pressed = {}, last = {}, projects = {}, oss = {}, projectSecs = {};
 let away = 0, awaySecs = 0;
 const broke = {};
 for (const v of shown) {
   for (const [k, s] of Object.entries(v.secs)) { add(held, k, s); add(by, k); }
   for (const { event, p } of v.evs) {
     if (event === "control_click" || event === "link_click") add(pressed, `${p.widget}: ${p.what}`);
+    if (event === "page_open" && /^\/projects\/[^/]+/.test(p.page)) add(projects, p.page.split("/")[2]);
+    if (event === "widget_time" && /^\/projects\/[^/]+/.test(p.page)) add(projectSecs, p.page.split("/")[2], p.secs);
+    if (event === "link_click" && p.outbound && !/github\.com\/.+\/(pull|issues|commit|releases)|github\.com\/search/.test(p.target) && /^\/(projects)?/.test(p.page)) add(projects, `${new URL(p.target).host.replace("www.", "")} (went to it, ${p.widget})`);
+    if (event === "link_click" && /github\.com\/.+\/(pull|issues|commit|releases)/.test(p.target)) add(oss, p.target.replace("https://github.com/", ""));
+    if (event === "page_open" && /^\/oss\/.+/.test(p.page)) add(oss, `${p.page} (page)`);
     if (event === "tab_away") away++;
     if (event === "tab_back") awaySecs += p.away_secs;
     if (event === "site_error") add(broke, `${p.msg} ${p.at} (release ${p.release})`);
@@ -107,6 +112,8 @@ for (const v of shown) {
 }
 const list = (title, o, show) => { console.log(`\n${title}`); const t = top(o, 15); if (!t.length) console.log("  nothing yet"); for (const [k, n] of t) console.log(`  ${show(k, n)}`); };
 list("WHICH WIDGET HELD THEM", held, (k, s) => `${dur(s).padStart(8)}  ${by[k]} visits  ${k}`);
+list("WHICH PROJECT THEY OPENED", projects, (k, n) => `${String(n).padStart(4)}x  ${k}${projectSecs[k] ? `, read for ${dur(projectSecs[k])}` : ""}`);
+list("WHICH OPEN SOURCE WORK THEY OPENED", oss, (k, n) => `${String(n).padStart(4)}x  ${k}`);
 list("WHAT THEY PRESSED", pressed, (k, n) => `${String(n).padStart(4)}x  ${k}`);
 list("WHERE THEY LEFT", last, (k, n) => `${String(n).padStart(4)}  ${k}`);
 list("WHAT BROKE", broke, (k, n) => `${String(n).padStart(4)}x  ${k}`);

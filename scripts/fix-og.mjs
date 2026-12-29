@@ -16,6 +16,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
+import { createHash } from "node:crypto";
 
 const OUT = path.join(process.cwd(), "out");
 const SRC = path.join(OUT, "opengraph-image");
@@ -37,6 +38,9 @@ if (png.subarray(1, 4).toString() !== "PNG") {
   process.exit(1);
 }
 fs.writeFileSync(DEST, png);
+// The address changes when the picture does. WhatsApp, X and LinkedIn keep a copy per
+// address, so with a fixed one an old contribution count would stay on new posts.
+const VERSION = createHash("sha256").update(png).digest("hex").slice(0, 8);
 console.log(`PASS  wrote out/${DEST_NAME}, ${png.length} bytes`);
 
 // Walk every built page and repoint the two tags.
@@ -73,7 +77,7 @@ for (const p of pages) {
   const before = fs.readFileSync(p, "utf8");
   const after = before.replace(RE, (_m, origin) => {
     replacements++;
-    return `${origin}/${DEST_NAME}`;
+    return `${origin}/${DEST_NAME}?v=${VERSION}`;
   });
   if (after !== before) {
     fs.writeFileSync(p, after);

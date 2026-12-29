@@ -18,6 +18,59 @@ const WHY: Record<string, string> = {
 const FIELD = "mt-1 block min-h-12 w-full rounded-lg border border-[#ffffff66] bg-[var(--bg-raised)] px-3 py-2 text-base";
 
 const day = (iso: string) => new Date(iso).toLocaleDateString("en-IN", { weekday: "short", day: "numeric", month: "short" });
+/** The visitor's own calendar day, "2026-12-30". */
+const key = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+const long = (k: string) => new Date(`${k}T12:00:00`).toLocaleDateString("en-IN", { weekday: "long", day: "numeric", month: "long" });
+
+/** One month, weeks from Monday. A day with no free time cannot be pressed. */
+function Month({ free, picked, onPick }: { free: Map<string, number>; picked: string; onPick: (k: string) => void }) {
+  const keys = [...free.keys()].sort();
+  const [at, setAt] = useState(() => (picked || keys[0]).slice(0, 7));
+  const [y, m] = at.split("-").map(Number);
+  const first = new Date(y, m - 1, 1);
+  const days = new Date(y, m, 0).getDate();
+  const blank = (first.getDay() + 6) % 7;
+  const move = (n: number) => setAt(key(new Date(y, m - 1 + n, 1)).slice(0, 7));
+  const arrow = "grid h-11 w-11 place-items-center rounded-lg border border-[#ffffff66] disabled:border-[var(--line)] disabled:opacity-30";
+  return (
+    <div className="rounded-xl border border-[var(--line)] bg-[var(--bg-raised)] p-3">
+      <div className="flex items-center justify-between">
+        <button type="button" aria-label="Previous month" disabled={at <= keys[0].slice(0, 7)} onClick={() => move(-1)} className={arrow}>
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M11 4L6 9l5 5" /></svg>
+        </button>
+        <h2 aria-live="polite" className="text-base font-medium">{first.toLocaleDateString("en-IN", { month: "long", year: "numeric" })}</h2>
+        <button type="button" aria-label="Next month" disabled={at >= keys[keys.length - 1].slice(0, 7)} onClick={() => move(1)} className={arrow}>
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M7 4l5 5-5 5" /></svg>
+        </button>
+      </div>
+      <div className="mt-2 grid grid-cols-7 gap-1 text-center">
+        {["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"].map((d) => <span key={d} aria-hidden="true" className="py-1 text-[0.8125rem] text-[var(--fg-muted)]">{d}</span>)}
+        {Array.from({ length: blank }, (_, i) => <span key={`b${i}`} />)}
+        {Array.from({ length: days }, (_, i) => {
+          const k = `${at}-${String(i + 1).padStart(2, "0")}`;
+          const n = free.get(k) ?? 0;
+          return (
+            <button
+              key={k}
+              type="button"
+              disabled={!n}
+              aria-pressed={k === picked}
+              aria-label={`${long(k)}, ${n ? `${n} free` : "no free time"}`}
+              onClick={() => onPick(k)}
+              className={`h-11 rounded-lg text-base tabular-nums ${
+                k === picked ? "bg-[var(--accent)] font-semibold text-[#06181a]"
+                  : n ? "bg-[var(--accent-soft)] text-[var(--fg)]"
+                  : "text-[var(--fg-muted)] opacity-40"
+              }`}
+            >
+              {i + 1}
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
 const time = (iso: string) => new Date(iso).toLocaleTimeString("en-IN", { hour: "numeric", minute: "2-digit" });
 
 export default function Book() {
@@ -38,7 +91,7 @@ export default function Book() {
       if (!j.ok) throw new Error(j.error);
       setSlots(j.slots);
       setMinutes(j.minutes);
-      setOnDay((d) => (j.slots.some((s: string) => day(s) === d) ? d : j.slots[0] ? day(j.slots[0]) : ""));
+      setOnDay((d) => (j.slots.some((s: string) => key(new Date(s)) === d) ? d : j.slots[0] ? key(new Date(j.slots[0])) : ""));
       setState("ready");
     } catch {
       setState("failed");
@@ -88,6 +141,15 @@ export default function Book() {
     </a>
   );
 
+  // Boardy books into the same calendar, so a time it takes is gone from here too.
+  const boardy = (
+    <p className="mt-8 border-t border-[var(--line)] pt-4 text-base text-[var(--fg-muted)]">
+      Rather do it by text?{" "}
+      <a href="https://cal.boardy.ai/atishyy27" target="_blank" rel="noopener noreferrer" data-track="book:boardy" className="text-[var(--accent)] underline underline-offset-4">Ask Boardy</a>
+      , an AI that sets up my calls. It asks for your phone number.
+    </p>
+  );
+
   if (state === "done") {
     return (
       <div data-w="book-done">
@@ -98,7 +160,8 @@ export default function Book() {
     );
   }
 
-  const days = [...new Set(slots.map(day))];
+  const free = new Map<string, number>();
+  for (const s of slots) free.set(key(new Date(s)), (free.get(key(new Date(s))) ?? 0) + 1);
   return (
     <>
       <h1 className="text-[1.75rem] font-semibold leading-tight tracking-tight">Book a call with me</h1>
@@ -114,21 +177,16 @@ export default function Book() {
       ) : state === "failed" ? (
         <div className="mt-6"><p role="alert" className="text-base">My calendar is not answering right now.</p>{mail}</div>
       ) : slots.length === 0 ? (
-        <div className="mt-6"><p className="text-base">No free times in the next two weeks.</p>{mail}</div>
+        <div className="mt-6"><p className="text-base">No free times in the next month.</p>{mail}</div>
       ) : (
         <>
           <div data-w="book-day" className="mt-6">
-            <h2 className="text-base font-medium">Day</h2>
-            <div className="mt-2 grid grid-cols-3 gap-2">
-              {days.map((d) => (
-                <button key={d} type="button" aria-pressed={d === onDay} onClick={() => { setOnDay(d); setSlot(""); }} className={`min-h-12 rounded-lg border px-1 text-sm ${d === onDay ? "border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent)]" : "border-[#ffffff66]"}`}>{d}</button>
-              ))}
-            </div>
+            <Month free={free} picked={onDay} onPick={(k) => { setOnDay(k); setSlot(""); }} />
           </div>
           <div data-w="book-time" className="mt-6">
-            <h2 className="text-base font-medium">Time</h2>
+            <h2 className="text-base font-medium">{onDay ? long(onDay) : "Time"}</h2>
             <div className="mt-2 grid grid-cols-3 gap-2">
-              {slots.filter((s) => day(s) === onDay).map((s) => (
+              {slots.filter((s) => key(new Date(s)) === onDay).map((s) => (
                 <button key={s} type="button" aria-pressed={s === slot} onClick={() => setSlot(s)} className={`min-h-12 rounded-lg border px-1 text-sm ${s === slot ? "border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent)]" : "border-[#ffffff66]"}`}>{time(s)}</button>
               ))}
             </div>
@@ -145,6 +203,7 @@ export default function Book() {
           </form>
         </>
       )}
+      {boardy}
     </>
   );
 }

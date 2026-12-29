@@ -4,9 +4,10 @@ import { readFileSync } from "node:fs";
 import vm from "node:vm";
 
 const box = {};
-vm.runInNewContext(readFileSync(new URL("../../booking/Code.js", import.meta.url), "utf8") + ";this.f = freeSlots; this.r = readBooking; this.R = RULES;", box);
+vm.runInNewContext(readFileSync(new URL("../../booking/Code.js", import.meta.url), "utf8") + ";this.f = freeSlots; this.r = readBooking; this.R = RULES; this.h = readHours; this.b = readBlock;", box);
 const at = (s) => Date.parse(s + "+05:30");
-const rules = { ...box.R, noticeHours: 0, daysAhead: 0 };
+// Fixed here, so changing his hours does not break the arithmetic being tested.
+const rules = { ...box.R, hours: Object.fromEntries([0, 1, 2, 3, 4, 5, 6].map((d) => [d, [16, 19]])), perDay: 3, noticeHours: 0, daysAhead: 0 };
 const show = (l) => [...l].map((t) => new Date(t + 5.5 * 3600e3).toISOString().slice(11, 16));
 const WED = "2026-12-30T10:00:00";
 
@@ -41,4 +42,18 @@ test("a booking is cleaned, and bad ones are refused", () => {
   assert.equal(box.r({ ...ok, name: "" }).error, "name");
   assert.equal(box.r({ ...ok, start: "soon" }).error, "start");
   assert.equal(box.r({ ...ok, website: "spam" }).error, "refused");
+});
+
+test("hours are seven days of whole hours, or refused", () => {
+  assert.equal(JSON.stringify(box.h({ 1: [10, 22] })), '{"0":null,"1":[10,22],"2":null,"3":null,"4":null,"5":null,"6":null}');
+  for (const bad of [[22, 10], [10, 25], [9.5, 12], [10]]) assert.equal(box.h({ 1: bad }), null);
+});
+
+test("a block is minutes from now, a day in India, or two times, and never longer than a month", () => {
+  const now = at(WED);
+  assert.deepEqual([...box.b({ minutes: 60 }, now)], [now, now + 3600e3]);
+  assert.deepEqual([...box.b({ day: "2026-12-31" }, now)], [at("2026-12-31T00:00:00"), at("2027-01-01T00:00:00")]);
+  assert.equal(box.b({ from: "2026-12-31T10:00:00Z", to: "2026-12-31T09:00:00Z" }, now), null);
+  assert.equal(box.b({ minutes: 60 * 24 * 60 }, now), null);
+  assert.equal(box.b({}, now), null);
 });

@@ -68,6 +68,27 @@ export function refTag(search: string): string {
   return /^[a-z0-9-]{1,32}$/i.test(tag) ? tag.toLowerCase() : "";
 }
 
+/** Sites of his own work, where a visit from here should say so. */
+const HIS = /(^|\.)(vercel\.app|onrender\.com|atishyy27\.github\.io|geniussolarservices\.com|sgsitsincubationforum\.com|davvincubationcentre\.com)$/;
+
+/** The same link with "came from the portfolio" on it, for his own projects and store pages. Others are left alone. */
+export function withSource(href: string, campaign: string): string {
+  let u: URL;
+  try { u = new URL(href); } catch { return href; }
+  if (u.searchParams.has("utm_source")) return href;
+  const c = campaign.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) || "site";
+  const tags = { utm_source: "atishay.tech", utm_medium: "portfolio", utm_campaign: c };
+  if (u.hostname === "play.google.com") {
+    // Play reads its own field, not the ordinary ones.
+    u.searchParams.set("referrer", new URLSearchParams(tags).toString());
+    return u.href;
+  }
+  const tripkit = u.hostname === "atishay.tech" && u.pathname.startsWith("/tripkit");
+  if (u.hostname !== "chromewebstore.google.com" && !tripkit && !HIS.test(u.hostname)) return href;
+  for (const [k, v] of Object.entries(tags)) u.searchParams.set(k, v);
+  return u.href;
+}
+
 /** An error without the parts that could carry someone's data, or null when it is not ours. */
 export function cleanError(message: string, source = "", line = 0): { msg: string; at: string } | null {
   if (!message || message === "Script error." || /(chrome|moz|safari-web)-extension:/.test(message + source)) return null;
