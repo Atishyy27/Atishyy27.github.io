@@ -5,14 +5,14 @@
   "totals": {
     "contributions": 87,
     "merged": 78,
-    "open": 81,
+    "open": 82,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
-    "prs": 206,
-    "orgs": 62,
+    "prs": 207,
+    "orgs": 63,
     "orgsLanded": 37,
-    "repos": 72,
+    "repos": 73,
     "reposLanded": 39
   },
   "orgs": [
@@ -695,6 +695,22 @@
       "repos": [
         "kubeflow/pipelines",
         "kubeflow/sdk"
+      ]
+    },
+    {
+      "org": "bolna-ai",
+      "slug": "bolna-ai",
+      "avatar": "https://github.com/bolna-ai.png",
+      "kind": "Organization",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 0,
+      "level": "",
+      "repos": [
+        "bolna-ai/bolna"
       ]
     },
     {
@@ -1665,7 +1681,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33641,
+      "stars": 33643,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1856,7 +1872,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12801,
+      "stars": 12803,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -1953,7 +1969,7 @@
       "name": "traceroot",
       "slug": "traceroot-ai-traceroot",
       "org": "traceroot-ai",
-      "stars": 1765,
+      "stars": 1766,
       "reach": "B",
       "level": "L2",
       "merged": 2,
@@ -2389,8 +2405,8 @@
           "created": "2026-12-08",
           "closedAt": null,
           "mergedAt": null,
-          "additions": 721,
-          "deletions": 11
+          "additions": 825,
+          "deletions": 12
         },
         {
           "number": 345,
@@ -2670,7 +2686,7 @@
       "name": "pixi",
       "slug": "prefix-dev-pixi",
       "org": "prefix-dev",
-      "stars": 8101,
+      "stars": 8102,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2898,7 +2914,7 @@
       "name": "pipecat",
       "slug": "pipecat-ai-pipecat",
       "org": "pipecat-ai",
-      "stars": 18305,
+      "stars": 18307,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3041,7 +3057,7 @@
       "name": "open_spiel",
       "slug": "google-deepmind-open-spiel",
       "org": "google-deepmind",
-      "stars": 5697,
+      "stars": 5698,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -3203,7 +3219,7 @@
       "name": "uiautomator2",
       "slug": "openatx-uiautomator2",
       "org": "openatx",
-      "stars": 8626,
+      "stars": 8627,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -3311,7 +3327,7 @@
       "name": "shap",
       "slug": "shap-shap",
       "org": "shap",
-      "stars": 25966,
+      "stars": 25967,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3338,7 +3354,7 @@
       "name": "flower",
       "slug": "flwrlabs-flower",
       "org": "flwrlabs",
-      "stars": 7258,
+      "stars": 7259,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3799,7 +3815,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19929,
+      "stars": 19931,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4043,6 +4059,32 @@
       ]
     },
     {
+      "full": "bolna-ai/bolna",
+      "owner": "bolna-ai",
+      "name": "bolna",
+      "slug": "bolna-ai-bolna",
+      "org": "bolna-ai",
+      "stars": 873,
+      "reach": "C",
+      "level": "",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 1470,
+          "title": "fix: keep Gemini's thoughts out of the tool calls other models read",
+          "url": "https://github.com/bolna-ai/bolna/pull/1470",
+          "state": "open",
+          "created": "2026-12-30",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 364,
+          "deletions": 17
+        }
+      ]
+    },
+    {
       "full": "bowtie-json-schema/bowtie",
       "owner": "bowtie-json-schema",
       "name": "bowtie",
@@ -4129,7 +4171,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15430,
+      "stars": 15432,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4213,7 +4255,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19458,
+      "stars": 19461,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4398,7 +4440,7 @@
       "name": "pyannote-audio",
       "slug": "pyannote-pyannote-audio",
       "org": "pyannote",
-      "stars": 10943,
+      "stars": 10944,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4453,7 +4495,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 110880,
+      "stars": 110885,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4700,5 +4742,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-30T18:59:30.271Z"
+  "fetchedAt": "2026-12-30T21:14:02.858Z"
 }
