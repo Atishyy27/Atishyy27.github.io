@@ -3,9 +3,9 @@
   "user": "Atishyy27",
   "definition": "A contribution is a merged pull request, a commit of mine that a maintainer carried through their own pull request, or a bug report of mine that was fixed upstream. Open pull requests are counted beside it, not inside it. Public repositories I do not own, counted from GitHub itself.",
   "totals": {
-    "contributions": 86,
-    "merged": 77,
-    "open": 82,
+    "contributions": 87,
+    "merged": 78,
+    "open": 81,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
@@ -215,6 +215,22 @@
       ]
     },
     {
+      "org": "zowe",
+      "slug": "zowe",
+      "avatar": "https://github.com/zowe.png",
+      "kind": "Organization",
+      "merged": 2,
+      "open": 2,
+      "closed": 1,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 2,
+      "level": "L2",
+      "repos": [
+        "zowe/zowe-cli"
+      ]
+    },
+    {
       "org": "openeverest",
       "slug": "openeverest",
       "avatar": "https://github.com/openeverest.png",
@@ -341,22 +357,6 @@
       "level": "L1",
       "repos": [
         "LaihoE/demoparser"
-      ]
-    },
-    {
-      "org": "zowe",
-      "slug": "zowe",
-      "avatar": "https://github.com/zowe.png",
-      "kind": "Organization",
-      "merged": 1,
-      "open": 3,
-      "closed": 1,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 1,
-      "level": "L1",
-      "repos": [
-        "zowe/zowe-cli"
       ]
     },
     {
@@ -1416,7 +1416,7 @@
       "name": "openswap",
       "slug": "citadel-foss-openswap",
       "org": "citadel-foss",
-      "stars": 176,
+      "stars": 177,
       "reach": "C",
       "level": "L3",
       "merged": 5,
@@ -1665,7 +1665,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33637,
+      "stars": 33636,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1856,7 +1856,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12789,
+      "stars": 12794,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2016,6 +2016,81 @@
           "mergedAt": null,
           "additions": 193,
           "deletions": 60
+        }
+      ]
+    },
+    {
+      "full": "zowe/zowe-cli",
+      "owner": "zowe",
+      "name": "zowe-cli",
+      "slug": "zowe-zowe-cli",
+      "org": "zowe",
+      "stars": 140,
+      "reach": "C",
+      "level": "L2",
+      "merged": 2,
+      "open": 2,
+      "closed": 1,
+      "prs": [
+        {
+          "number": 2794,
+          "title": "Normalize the Windows project directory to its real path",
+          "url": "https://github.com/zowe/zowe-cli/pull/2794",
+          "state": "open",
+          "created": "2026-07-13",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 117,
+          "deletions": 10
+        },
+        {
+          "number": 2795,
+          "title": "Strip color escape sequences from the JSON response",
+          "url": "https://github.com/zowe/zowe-cli/pull/2795",
+          "state": "closed",
+          "created": "2026-07-13",
+          "closedAt": "2026-07-13",
+          "mergedAt": null,
+          "additions": 34,
+          "deletions": 3,
+          "closeReason": "declined",
+          "closeEvidence": "closed by @t1m0thyj",
+          "closedBy": "t1m0thyj"
+        },
+        {
+          "number": 2793,
+          "title": "Always allocate cross-LPAR copy targets in tracks",
+          "url": "https://github.com/zowe/zowe-cli/pull/2793",
+          "state": "open",
+          "created": "2026-07-12",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 46,
+          "deletions": 19
+        },
+        {
+          "number": 2789,
+          "title": "Render falsy table values such as 0 and false",
+          "url": "https://github.com/zowe/zowe-cli/pull/2789",
+          "state": "merged",
+          "created": "2026-07-10",
+          "closedAt": "2026-07-20",
+          "mergedAt": "2026-07-20T12:49:21Z",
+          "additions": 23,
+          "deletions": 1,
+          "mergedBy": "zFernand0"
+        },
+        {
+          "number": 2792,
+          "title": "Require type in config schema conditionals for typeless profiles",
+          "url": "https://github.com/zowe/zowe-cli/pull/2792",
+          "state": "merged",
+          "created": "2026-07-10",
+          "closedAt": "2026-12-30",
+          "mergedAt": "2026-12-30T13:38:39Z",
+          "additions": 58,
+          "deletions": 7,
+          "mergedBy": "zFernand0"
         }
       ]
     },
@@ -2212,7 +2287,7 @@
       "name": "openeverest",
       "slug": "openeverest-openeverest",
       "org": "openeverest",
-      "stars": 1028,
+      "stars": 1030,
       "reach": "B",
       "level": "L2",
       "merged": 2,
@@ -2530,80 +2605,6 @@
       ]
     },
     {
-      "full": "zowe/zowe-cli",
-      "owner": "zowe",
-      "name": "zowe-cli",
-      "slug": "zowe-zowe-cli",
-      "org": "zowe",
-      "stars": 140,
-      "reach": "C",
-      "level": "L1",
-      "merged": 1,
-      "open": 3,
-      "closed": 1,
-      "prs": [
-        {
-          "number": 2794,
-          "title": "Normalize the Windows project directory to its real path",
-          "url": "https://github.com/zowe/zowe-cli/pull/2794",
-          "state": "open",
-          "created": "2026-07-13",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 117,
-          "deletions": 10
-        },
-        {
-          "number": 2795,
-          "title": "Strip color escape sequences from the JSON response",
-          "url": "https://github.com/zowe/zowe-cli/pull/2795",
-          "state": "closed",
-          "created": "2026-07-13",
-          "closedAt": "2026-07-13",
-          "mergedAt": null,
-          "additions": 34,
-          "deletions": 3,
-          "closeReason": "declined",
-          "closeEvidence": "closed by @t1m0thyj",
-          "closedBy": "t1m0thyj"
-        },
-        {
-          "number": 2793,
-          "title": "Always allocate cross-LPAR copy targets in tracks",
-          "url": "https://github.com/zowe/zowe-cli/pull/2793",
-          "state": "open",
-          "created": "2026-07-12",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 46,
-          "deletions": 19
-        },
-        {
-          "number": 2789,
-          "title": "Render falsy table values such as 0 and false",
-          "url": "https://github.com/zowe/zowe-cli/pull/2789",
-          "state": "merged",
-          "created": "2026-07-10",
-          "closedAt": "2026-07-20",
-          "mergedAt": "2026-07-20T12:49:21Z",
-          "additions": 23,
-          "deletions": 1,
-          "mergedBy": "zFernand0"
-        },
-        {
-          "number": 2792,
-          "title": "Require type in config schema conditionals for typeless profiles",
-          "url": "https://github.com/zowe/zowe-cli/pull/2792",
-          "state": "open",
-          "created": "2026-07-10",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 58,
-          "deletions": 7
-        }
-      ]
-    },
-    {
       "full": "LaihoE/demoparser",
       "owner": "LaihoE",
       "name": "demoparser",
@@ -2897,7 +2898,7 @@
       "name": "pipecat",
       "slug": "pipecat-ai-pipecat",
       "org": "pipecat-ai",
-      "stars": 18293,
+      "stars": 18297,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2946,7 +2947,7 @@
       "name": "maxtext",
       "slug": "ai-hypercomputer-maxtext",
       "org": "AI-Hypercomputer",
-      "stars": 2518,
+      "stars": 2519,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2986,7 +2987,7 @@
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23744,
+      "stars": 23745,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3283,7 +3284,7 @@
       "name": "pypdf",
       "slug": "py-pdf-pypdf",
       "org": "py-pdf",
-      "stars": 10353,
+      "stars": 10352,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3337,7 +3338,7 @@
       "name": "flower",
       "slug": "flwrlabs-flower",
       "org": "flwrlabs",
-      "stars": 7253,
+      "stars": 7254,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -3524,7 +3525,7 @@
       "name": "sktime",
       "slug": "sktime-sktime",
       "org": "sktime",
-      "stars": 10176,
+      "stars": 10177,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3798,7 +3799,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19927,
+      "stars": 19928,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3924,7 +3925,7 @@
       "name": "sdk",
       "slug": "kubeflow-sdk",
       "org": "kubeflow",
-      "stars": 178,
+      "stars": 179,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -3961,7 +3962,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 30904,
+      "stars": 30906,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4128,7 +4129,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15424,
+      "stars": 15426,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4212,7 +4213,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19453,
+      "stars": 19456,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4397,7 +4398,7 @@
       "name": "pyannote-audio",
       "slug": "pyannote-pyannote-audio",
       "org": "pyannote",
-      "stars": 10942,
+      "stars": 10943,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4452,7 +4453,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 110858,
+      "stars": 110868,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4699,5 +4700,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-30T12:06:39.389Z"
+  "fetchedAt": "2026-12-30T14:20:27.124Z"
 }
