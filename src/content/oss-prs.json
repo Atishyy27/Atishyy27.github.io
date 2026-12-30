@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-30T04:05:13.483Z",
+ "generated": "2026-12-30T05:57:44.116Z",
  "level_note": "per repo from merged counts and author association; kind from the PR title and labels unless set by hand",
  "prs": [
+  {
+   "repo": "fedimint/fedimint",
+   "number": 9483,
+   "title": "fix(client): heal a cached api version set that lacks supported modules",
+   "url": "https://github.com/fedimint/fedimint/pull/9483",
+   "merged_at": "2026-12-30T05:08:15Z",
+   "size": 207,
+   "kind": "Fix",
+   "level": "L3",
+   "reach": "C"
+  },
   {
    "repo": "kellyjonbrazil/jc",
    "number": 1087,
