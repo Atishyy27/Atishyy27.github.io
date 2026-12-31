@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-31T12:35:32.856Z",
+ "generated": "2026-12-31T13:58:41.200Z",
  "level_note": "per repo from merged counts and author association; kind from the PR title and labels unless set by hand",
  "prs": [
+  {
+   "repo": "citadel-foss/openswap",
+   "number": 1247,
+   "title": "fix(lightning): price htlc spends from the fee estimate",
+   "url": "https://github.com/citadel-foss/openswap/pull/1247",
+   "merged_at": "2026-12-31T13:41:07Z",
+   "size": 6919,
+   "kind": "Fix",
+   "level": "L3",
+   "reach": "C"
+  },
   {
    "repo": "zowe/zowe-cli",
    "number": 2792,

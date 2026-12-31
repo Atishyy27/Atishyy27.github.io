@@ -3,9 +3,9 @@
   "user": "Atishyy27",
   "definition": "A contribution is a merged pull request, a commit of mine that a maintainer carried through their own pull request, or a bug report of mine that was fixed upstream. Open pull requests are counted beside it, not inside it. Public repositories I do not own, counted from GitHub itself.",
   "totals": {
-    "contributions": 87,
-    "merged": 78,
-    "open": 82,
+    "contributions": 88,
+    "merged": 79,
+    "open": 81,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
@@ -50,6 +50,22 @@
       ]
     },
     {
+      "org": "citadel-foss",
+      "slug": "citadel-foss",
+      "avatar": "https://github.com/citadel-foss.png",
+      "kind": "Organization",
+      "merged": 6,
+      "open": 2,
+      "closed": 4,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 6,
+      "level": "L3",
+      "repos": [
+        "citadel-foss/openswap"
+      ]
+    },
+    {
       "org": "open-telemetry",
       "slug": "open-telemetry",
       "avatar": "https://github.com/open-telemetry.png",
@@ -64,22 +80,6 @@
       "repos": [
         "open-telemetry/opentelemetry-python-contrib",
         "open-telemetry/opentelemetry-collector-contrib"
-      ]
-    },
-    {
-      "org": "citadel-foss",
-      "slug": "citadel-foss",
-      "avatar": "https://github.com/citadel-foss.png",
-      "kind": "Organization",
-      "merged": 5,
-      "open": 3,
-      "closed": 4,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 5,
-      "level": "L3",
-      "repos": [
-        "citadel-foss/openswap"
       ]
     },
     {
@@ -1435,8 +1435,8 @@
       "stars": 177,
       "reach": "C",
       "level": "L3",
-      "merged": 5,
-      "open": 3,
+      "merged": 6,
+      "open": 2,
       "closed": 4,
       "prs": [
         {
@@ -1477,12 +1477,13 @@
           "number": 1247,
           "title": "fix(lightning): price htlc spends from the fee estimate",
           "url": "https://github.com/citadel-foss/openswap/pull/1247",
-          "state": "open",
+          "state": "merged",
           "created": "2026-11-21",
-          "closedAt": null,
-          "mergedAt": null,
+          "closedAt": "2026-12-31",
+          "mergedAt": "2026-12-31T13:41:07Z",
           "additions": 6819,
-          "deletions": 100
+          "deletions": 100,
+          "mergedBy": "mojoX911"
         },
         {
           "number": 1131,
@@ -1681,7 +1682,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33641,
+      "stars": 33642,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1969,7 +1970,7 @@
       "name": "traceroot",
       "slug": "traceroot-ai-traceroot",
       "org": "traceroot-ai",
-      "stars": 1768,
+      "stars": 1769,
       "reach": "B",
       "level": "L2",
       "merged": 2,
@@ -2506,7 +2507,7 @@
       "name": "opa",
       "slug": "open-policy-agent-opa",
       "org": "open-policy-agent",
-      "stars": 12670,
+      "stars": 12672,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2914,7 +2915,7 @@
       "name": "pipecat",
       "slug": "pipecat-ai-pipecat",
       "org": "pipecat-ai",
-      "stars": 18325,
+      "stars": 18326,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3003,7 +3004,7 @@
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23747,
+      "stars": 23748,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3815,7 +3816,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19947,
+      "stars": 19949,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3898,7 +3899,7 @@
       "name": "pipelines",
       "slug": "kubeflow-pipelines",
       "org": "kubeflow",
-      "stars": 4308,
+      "stars": 4309,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -4021,7 +4022,7 @@
       "name": "youki",
       "slug": "youki-dev-youki",
       "org": "youki-dev",
-      "stars": 7784,
+      "stars": 7785,
       "reach": "B",
       "level": "",
       "merged": 0,
@@ -4255,7 +4256,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19481,
+      "stars": 19482,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4495,7 +4496,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 110950,
+      "stars": 110960,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4742,5 +4743,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-31T12:35:32.856Z"
+  "fetchedAt": "2026-12-31T13:58:41.200Z"
 }
