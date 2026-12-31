@@ -3,9 +3,9 @@
   "user": "Atishyy27",
   "definition": "A contribution is a merged pull request, a commit of mine that a maintainer carried through their own pull request, or a bug report of mine that was fixed upstream. Open pull requests are counted beside it, not inside it. Public repositories I do not own, counted from GitHub itself.",
   "totals": {
-    "contributions": 88,
-    "merged": 79,
-    "open": 81,
+    "contributions": 89,
+    "merged": 80,
+    "open": 80,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 47,
@@ -34,6 +34,22 @@
       ]
     },
     {
+      "org": "citadel-foss",
+      "slug": "citadel-foss",
+      "avatar": "https://github.com/citadel-foss.png",
+      "kind": "Organization",
+      "merged": 7,
+      "open": 1,
+      "closed": 4,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 7,
+      "level": "L3",
+      "repos": [
+        "citadel-foss/openswap"
+      ]
+    },
+    {
       "org": "braidpool",
       "slug": "braidpool",
       "avatar": "https://github.com/braidpool.png",
@@ -47,22 +63,6 @@
       "level": "L3",
       "repos": [
         "braidpool/braidpool"
-      ]
-    },
-    {
-      "org": "citadel-foss",
-      "slug": "citadel-foss",
-      "avatar": "https://github.com/citadel-foss.png",
-      "kind": "Organization",
-      "merged": 6,
-      "open": 2,
-      "closed": 4,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 6,
-      "level": "L3",
-      "repos": [
-        "citadel-foss/openswap"
       ]
     },
     {
@@ -1223,6 +1223,172 @@
       ]
     },
     {
+      "full": "citadel-foss/openswap",
+      "owner": "citadel-foss",
+      "name": "openswap",
+      "slug": "citadel-foss-openswap",
+      "org": "citadel-foss",
+      "stars": 177,
+      "reach": "C",
+      "level": "L3",
+      "merged": 7,
+      "open": 1,
+      "closed": 4,
+      "prs": [
+        {
+          "number": 1306,
+          "title": "fix(wallet): refuse an overflowing output sum in a multi-output spend",
+          "url": "https://github.com/citadel-foss/openswap/pull/1306",
+          "state": "merged",
+          "created": "2026-12-23",
+          "closedAt": "2026-12-28",
+          "mergedAt": "2026-12-28T14:18:47Z",
+          "additions": 115,
+          "deletions": 9,
+          "mergedBy": "mojoX911"
+        },
+        {
+          "number": 1307,
+          "title": "fix(maker): bound how long one RPC request may take to arrive",
+          "url": "https://github.com/citadel-foss/openswap/pull/1307",
+          "state": "open",
+          "created": "2026-12-23",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 300,
+          "deletions": 20
+        },
+        {
+          "number": 1308,
+          "title": "fix(wallet): keep an unlisted fidelity bond until its spend confirms",
+          "url": "https://github.com/citadel-foss/openswap/pull/1308",
+          "state": "merged",
+          "created": "2026-12-23",
+          "closedAt": "2026-12-31",
+          "mergedAt": "2026-12-31T18:21:07Z",
+          "additions": 687,
+          "deletions": 18,
+          "mergedBy": "mojoX911"
+        },
+        {
+          "number": 1247,
+          "title": "fix(lightning): price htlc spends from the fee estimate",
+          "url": "https://github.com/citadel-foss/openswap/pull/1247",
+          "state": "merged",
+          "created": "2026-11-21",
+          "closedAt": "2026-12-31",
+          "mergedAt": "2026-12-31T13:41:07Z",
+          "additions": 6819,
+          "deletions": 100,
+          "mergedBy": "mojoX911"
+        },
+        {
+          "number": 1131,
+          "title": "fidelity: refuse a seconds-based locktime when valuing a bond",
+          "url": "https://github.com/citadel-foss/openswap/pull/1131",
+          "state": "merged",
+          "created": "2026-10-10",
+          "closedAt": "2026-10-18",
+          "mergedAt": "2026-10-18T08:46:32Z",
+          "additions": 63,
+          "deletions": 15,
+          "mergedBy": "mojoX911"
+        },
+        {
+          "number": 1132,
+          "title": "fix(persistence): fsync the directory after the atomic rename",
+          "url": "https://github.com/citadel-foss/openswap/pull/1132",
+          "state": "merged",
+          "created": "2026-10-10",
+          "closedAt": "2026-10-18",
+          "mergedAt": "2026-10-18T08:47:35Z",
+          "additions": 22,
+          "deletions": 1,
+          "mergedBy": "mojoX911"
+        },
+        {
+          "number": 1035,
+          "title": "protocol: reject multisig redeemscripts too short to hold both pubkeys",
+          "url": "https://github.com/citadel-foss/openswap/pull/1035",
+          "state": "merged",
+          "created": "2026-09-21",
+          "closedAt": "2026-09-30",
+          "mergedAt": "2026-09-30T17:15:57Z",
+          "additions": 40,
+          "deletions": 0,
+          "mergedBy": "mojoX911"
+        },
+        {
+          "number": 1036,
+          "title": "wallet: reject coin selection amounts above the 21M cap",
+          "url": "https://github.com/citadel-foss/openswap/pull/1036",
+          "state": "merged",
+          "created": "2026-09-21",
+          "closedAt": "2026-09-26",
+          "mergedAt": "2026-09-26T11:38:39Z",
+          "additions": 55,
+          "deletions": 0,
+          "mergedBy": "mojoX911"
+        },
+        {
+          "number": 1031,
+          "title": "fix(taker): reject forwarded sender signature lists of the wrong length",
+          "url": "https://github.com/citadel-foss/openswap/pull/1031",
+          "state": "closed",
+          "created": "2026-09-17",
+          "closedAt": "2026-09-21",
+          "mergedAt": null,
+          "additions": 205,
+          "deletions": 0,
+          "closeReason": "mine",
+          "closeEvidence": "closed by me",
+          "closedBy": "Atishyy27"
+        },
+        {
+          "number": 1032,
+          "title": "chore: remove the unused fee estimation module",
+          "url": "https://github.com/citadel-foss/openswap/pull/1032",
+          "state": "closed",
+          "created": "2026-09-17",
+          "closedAt": "2026-09-21",
+          "mergedAt": null,
+          "additions": 1,
+          "deletions": 254,
+          "closeReason": "mine",
+          "closeEvidence": "closed by me",
+          "closedBy": "Atishyy27"
+        },
+        {
+          "number": 968,
+          "title": "test(utill): add unit test for parse_field",
+          "url": "https://github.com/citadel-foss/openswap/pull/968",
+          "state": "closed",
+          "created": "2026-08-03",
+          "closedAt": "2026-08-25",
+          "mergedAt": null,
+          "additions": 28,
+          "deletions": 0,
+          "closeReason": "declined",
+          "closeEvidence": "closed by @mojoX911",
+          "closedBy": "mojoX911"
+        },
+        {
+          "number": 964,
+          "title": "test(utill): add unit test for parse_proxy_auth",
+          "url": "https://github.com/citadel-foss/openswap/pull/964",
+          "state": "closed",
+          "created": "2026-08-01",
+          "closedAt": "2026-08-25",
+          "mergedAt": null,
+          "additions": 30,
+          "deletions": 0,
+          "closeReason": "declined",
+          "closeEvidence": "closed by @mojoX911",
+          "closedBy": "mojoX911"
+        }
+      ]
+    },
+    {
       "full": "braidpool/braidpool",
       "owner": "braidpool",
       "name": "braidpool",
@@ -1423,171 +1589,6 @@
           "additions": 2,
           "deletions": 2,
           "mergedBy": "zaidmstrr"
-        }
-      ]
-    },
-    {
-      "full": "citadel-foss/openswap",
-      "owner": "citadel-foss",
-      "name": "openswap",
-      "slug": "citadel-foss-openswap",
-      "org": "citadel-foss",
-      "stars": 177,
-      "reach": "C",
-      "level": "L3",
-      "merged": 6,
-      "open": 2,
-      "closed": 4,
-      "prs": [
-        {
-          "number": 1306,
-          "title": "fix(wallet): refuse an overflowing output sum in a multi-output spend",
-          "url": "https://github.com/citadel-foss/openswap/pull/1306",
-          "state": "merged",
-          "created": "2026-12-23",
-          "closedAt": "2026-12-28",
-          "mergedAt": "2026-12-28T14:18:47Z",
-          "additions": 115,
-          "deletions": 9,
-          "mergedBy": "mojoX911"
-        },
-        {
-          "number": 1307,
-          "title": "fix(maker): bound how long one RPC request may take to arrive",
-          "url": "https://github.com/citadel-foss/openswap/pull/1307",
-          "state": "open",
-          "created": "2026-12-23",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 300,
-          "deletions": 20
-        },
-        {
-          "number": 1308,
-          "title": "fix(wallet): keep an unlisted fidelity bond until its spend confirms",
-          "url": "https://github.com/citadel-foss/openswap/pull/1308",
-          "state": "open",
-          "created": "2026-12-23",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 687,
-          "deletions": 18
-        },
-        {
-          "number": 1247,
-          "title": "fix(lightning): price htlc spends from the fee estimate",
-          "url": "https://github.com/citadel-foss/openswap/pull/1247",
-          "state": "merged",
-          "created": "2026-11-21",
-          "closedAt": "2026-12-31",
-          "mergedAt": "2026-12-31T13:41:07Z",
-          "additions": 6819,
-          "deletions": 100,
-          "mergedBy": "mojoX911"
-        },
-        {
-          "number": 1131,
-          "title": "fidelity: refuse a seconds-based locktime when valuing a bond",
-          "url": "https://github.com/citadel-foss/openswap/pull/1131",
-          "state": "merged",
-          "created": "2026-10-10",
-          "closedAt": "2026-10-18",
-          "mergedAt": "2026-10-18T08:46:32Z",
-          "additions": 63,
-          "deletions": 15,
-          "mergedBy": "mojoX911"
-        },
-        {
-          "number": 1132,
-          "title": "fix(persistence): fsync the directory after the atomic rename",
-          "url": "https://github.com/citadel-foss/openswap/pull/1132",
-          "state": "merged",
-          "created": "2026-10-10",
-          "closedAt": "2026-10-18",
-          "mergedAt": "2026-10-18T08:47:35Z",
-          "additions": 22,
-          "deletions": 1,
-          "mergedBy": "mojoX911"
-        },
-        {
-          "number": 1035,
-          "title": "protocol: reject multisig redeemscripts too short to hold both pubkeys",
-          "url": "https://github.com/citadel-foss/openswap/pull/1035",
-          "state": "merged",
-          "created": "2026-09-21",
-          "closedAt": "2026-09-30",
-          "mergedAt": "2026-09-30T17:15:57Z",
-          "additions": 40,
-          "deletions": 0,
-          "mergedBy": "mojoX911"
-        },
-        {
-          "number": 1036,
-          "title": "wallet: reject coin selection amounts above the 21M cap",
-          "url": "https://github.com/citadel-foss/openswap/pull/1036",
-          "state": "merged",
-          "created": "2026-09-21",
-          "closedAt": "2026-09-26",
-          "mergedAt": "2026-09-26T11:38:39Z",
-          "additions": 55,
-          "deletions": 0,
-          "mergedBy": "mojoX911"
-        },
-        {
-          "number": 1031,
-          "title": "fix(taker): reject forwarded sender signature lists of the wrong length",
-          "url": "https://github.com/citadel-foss/openswap/pull/1031",
-          "state": "closed",
-          "created": "2026-09-17",
-          "closedAt": "2026-09-21",
-          "mergedAt": null,
-          "additions": 205,
-          "deletions": 0,
-          "closeReason": "mine",
-          "closeEvidence": "closed by me",
-          "closedBy": "Atishyy27"
-        },
-        {
-          "number": 1032,
-          "title": "chore: remove the unused fee estimation module",
-          "url": "https://github.com/citadel-foss/openswap/pull/1032",
-          "state": "closed",
-          "created": "2026-09-17",
-          "closedAt": "2026-09-21",
-          "mergedAt": null,
-          "additions": 1,
-          "deletions": 254,
-          "closeReason": "mine",
-          "closeEvidence": "closed by me",
-          "closedBy": "Atishyy27"
-        },
-        {
-          "number": 968,
-          "title": "test(utill): add unit test for parse_field",
-          "url": "https://github.com/citadel-foss/openswap/pull/968",
-          "state": "closed",
-          "created": "2026-08-03",
-          "closedAt": "2026-08-25",
-          "mergedAt": null,
-          "additions": 28,
-          "deletions": 0,
-          "closeReason": "declined",
-          "closeEvidence": "closed by @mojoX911",
-          "closedBy": "mojoX911"
-        },
-        {
-          "number": 964,
-          "title": "test(utill): add unit test for parse_proxy_auth",
-          "url": "https://github.com/citadel-foss/openswap/pull/964",
-          "state": "closed",
-          "created": "2026-08-01",
-          "closedAt": "2026-08-25",
-          "mergedAt": null,
-          "additions": 30,
-          "deletions": 0,
-          "closeReason": "declined",
-          "closeEvidence": "closed by @mojoX911",
-          "closedBy": "mojoX911"
         }
       ]
     },
@@ -1873,7 +1874,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12824,
+      "stars": 12823,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -1970,7 +1971,7 @@
       "name": "traceroot",
       "slug": "traceroot-ai-traceroot",
       "org": "traceroot-ai",
-      "stars": 1769,
+      "stars": 1770,
       "reach": "B",
       "level": "L2",
       "merged": 2,
@@ -2546,7 +2547,7 @@
       "name": "website",
       "slug": "kubernetes-website",
       "org": "kubernetes",
-      "stars": 5469,
+      "stars": 5470,
       "reach": "B",
       "level": "L3",
       "merged": 1,
@@ -3542,7 +3543,7 @@
       "name": "sktime",
       "slug": "sktime-sktime",
       "org": "sktime",
-      "stars": 10180,
+      "stars": 10181,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -3816,7 +3817,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19951,
+      "stars": 19953,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4256,7 +4257,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19488,
+      "stars": 19489,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4496,7 +4497,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 110976,
+      "stars": 110977,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4743,5 +4744,5 @@
       "count": 21
     }
   ],
-  "fetchedAt": "2026-12-31T17:59:08.927Z"
+  "fetchedAt": "2026-12-31T18:37:14.815Z"
 }
