@@ -1684,7 +1684,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33649,
+      "stars": 33652,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -2917,7 +2917,7 @@
       "name": "pipecat",
       "slug": "pipecat-ai-pipecat",
       "org": "pipecat-ai",
-      "stars": 18348,
+      "stars": 18351,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3818,7 +3818,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19973,
+      "stars": 19974,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4472,7 +4472,7 @@
       "name": "reflex",
       "slug": "reflex-dev-reflex",
       "org": "reflex-dev",
-      "stars": 29132,
+      "stars": 29133,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4498,7 +4498,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 111053,
+      "stars": 111056,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4748,5 +4748,5 @@
       "count": 22
     }
   ],
-  "fetchedAt": "2027-01-01T20:18:37.478Z"
+  "fetchedAt": "2027-01-01T21:44:25.186Z"
 }
