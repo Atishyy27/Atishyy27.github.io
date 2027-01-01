@@ -1684,7 +1684,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33647,
+      "stars": 33648,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1875,7 +1875,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12843,
+      "stars": 12844,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2917,7 +2917,7 @@
       "name": "pipecat",
       "slug": "pipecat-ai-pipecat",
       "org": "pipecat-ai",
-      "stars": 18347,
+      "stars": 18348,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3330,7 +3330,7 @@
       "name": "shap",
       "slug": "shap-shap",
       "org": "shap",
-      "stars": 25972,
+      "stars": 25973,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -4258,7 +4258,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19501,
+      "stars": 19502,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4498,7 +4498,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 111038,
+      "stars": 111041,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4748,5 +4748,5 @@
       "count": 22
     }
   ],
-  "fetchedAt": "2027-01-01T16:05:06.281Z"
+  "fetchedAt": "2027-01-01T16:36:05.956Z"
 }
