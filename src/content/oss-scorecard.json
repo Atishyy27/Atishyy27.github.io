@@ -1,5 +1,5 @@
 {
-  "snapshot": "2027-01-01T13:57:43.645Z",
+  "snapshot": "2027-01-01T16:05:06.281Z",
   "merged": 81,
   "contributions": 90,
   "maintainersWhoMerged": 43,
@@ -20,7 +20,7 @@
     {
       "bucket": "101-300",
       "merged": 21,
-      "decided": 33
+      "decided": 34
     },
     {
       "bucket": "300+",
@@ -68,7 +68,7 @@
   ],
   "definition": "Medians over merged PRs (days to merge) and over all PRs that got a human reply (hours to first review or comment). Sizes are lines added plus deleted.",
   "detail": {
-    "decided": 128,
-    "mergeRate": 0.633
+    "decided": 129,
+    "mergeRate": 0.628
   }
 }

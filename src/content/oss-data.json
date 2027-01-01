@@ -5,10 +5,10 @@
   "totals": {
     "contributions": 90,
     "merged": 81,
-    "open": 79,
+    "open": 78,
     "carried": 1,
     "reportsFixed": 8,
-    "closed": 47,
+    "closed": 48,
     "prs": 207,
     "orgs": 63,
     "orgsLanded": 37,
@@ -906,22 +906,6 @@
       ]
     },
     {
-      "org": "StabilityNexus",
-      "slug": "stabilitynexus",
-      "avatar": "https://github.com/StabilityNexus.png",
-      "kind": "Organization",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 0,
-      "level": "",
-      "repos": [
-        "StabilityNexus/Chainvoice"
-      ]
-    },
-    {
       "org": "cbomkit",
       "slug": "cbomkit",
       "avatar": "https://github.com/cbomkit.png",
@@ -983,6 +967,22 @@
       "level": "",
       "repos": [
         "mlflow/mlflow"
+      ]
+    },
+    {
+      "org": "StabilityNexus",
+      "slug": "stabilitynexus",
+      "avatar": "https://github.com/StabilityNexus.png",
+      "kind": "Organization",
+      "merged": 0,
+      "open": 0,
+      "closed": 1,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 0,
+      "level": "",
+      "repos": [
+        "StabilityNexus/Chainvoice"
       ]
     },
     {
@@ -1684,7 +1684,7 @@
       "name": "podman",
       "slug": "podman-container-tools-podman",
       "org": "podman-container-tools",
-      "stars": 33650,
+      "stars": 33647,
       "reach": "A",
       "level": "L2",
       "merged": 4,
@@ -1761,7 +1761,7 @@
       "name": "opentelemetry-python-contrib",
       "slug": "open-telemetry-opentelemetry-python-contrib",
       "org": "open-telemetry",
-      "stars": 1135,
+      "stars": 1136,
       "reach": "B",
       "level": "L2",
       "merged": 4,
@@ -1875,7 +1875,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12836,
+      "stars": 12843,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -1972,7 +1972,7 @@
       "name": "traceroot",
       "slug": "traceroot-ai-traceroot",
       "org": "traceroot-ai",
-      "stars": 1777,
+      "stars": 1778,
       "reach": "B",
       "level": "L2",
       "merged": 2,
@@ -2509,7 +2509,7 @@
       "name": "opa",
       "slug": "open-policy-agent-opa",
       "org": "open-policy-agent",
-      "stars": 12671,
+      "stars": 12672,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -2813,7 +2813,7 @@
       "name": "hickory-dns",
       "slug": "hickory-dns-hickory-dns",
       "org": "hickory-dns",
-      "stars": 5556,
+      "stars": 5557,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2917,7 +2917,7 @@
       "name": "pipecat",
       "slug": "pipecat-ai-pipecat",
       "org": "pipecat-ai",
-      "stars": 18344,
+      "stars": 18347,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3006,7 +3006,7 @@
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23748,
+      "stars": 23749,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3195,7 +3195,7 @@
       "name": "opentelemetry-collector-contrib",
       "slug": "open-telemetry-opentelemetry-collector-contrib",
       "org": "open-telemetry",
-      "stars": 5130,
+      "stars": 5131,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -3303,7 +3303,7 @@
       "name": "pypdf",
       "slug": "py-pdf-pypdf",
       "org": "py-pdf",
-      "stars": 10355,
+      "stars": 10356,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3330,7 +3330,7 @@
       "name": "shap",
       "slug": "shap-shap",
       "org": "shap",
-      "stars": 25970,
+      "stars": 25972,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3981,7 +3981,7 @@
       "name": "mlflow",
       "slug": "mlflow-mlflow",
       "org": "mlflow",
-      "stars": 30929,
+      "stars": 30930,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4174,7 +4174,7 @@
       "name": "E2B",
       "slug": "e2b-dev-e2b",
       "org": "e2b-dev",
-      "stars": 15455,
+      "stars": 15458,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4258,7 +4258,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19497,
+      "stars": 19501,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4498,7 +4498,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 111031,
+      "stars": 111038,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4580,19 +4580,22 @@
       "reach": "C",
       "level": "",
       "merged": 0,
-      "open": 1,
-      "closed": 0,
+      "open": 0,
+      "closed": 1,
       "prs": [
         {
           "number": 375,
           "title": "fix: show discount and tax units in invoice views and exports",
           "url": "https://github.com/StabilityNexus/Chainvoice/pull/375",
-          "state": "open",
+          "state": "closed",
           "created": "2026-11-21",
-          "closedAt": null,
+          "closedAt": "2027-01-01",
           "mergedAt": null,
           "additions": 133,
-          "deletions": 13
+          "deletions": 13,
+          "closeReason": "declined",
+          "closeEvidence": "closed by @Atharva0506",
+          "closedBy": "Atharva0506"
         }
       ]
     },
@@ -4742,8 +4745,8 @@
     {
       "key": "declined",
       "label": "Closed by a maintainer",
-      "count": 21
+      "count": 22
     }
   ],
-  "fetchedAt": "2027-01-01T13:57:43.645Z"
+  "fetchedAt": "2027-01-01T16:05:06.281Z"
 }
