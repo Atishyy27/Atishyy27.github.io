@@ -128,6 +128,13 @@ list("WHICH PROJECT THEY OPENED", projects, (k, n) => `${String(n).padStart(4)}x
 list("WHICH OPEN SOURCE WORK THEY OPENED", oss, (k, n) => `${String(n).padStart(4)}x  ${k}`);
 list("WHAT THEY PRESSED", pressed, (k, n) => `${String(n).padStart(4)}x  ${k}`);
 list("WHERE THEY LEFT", last, (k, n) => `${String(n).padStart(4)}  ${k}`);
+// Links sent with a job application carry ?ref=a<id>-<company> (cnc tools/getmehired/ref_links.py).
+const apps = {};
+for (const v of everyone) {
+  const tag = v.evs[0].p.from ?? "";
+  if (/^a\d+-/.test(tag)) add(apps, `${tag}  ${ist(v.at)}  ${dur(total(v))} on ${v.pages.join(" > ").slice(0, 80)}`);
+}
+list("FROM JOB APPLICATIONS", apps, (k) => k);
 list("WHAT BROKE", broke, (k, n) => `${String(n).padStart(4)}x  ${k}`);
 console.log(`\nOther tabs or apps: left and came back ${away} times, away ${dur(awaySecs)} in all.`);
 console.log("One visit: node scripts/visits.mjs <visit id>");
