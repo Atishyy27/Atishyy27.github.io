@@ -1875,7 +1875,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12854,
+      "stars": 12855,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -4269,7 +4269,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19516,
+      "stars": 19515,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4759,5 +4759,5 @@
       "count": 22
     }
   ],
-  "fetchedAt": "2027-01-02T11:13:13.706Z"
+  "fetchedAt": "2027-01-02T11:18:54.786Z"
 }
