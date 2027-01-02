@@ -5,11 +5,11 @@
   "totals": {
     "contributions": 90,
     "merged": 81,
-    "open": 78,
+    "open": 79,
     "carried": 1,
     "reportsFixed": 8,
     "closed": 48,
-    "prs": 207,
+    "prs": 208,
     "orgs": 63,
     "orgsLanded": 37,
     "repos": 73,
@@ -150,6 +150,23 @@
       ]
     },
     {
+      "org": "openMF",
+      "slug": "openmf",
+      "avatar": "https://github.com/openMF.png",
+      "kind": "Organization",
+      "merged": 3,
+      "open": 3,
+      "closed": 0,
+      "carried": 0,
+      "reportsFixed": 0,
+      "contributions": 3,
+      "level": "L4",
+      "repos": [
+        "openMF/mifos-x-web-app-react",
+        "openMF/mifosx-platform"
+      ]
+    },
+    {
       "org": "michaeldcanady",
       "slug": "michaeldcanady",
       "avatar": "https://github.com/michaeldcanady.png",
@@ -163,23 +180,6 @@
       "level": "L2",
       "repos": [
         "michaeldcanady/servicenow-sdk-go"
-      ]
-    },
-    {
-      "org": "openMF",
-      "slug": "openmf",
-      "avatar": "https://github.com/openMF.png",
-      "kind": "Organization",
-      "merged": 3,
-      "open": 2,
-      "closed": 0,
-      "carried": 0,
-      "reportsFixed": 0,
-      "contributions": 3,
-      "level": "L4",
-      "repos": [
-        "openMF/mifos-x-web-app-react",
-        "openMF/mifosx-platform"
       ]
     },
     {
@@ -1875,7 +1875,7 @@
       "name": "meshery",
       "slug": "meshery-meshery",
       "org": "meshery",
-      "stars": 12851,
+      "stars": 12854,
       "reach": "A",
       "level": "L2",
       "merged": 2,
@@ -1963,6 +1963,78 @@
           "additions": 108,
           "deletions": 4,
           "mergedBy": "ritzorama"
+        }
+      ]
+    },
+    {
+      "full": "openMF/mifos-x-web-app-react",
+      "owner": "openMF",
+      "name": "mifos-x-web-app-react",
+      "slug": "openmf-mifos-x-web-app-react",
+      "org": "openMF",
+      "stars": 26,
+      "reach": "C",
+      "level": "L4",
+      "merged": 2,
+      "open": 3,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 478,
+          "title": "MXWAR-448: List share product dividends and initiate a new one",
+          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/478",
+          "state": "open",
+          "created": "2027-01-02",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 1153,
+          "deletions": 7
+        },
+        {
+          "number": 449,
+          "title": "MXWAR-477: Add the Charges and Preview steps to Create Share Account",
+          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/449",
+          "state": "open",
+          "created": "2026-12-28",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 941,
+          "deletions": 7
+        },
+        {
+          "number": 358,
+          "title": "MXWAR-377: Open the page the user asked for after sign-in",
+          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/358",
+          "state": "merged",
+          "created": "2026-12-08",
+          "closedAt": "2026-12-25",
+          "mergedAt": "2026-12-25T13:15:36Z",
+          "additions": 804,
+          "deletions": 25,
+          "mergedBy": "devvaansh"
+        },
+        {
+          "number": 360,
+          "title": "MXWAR-379: Sign out the other open tabs when the user signs out",
+          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/360",
+          "state": "open",
+          "created": "2026-12-08",
+          "closedAt": null,
+          "mergedAt": null,
+          "additions": 931,
+          "deletions": 18
+        },
+        {
+          "number": 345,
+          "title": "MXWAR-313: Show every Search Activity match and add the missing activities",
+          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/345",
+          "state": "merged",
+          "created": "2026-12-06",
+          "closedAt": "2026-12-25",
+          "mergedAt": "2026-12-25T13:05:18Z",
+          "additions": 178,
+          "deletions": 8,
+          "mergedBy": "devvaansh"
         }
       ]
     },
@@ -2365,73 +2437,12 @@
       ]
     },
     {
-      "full": "openMF/mifos-x-web-app-react",
-      "owner": "openMF",
-      "name": "mifos-x-web-app-react",
-      "slug": "openmf-mifos-x-web-app-react",
-      "org": "openMF",
-      "stars": 26,
-      "reach": "C",
-      "level": "L4",
-      "merged": 2,
-      "open": 2,
-      "closed": 0,
-      "prs": [
-        {
-          "number": 449,
-          "title": "MXWAR-477: Add the Charges and Preview steps to Create Share Account",
-          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/449",
-          "state": "open",
-          "created": "2026-12-28",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 941,
-          "deletions": 7
-        },
-        {
-          "number": 358,
-          "title": "MXWAR-377: Open the page the user asked for after sign-in",
-          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/358",
-          "state": "merged",
-          "created": "2026-12-08",
-          "closedAt": "2026-12-25",
-          "mergedAt": "2026-12-25T13:15:36Z",
-          "additions": 804,
-          "deletions": 25,
-          "mergedBy": "devvaansh"
-        },
-        {
-          "number": 360,
-          "title": "MXWAR-379: Sign out the other open tabs when the user signs out",
-          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/360",
-          "state": "open",
-          "created": "2026-12-08",
-          "closedAt": null,
-          "mergedAt": null,
-          "additions": 931,
-          "deletions": 18
-        },
-        {
-          "number": 345,
-          "title": "MXWAR-313: Show every Search Activity match and add the missing activities",
-          "url": "https://github.com/openMF/mifos-x-web-app-react/pull/345",
-          "state": "merged",
-          "created": "2026-12-06",
-          "closedAt": "2026-12-25",
-          "mergedAt": "2026-12-25T13:05:18Z",
-          "additions": 178,
-          "deletions": 8,
-          "mergedBy": "devvaansh"
-        }
-      ]
-    },
-    {
       "full": "kiwix/kiwix-js",
       "owner": "kiwix",
       "name": "kiwix-js",
       "slug": "kiwix-kiwix-js",
       "org": "kiwix",
-      "stars": 523,
+      "stars": 524,
       "reach": "C",
       "level": "L2",
       "merged": 2,
@@ -2548,7 +2559,7 @@
       "name": "website",
       "slug": "kubernetes-website",
       "org": "kubernetes",
-      "stars": 5475,
+      "stars": 5477,
       "reach": "B",
       "level": "L3",
       "merged": 1,
@@ -2689,7 +2700,7 @@
       "name": "pixi",
       "slug": "prefix-dev-pixi",
       "org": "prefix-dev",
-      "stars": 8107,
+      "stars": 8106,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -2758,7 +2769,7 @@
       "name": "cilium",
       "slug": "cilium-cilium",
       "org": "cilium",
-      "stars": 26108,
+      "stars": 26109,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -2917,7 +2928,7 @@
       "name": "pipecat",
       "slug": "pipecat-ai-pipecat",
       "org": "pipecat-ai",
-      "stars": 18365,
+      "stars": 18369,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3006,7 +3017,7 @@
       "name": "opik",
       "slug": "comet-ml-opik",
       "org": "comet-ml",
-      "stars": 23754,
+      "stars": 23755,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3060,7 +3071,7 @@
       "name": "open_spiel",
       "slug": "google-deepmind-open-spiel",
       "org": "google-deepmind",
-      "stars": 5704,
+      "stars": 5705,
       "reach": "B",
       "level": "L1",
       "merged": 1,
@@ -3330,7 +3341,7 @@
       "name": "shap",
       "slug": "shap-shap",
       "org": "shap",
-      "stars": 25973,
+      "stars": 25972,
       "reach": "A",
       "level": "L1",
       "merged": 1,
@@ -3818,7 +3829,7 @@
       "name": "artemis",
       "slug": "google-artemis",
       "org": "google",
-      "stars": 19982,
+      "stars": 19980,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4258,7 +4269,7 @@
       "name": "mujoco",
       "slug": "google-deepmind-mujoco",
       "org": "google-deepmind",
-      "stars": 19514,
+      "stars": 19516,
       "reach": "A",
       "level": "",
       "merged": 0,
@@ -4498,7 +4509,7 @@
       "name": "RuView",
       "slug": "ruvnet-ruview",
       "org": "ruvnet",
-      "stars": 111091,
+      "stars": 111100,
       "reach": "D",
       "level": "",
       "merged": 0,
@@ -4576,7 +4587,7 @@
       "name": "Chainvoice",
       "slug": "stabilitynexus-chainvoice",
       "org": "StabilityNexus",
-      "stars": 15,
+      "stars": 16,
       "reach": "C",
       "level": "",
       "merged": 0,
@@ -4748,5 +4759,5 @@
       "count": 22
     }
   ],
-  "fetchedAt": "2027-01-02T08:59:44.325Z"
+  "fetchedAt": "2027-01-02T11:13:13.706Z"
 }
